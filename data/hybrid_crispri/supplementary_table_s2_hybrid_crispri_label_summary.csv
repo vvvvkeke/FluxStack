@@ -1,0 +1,12 @@
+supplementary_table,threshold_m1p5_label,threshold_m1p5_label_long,threshold_label_source,threshold_label_source_description,n_genes
+S2,LIE,Light-independent essential,2020_L100_L300,Yao 2020 pooled CRISPRi L100 and L300 evidence,28
+S2,LIE,Light-independent essential,2023_LL_HL,2023 CRISPRi HC/LL and HC/HL evidence,87
+S2,LLE,Low-light essential,2020_L100_L300,Yao 2020 pooled CRISPRi L100 and L300 evidence,1
+S2,LLE,Low-light essential,2023_LL_HL,2023 CRISPRi HC/LL and HC/HL evidence,81
+S2,HLE,High-light essential,2020_L100_L300,Yao 2020 pooled CRISPRi L100 and L300 evidence,124
+S2,HLE,High-light essential,2023_LL_HL,2023 CRISPRi HC/LL and HC/HL evidence,42
+S2,LINE,Light-independent non-essential,2020_L100_L300,Yao 2020 pooled CRISPRi L100 and L300 evidence,312
+S2,LINE,Light-independent non-essential,2023_LL_HL,2023 CRISPRi HC/LL and HC/HL evidence,89
+S2,AMB,Borderline / ambiguous,2020_L100_L300,Yao 2020 pooled CRISPRi L100 and L300 evidence,11
+S2,AMB,Borderline / ambiguous,2023_LL_HL,2023 CRISPRi HC/LL and HC/HL evidence,24
+S2,UNLABELED,Unlabeled,unlabeled_no_low_high,No paired low/high-light evidence available,17

@@ -1,0 +1,17 @@
+# Flux Sampling Pipeline Requirements
+
+# Core dependencies
+cobra>=0.26.0
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Sampling
+optlang>=1.5.0
+
+# Utilities
+tqdm>=4.62.0
+
+# Optional: for visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0

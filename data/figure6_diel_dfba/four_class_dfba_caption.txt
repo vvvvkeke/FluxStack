@@ -1,0 +1,11 @@
+Representative diel dFBA growth curves for four essentiality classes.
+
+Each colored curve corresponds to one representative gene from the four-class
+data set: SGL_RS14465 for shared essential genes, SGL_RS02680 for high-light
+essential genes, psbU/SGL_RS03265 for low-light essential genes, and
+SGL_RS02795 for non-essential genes. The day-phase photon factor for each
+knockout was estimated from the overlap-diel ecFBA heatmap as the mean KO/WT
+growth ratio across the photon uptake grid. The gray dashed curve is the WT
+reference. This visualization directly shows how representative perturbations
+from the four classes produce different biomass trajectories across repeated
+day/night cycles.

@@ -1,0 +1,18 @@
+{
+  "architecture": "GNN_mfg + GNN_fcorr + XGB_flux -> logistic regression meta-classifier",
+  "n_genes": 764,
+  "class_counts": {
+    "LIE": 115,
+    "LLE": 82,
+    "HLE": 166,
+    "LINE": 401
+  },
+  "seeds": [
+    42,
+    7,
+    2024,
+    99,
+    1234
+  ],
+  "split": "80/10/10 train/val/test per seed; meta-classifier trained on validation split"
+}

@@ -1,0 +1,13 @@
+gene_id,display_label,display_group,mechanism_consensus,metric,metric_label,value
+SGL_RS03195,SGL_RS03195,Extreme,confirmed-diffuse-cancel,cancellation_percent,Cancellation ratio (%),58.693557977676306
+SGL_RS03195,SGL_RS03195,Extreme,confirmed-diffuse-cancel,top50_percent,Top-50 node variation mass (%),8.869660340249501
+SGL_RS03195,SGL_RS03195,Extreme,confirmed-diffuse-cancel,node_dispersion_k,Nodes for 90% mass (×10^3),2.708
+SGL_RS03195,SGL_RS03195,Extreme,confirmed-diffuse-cancel,neg_log10_prob_std,-log10(probability SD),7.439521404399236
+SGL_RS16540,SGL_RS16540,Extreme,confirmed-diffuse-cancel,cancellation_percent,Cancellation ratio (%),58.3267569541931
+SGL_RS16540,SGL_RS16540,Extreme,confirmed-diffuse-cancel,top50_percent,Top-50 node variation mass (%),8.8401081562042
+SGL_RS16540,SGL_RS16540,Extreme,confirmed-diffuse-cancel,node_dispersion_k,Nodes for 90% mass (×10^3),2.706
+SGL_RS16540,SGL_RS16540,Extreme,confirmed-diffuse-cancel,neg_log10_prob_std,-log10(probability SD),7.270135849385877
+SGL_RS02600,SGL_RS02600,Weaker,confirmed-diffuse-cancel-weaker,cancellation_percent,Cancellation ratio (%),36.4287209510803
+SGL_RS02600,SGL_RS02600,Weaker,confirmed-diffuse-cancel-weaker,top50_percent,Top-50 node variation mass (%),4.0376327782869
+SGL_RS02600,SGL_RS02600,Weaker,confirmed-diffuse-cancel-weaker,node_dispersion_k,Nodes for 90% mass (×10^3),2.53
+SGL_RS02600,SGL_RS02600,Weaker,confirmed-diffuse-cancel-weaker,neg_log10_prob_std,-log10(probability SD),6.634354539792833

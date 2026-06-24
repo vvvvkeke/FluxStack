@@ -1,0 +1,5 @@
+method,accuracy,macro_f1
+FBA,0.316667,0.198654
+light-aware kdFBA,0.43,0.335818
+FCL,0.416667,0.320013
+FluxStack,0.603333,0.584106

@@ -1,0 +1,10 @@
+Diel dFBA links light-dependent essentiality classes to growth outcomes.
+
+Panel A compares endpoint KO/WT biomass ratios for representative genes from
+the four classes under high-light and low-light diel simulations. Panel B
+decomposes the same simulations into day and night biomass-gain contributions,
+showing that most growth differences arise from the light-driven day phase.
+Panel C shows the full 72 h diel dFBA biomass trajectories for WT and the four
+representative perturbations. Together, the panels connect the four-class
+essentiality labels to condition-specific growth impairment and its diel
+growth dynamics.

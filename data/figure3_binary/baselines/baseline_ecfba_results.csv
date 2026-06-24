@@ -1,0 +1,2 @@
+method,model_path,biomass_threshold,total_genes_tested,accuracy,precision,recall,f1
+ecFBA,/home/huangjiesheng/flux_sampling/Synechocystis sp/ecGEM_irr_enz_constraint.json,0.1,165,0.7333333333333333,0.8048780487804879,0.7021276595744681,0.75

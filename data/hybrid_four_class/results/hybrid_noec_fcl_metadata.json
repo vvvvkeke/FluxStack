@@ -1,0 +1,12 @@
+{
+  "model_path": "/home/huangjiesheng/flux_sampling/Synechocystis sp/ecGEM_irr_enz_constraint.json",
+  "label_csv_used_for_gene_scope_only": "/home/huangjiesheng/flux_sampling/Synechocystis sp/yao2020_crispri/hybrid_threshold_m1p5_fluxstack_labels.csv",
+  "label_blind_features": true,
+  "n_target_genes": 764,
+  "n_feature_genes": 764,
+  "n_samples_per_gene": 40,
+  "wt_biomass": 21.115945078726703,
+  "reaction_count": 1568,
+  "feature_dim": 3136,
+  "feature_definition": "mean(abs(KO random-objective FBA flux)) + std(KO random-objective FBA flux)"
+}

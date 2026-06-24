@@ -1,0 +1,11 @@
+Light/night biology supports condition-dependent essentiality.
+
+Panel A shows all 323 CRISPRi genes in high-light versus low-light fitness
+defect space. Shared essential genes show defects in both conditions,
+high-light essential genes are shifted toward stronger high-light defects,
+low-light essential genes are shifted toward stronger low-light defects, and
+non-essential genes are closer to the low-defect region. Panel B shows one
+representative gene from each class. Panel C summarizes the direction of
+condition specificity as high-light defect minus low-light defect. Panel D
+keeps the diel WT versus light-impaired knockout biomass trajectory as a
+mechanistic light/night growth context.

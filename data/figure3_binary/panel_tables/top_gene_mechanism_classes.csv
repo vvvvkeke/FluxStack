@@ -1,0 +1,11 @@
+edge_weight_source,gene_id,mechanism_class,evidence_summary,top3_node_variation_mass,mean_dim_cancellation_ratio,mean_signed_cancel_ratio,strong_cancel_dim_fraction_lt_0p2,prob_std
+mfg,SGL_RS03225,diffuse-cancel,"variation highly diffuse across nodes; extreme mean-pool cancellation dominates collapse",0.028181295841932297,0.08631466329097748,0.08490119874477386,0.925,0.001170221424881473
+mfg,SGL_RS12695,diffuse-cancel,"variation remains diffuse; strong cancellation after pooling with nearly flat probabilities",0.06609737873077393,0.1958211362361908,0.1799560934305191,0.6090625,0.0001473573764650002
+mfg,SGL_RS02600,diffuse-cancel,"less extreme but still diffuse node variation with substantial pooling cancellation",0.1265653371810913,0.2563539743423462,0.2535865306854248,0.3021875,0.00012090450779634232
+mfg,SGL_RS03195,diffuse-cancel,"very diffuse node variation; strong pooling cancellation remains the primary mechanism",0.03268030285835266,0.147666335105896,0.1371474415063858,0.7746875,0.0028756895491631744
+mfg,SGL_RS16540,diffuse-cancel,"diffuse node variation with broad cancellation across dimensions during mean pooling",0.03051876276731491,0.17477117478847504,0.15877977013587952,0.61125,0.0014009099589378144
+flux_corr,SGL_RS11510,sparse-residual,"most residual variation is concentrated in a few nodes; pooling is secondary",0.9148650169372559,0.3740590512752533,0.3749562203884125,0.301875,0.00003363597738162479
+flux_corr,SGL_RS09075,sparse-residual,"residual signal is highly localized to a few nodes with only moderate cancellation",0.9121344685554504,0.3654821813106537,0.3841131329536438,0.309375,0.0000894921727159727
+flux_corr,SGL_RS16625,sparse-residual,"remaining sample variation is partly localized and survives pooling relatively well",0.2561990022659302,0.6545449495315552,0.651944100856781,0.0978125,0.0014944441468985603
+flux_corr,SGL_RS03900,front-end-homogenized,"pooling preserves most of the already-weak variation, indicating pre-pool homogenization",0.05612567812204361,0.8005645871162415,0.6509206891059875,0.1496875,0.00004630503008021217
+flux_corr,SGL_RS02600,front-end-homogenized,"some localized variation remains, but graph-level signal is already too weak before readout",0.38641390204429626,0.5193073749542236,0.48180270195007324,0.1828125,0.0000025556524502243782

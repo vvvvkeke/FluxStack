@@ -1,0 +1,24 @@
+{
+  "mfg": {
+    "gene_count": 5,
+    "mean_top3_node_variation_mass": 0.05680861547589302,
+    "mean_top3_scalar_node_mass": 0.05680861324071884,
+    "mean_top3_pre_dim_mass": 0.22920114994049073,
+    "mean_top3_post_dim_mass": 0.23189526796340942,
+    "mean_dim_cancellation_ratio_mean": 0.1721854567527771,
+    "mean_signed_cancel_ratio_mean": 0.16287420690059662,
+    "strong_cancel_dim_fraction_lt_0p2_mean": 0.6444375000000001,
+    "prob_std_mean": 0.001143016563448761
+  },
+  "flux_corr": {
+    "gene_count": 5,
+    "mean_top3_node_variation_mass": 0.5051476135849953,
+    "mean_top3_scalar_node_mass": 0.5051476143300533,
+    "mean_top3_pre_dim_mass": 0.2873879224061966,
+    "mean_top3_post_dim_mass": 0.3687428057193756,
+    "mean_dim_cancellation_ratio_mean": 0.5427916288375855,
+    "mean_signed_cancel_ratio_mean": 0.5087473690509796,
+    "strong_cancel_dim_fraction_lt_0p2_mean": 0.20831250000000004,
+    "prob_std_mean": 0.00033328659590531887
+  }
+}

@@ -1,0 +1,17 @@
+condition,curve_label,class_name,total_gain,phase,biomass_gain
+High-light diel,LIE,Shared essential,0.0006028177645469828,Day,2.43902072982749e-07
+High-light diel,HLE,High-light essential,0.0006025823294574902,Day,3.803188639017741e-08
+High-light diel,LLE,Low-light essential,0.1121425075989462,Day,0.1044092023262052
+High-light diel,LINE,Non-essential,0.6685456094092075,Day,0.6315943682082855
+Low-light diel,LIE,Shared essential,0.0006026094325152315,Day,3.384893303148839e-08
+Low-light diel,HLE,High-light essential,0.0058535636768585,Day,0.0049888511806789
+Low-light diel,LLE,Low-light essential,0.0006025823294574902,Day,3.803188639017741e-08
+Low-light diel,LINE,Non-essential,0.0191380102015532,Day,0.017408097438474
+High-light diel,LIE,Shared essential,0.0006028177645469828,Night,0.000602573862474
+High-light diel,HLE,High-light essential,0.0006025823294574902,Night,0.0006025442975711
+High-light diel,LLE,Low-light essential,0.1121425075989462,Night,0.007733305272741
+High-light diel,LINE,Non-essential,0.6685456094092075,Night,0.036951241200922
+Low-light diel,LIE,Shared essential,0.0006026094325152315,Night,0.0006025755835822
+Low-light diel,HLE,High-light essential,0.0058535636768585,Night,0.0008647124961796
+Low-light diel,LLE,Low-light essential,0.0006025823294574902,Night,0.0006025442975711
+Low-light diel,LINE,Non-essential,0.0191380102015532,Night,0.0017299127630792

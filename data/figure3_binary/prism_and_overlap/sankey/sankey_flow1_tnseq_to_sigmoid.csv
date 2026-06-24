@@ -1,0 +1,7 @@
+source,target,count
+Essential,Const-Ess,42
+Essential,HL-Ess,4
+Essential,LL-Ess,25
+Non-essential,HL-Ess,25
+Non-essential,LL-Ess,16
+Non-essential,Neutral,53

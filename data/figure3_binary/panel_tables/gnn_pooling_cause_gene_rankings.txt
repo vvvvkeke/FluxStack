@@ -1,0 +1,194 @@
+[mfg]
+## strongest_prepool_homogenization_by_over_mean_only
+1. SGL_RS03225 | observed_over_mean_only_ratio=0.017921 | prob_std=0.003677 | pool_fold=3124.86 | over_mean_only=0.017921 | node_cos=0.522424 | node_disp=0.744913
+2. SGL_RS09745 | observed_over_mean_only_ratio=0.022350 | prob_std=0.005353 | pool_fold=2505.61 | over_mean_only=0.022350 | node_cos=0.519433 | node_disp=0.747499
+3. SGL_RS12695 | observed_over_mean_only_ratio=0.023047 | prob_std=0.000482 | pool_fold=2429.82 | over_mean_only=0.023047 | node_cos=0.448381 | node_disp=0.797458
+4. SGL_RS02600 | observed_over_mean_only_ratio=0.026363 | prob_std=0.000137 | pool_fold=2124.22 | over_mean_only=0.026363 | node_cos=0.419680 | node_disp=0.835011
+5. SGL_RS03195 | observed_over_mean_only_ratio=0.028641 | prob_std=0.003281 | pool_fold=1955.22 | over_mean_only=0.028641 | node_cos=0.434555 | node_disp=0.817898
+6. SGL_RS10570 | observed_over_mean_only_ratio=0.031660 | prob_std=0.000799 | pool_fold=1768.77 | over_mean_only=0.031660 | node_cos=0.448821 | node_disp=0.797242
+7. SGL_RS16540 | observed_over_mean_only_ratio=0.034039 | prob_std=0.001728 | pool_fold=1645.17 | over_mean_only=0.034039 | node_cos=0.420411 | node_disp=0.834450
+8. SGL_RS13060 | observed_over_mean_only_ratio=0.034189 | prob_std=0.006416 | pool_fold=1637.96 | over_mean_only=0.034189 | node_cos=0.471223 | node_disp=0.765293
+9. SGL_RS15100 | observed_over_mean_only_ratio=0.035204 | prob_std=0.000238 | pool_fold=1590.75 | over_mean_only=0.035204 | node_cos=0.480973 | node_disp=0.778597
+10. SGL_RS08625 | observed_over_mean_only_ratio=0.036244 | prob_std=0.001894 | pool_fold=1545.07 | over_mean_only=0.036244 | node_cos=0.481104 | node_disp=0.780805
+
+## weakest_prepool_homogenization_by_over_mean_only
+1. SGL_RS11800 | observed_over_mean_only_ratio=0.153110 | prob_std=0.028278 | pool_fold=365.75 | over_mean_only=0.153110 | node_cos=0.459256 | node_disp=0.789082
+2. SGL_RS09760 | observed_over_mean_only_ratio=0.119595 | prob_std=0.018226 | pool_fold=468.25 | over_mean_only=0.119595 | node_cos=0.446394 | node_disp=0.803977
+3. SGL_RS02230 | observed_over_mean_only_ratio=0.116509 | prob_std=0.000595 | pool_fold=480.65 | over_mean_only=0.116509 | node_cos=0.662088 | node_disp=0.570666
+4. SGL_RS15190 | observed_over_mean_only_ratio=0.115905 | prob_std=0.003115 | pool_fold=483.16 | over_mean_only=0.115905 | node_cos=0.698405 | node_disp=0.523006
+5. SGL_RS16625 | observed_over_mean_only_ratio=0.102315 | prob_std=0.017358 | pool_fold=547.33 | over_mean_only=0.102315 | node_cos=0.473962 | node_disp=0.761544
+6. SGL_RS17050 | observed_over_mean_only_ratio=0.099123 | prob_std=0.001912 | pool_fold=564.96 | over_mean_only=0.099123 | node_cos=0.708318 | node_disp=0.509269
+7. SGL_RS17830 | observed_over_mean_only_ratio=0.097080 | prob_std=0.028912 | pool_fold=576.84 | over_mean_only=0.097080 | node_cos=0.526463 | node_disp=0.739013
+8. SGL_RS10140 | observed_over_mean_only_ratio=0.094708 | prob_std=0.002806 | pool_fold=591.29 | over_mean_only=0.094708 | node_cos=0.691985 | node_disp=0.531898
+9. SGL_RS07605 | observed_over_mean_only_ratio=0.092079 | prob_std=0.054946 | pool_fold=608.18 | over_mean_only=0.092079 | node_cos=0.502963 | node_disp=0.740362
+10. SGL_RS14820 | observed_over_mean_only_ratio=0.083972 | prob_std=0.000537 | pool_fold=666.89 | over_mean_only=0.083972 | node_cos=0.663311 | node_disp=0.568438
+
+## strongest_within_graph_homogenization_by_node_cosine
+1. SGL_RS13610 | within_graph_node_mean_pairwise_cosine_mean=0.713018 | prob_std=0.001562 | pool_fold=866.01 | over_mean_only=0.064664 | node_cos=0.713018 | node_disp=0.504240
+2. SGL_RS03465 | within_graph_node_mean_pairwise_cosine_mean=0.712427 | prob_std=0.001348 | pool_fold=790.93 | over_mean_only=0.070803 | node_cos=0.712427 | node_disp=0.506426
+3. SGL_RS17050 | within_graph_node_mean_pairwise_cosine_mean=0.708318 | prob_std=0.001912 | pool_fold=564.96 | over_mean_only=0.099123 | node_cos=0.708318 | node_disp=0.509269
+4. SGL_RS15190 | within_graph_node_mean_pairwise_cosine_mean=0.698405 | prob_std=0.003115 | pool_fold=483.16 | over_mean_only=0.115905 | node_cos=0.698405 | node_disp=0.523006
+5. SGL_RS08135 | within_graph_node_mean_pairwise_cosine_mean=0.693428 | prob_std=0.001209 | pool_fold=724.81 | over_mean_only=0.077261 | node_cos=0.693428 | node_disp=0.535216
+6. SGL_RS10140 | within_graph_node_mean_pairwise_cosine_mean=0.691985 | prob_std=0.002806 | pool_fold=591.29 | over_mean_only=0.094708 | node_cos=0.691985 | node_disp=0.531898
+7. SGL_RS11510 | within_graph_node_mean_pairwise_cosine_mean=0.673640 | prob_std=0.001167 | pool_fold=853.20 | over_mean_only=0.065636 | node_cos=0.673640 | node_disp=0.542157
+8. SGL_RS17635 | within_graph_node_mean_pairwise_cosine_mean=0.668288 | prob_std=0.000840 | pool_fold=862.10 | over_mean_only=0.064958 | node_cos=0.668288 | node_disp=0.563852
+9. SGL_RS14820 | within_graph_node_mean_pairwise_cosine_mean=0.663311 | prob_std=0.000537 | pool_fold=666.89 | over_mean_only=0.083972 | node_cos=0.663311 | node_disp=0.568438
+10. SGL_RS02230 | within_graph_node_mean_pairwise_cosine_mean=0.662088 | prob_std=0.000595 | pool_fold=480.65 | over_mean_only=0.116509 | node_cos=0.662088 | node_disp=0.570666
+
+## weakest_within_graph_homogenization_by_node_cosine
+1. SGL_RS03900 | within_graph_node_mean_pairwise_cosine_mean=0.418489 | prob_std=0.000334 | pool_fold=1354.22 | over_mean_only=0.041352 | node_cos=0.418489 | node_disp=0.835671
+2. SGL_RS07215 | within_graph_node_mean_pairwise_cosine_mean=0.418949 | prob_std=0.000427 | pool_fold=1194.48 | over_mean_only=0.046882 | node_cos=0.418949 | node_disp=0.835786
+3. SGL_RS03810 | within_graph_node_mean_pairwise_cosine_mean=0.419266 | prob_std=0.000329 | pool_fold=1344.49 | over_mean_only=0.041652 | node_cos=0.419266 | node_disp=0.835140
+4. SGL_RS09080 | within_graph_node_mean_pairwise_cosine_mean=0.419542 | prob_std=0.000450 | pool_fold=976.37 | over_mean_only=0.057355 | node_cos=0.419542 | node_disp=0.835076
+5. SGL_RS02600 | within_graph_node_mean_pairwise_cosine_mean=0.419680 | prob_std=0.000137 | pool_fold=2124.22 | over_mean_only=0.026363 | node_cos=0.419680 | node_disp=0.835011
+6. SGL_RS16150 | within_graph_node_mean_pairwise_cosine_mean=0.419985 | prob_std=0.000439 | pool_fold=1096.42 | over_mean_only=0.051076 | node_cos=0.419985 | node_disp=0.834549
+7. SGL_RS16540 | within_graph_node_mean_pairwise_cosine_mean=0.420411 | prob_std=0.001728 | pool_fold=1645.17 | over_mean_only=0.034039 | node_cos=0.420411 | node_disp=0.834450
+8. SGL_RS03195 | within_graph_node_mean_pairwise_cosine_mean=0.434555 | prob_std=0.003281 | pool_fold=1955.22 | over_mean_only=0.028641 | node_cos=0.434555 | node_disp=0.817898
+9. SGL_RS09760 | within_graph_node_mean_pairwise_cosine_mean=0.446394 | prob_std=0.018226 | pool_fold=468.25 | over_mean_only=0.119595 | node_cos=0.446394 | node_disp=0.803977
+10. SGL_RS12695 | within_graph_node_mean_pairwise_cosine_mean=0.448381 | prob_std=0.000482 | pool_fold=2429.82 | over_mean_only=0.023047 | node_cos=0.448381 | node_disp=0.797458
+
+## strongest_pool_collapse_by_fold
+1. SGL_RS03225 | observed_pool_l2_fold=3124.862003 | prob_std=0.003677 | pool_fold=3124.86 | over_mean_only=0.017921 | node_cos=0.522424 | node_disp=0.744913
+2. SGL_RS09745 | observed_pool_l2_fold=2505.614146 | prob_std=0.005353 | pool_fold=2505.61 | over_mean_only=0.022350 | node_cos=0.519433 | node_disp=0.747499
+3. SGL_RS12695 | observed_pool_l2_fold=2429.824717 | prob_std=0.000482 | pool_fold=2429.82 | over_mean_only=0.023047 | node_cos=0.448381 | node_disp=0.797458
+4. SGL_RS02600 | observed_pool_l2_fold=2124.215671 | prob_std=0.000137 | pool_fold=2124.22 | over_mean_only=0.026363 | node_cos=0.419680 | node_disp=0.835011
+5. SGL_RS03195 | observed_pool_l2_fold=1955.216829 | prob_std=0.003281 | pool_fold=1955.22 | over_mean_only=0.028641 | node_cos=0.434555 | node_disp=0.817898
+6. SGL_RS10570 | observed_pool_l2_fold=1768.773363 | prob_std=0.000799 | pool_fold=1768.77 | over_mean_only=0.031660 | node_cos=0.448821 | node_disp=0.797242
+7. SGL_RS16540 | observed_pool_l2_fold=1645.166756 | prob_std=0.001728 | pool_fold=1645.17 | over_mean_only=0.034039 | node_cos=0.420411 | node_disp=0.834450
+8. SGL_RS13060 | observed_pool_l2_fold=1637.962313 | prob_std=0.006416 | pool_fold=1637.96 | over_mean_only=0.034189 | node_cos=0.471223 | node_disp=0.765293
+9. SGL_RS15100 | observed_pool_l2_fold=1590.746966 | prob_std=0.000238 | pool_fold=1590.75 | over_mean_only=0.035204 | node_cos=0.480973 | node_disp=0.778597
+10. SGL_RS08625 | observed_pool_l2_fold=1545.070877 | prob_std=0.001894 | pool_fold=1545.07 | over_mean_only=0.036244 | node_cos=0.481104 | node_disp=0.780805
+
+## weakest_pool_collapse_by_fold
+1. SGL_RS11800 | observed_pool_l2_fold=365.749034 | prob_std=0.028278 | pool_fold=365.75 | over_mean_only=0.153110 | node_cos=0.459256 | node_disp=0.789082
+2. SGL_RS09760 | observed_pool_l2_fold=468.247284 | prob_std=0.018226 | pool_fold=468.25 | over_mean_only=0.119595 | node_cos=0.446394 | node_disp=0.803977
+3. SGL_RS02230 | observed_pool_l2_fold=480.650142 | prob_std=0.000595 | pool_fold=480.65 | over_mean_only=0.116509 | node_cos=0.662088 | node_disp=0.570666
+4. SGL_RS15190 | observed_pool_l2_fold=483.156363 | prob_std=0.003115 | pool_fold=483.16 | over_mean_only=0.115905 | node_cos=0.698405 | node_disp=0.523006
+5. SGL_RS16625 | observed_pool_l2_fold=547.329647 | prob_std=0.017358 | pool_fold=547.33 | over_mean_only=0.102315 | node_cos=0.473962 | node_disp=0.761544
+6. SGL_RS17050 | observed_pool_l2_fold=564.956464 | prob_std=0.001912 | pool_fold=564.96 | over_mean_only=0.099123 | node_cos=0.708318 | node_disp=0.509269
+7. SGL_RS17830 | observed_pool_l2_fold=576.843392 | prob_std=0.028912 | pool_fold=576.84 | over_mean_only=0.097080 | node_cos=0.526463 | node_disp=0.739013
+8. SGL_RS10140 | observed_pool_l2_fold=591.288888 | prob_std=0.002806 | pool_fold=591.29 | over_mean_only=0.094708 | node_cos=0.691985 | node_disp=0.531898
+9. SGL_RS07605 | observed_pool_l2_fold=608.176598 | prob_std=0.054946 | pool_fold=608.18 | over_mean_only=0.092079 | node_cos=0.502963 | node_disp=0.740362
+10. SGL_RS14820 | observed_pool_l2_fold=666.888140 | prob_std=0.000537 | pool_fold=666.89 | over_mean_only=0.083972 | node_cos=0.663311 | node_disp=0.568438
+
+## flattest_prediction_by_prob_std
+1. SGL_RS02600 | prob_std=0.000137 | prob_std=0.000137 | pool_fold=2124.22 | over_mean_only=0.026363 | node_cos=0.419680 | node_disp=0.835011
+2. SGL_RS08620 | prob_std=0.000185 | prob_std=0.000185 | pool_fold=1458.36 | over_mean_only=0.038399 | node_cos=0.478649 | node_disp=0.779864
+3. SGL_RS09075 | prob_std=0.000187 | prob_std=0.000187 | pool_fold=1403.99 | over_mean_only=0.039886 | node_cos=0.477265 | node_disp=0.780730
+4. SGL_RS15100 | prob_std=0.000238 | prob_std=0.000238 | pool_fold=1590.75 | over_mean_only=0.035204 | node_cos=0.480973 | node_disp=0.778597
+5. SGL_RS09045 | prob_std=0.000280 | prob_std=0.000280 | pool_fold=1392.29 | over_mean_only=0.040221 | node_cos=0.475555 | node_disp=0.781574
+6. SGL_RS11390 | prob_std=0.000303 | prob_std=0.000303 | pool_fold=1086.78 | over_mean_only=0.051528 | node_cos=0.475595 | node_disp=0.781067
+7. SGL_RS03810 | prob_std=0.000329 | prob_std=0.000329 | pool_fold=1344.49 | over_mean_only=0.041652 | node_cos=0.419266 | node_disp=0.835140
+8. SGL_RS03900 | prob_std=0.000334 | prob_std=0.000334 | pool_fold=1354.22 | over_mean_only=0.041352 | node_cos=0.418489 | node_disp=0.835671
+9. SGL_RS09040 | prob_std=0.000396 | prob_std=0.000396 | pool_fold=1153.68 | over_mean_only=0.048540 | node_cos=0.476534 | node_disp=0.781135
+10. SGL_RS07215 | prob_std=0.000427 | prob_std=0.000427 | pool_fold=1194.48 | over_mean_only=0.046882 | node_cos=0.418949 | node_disp=0.835786
+
+## most_variable_prediction_by_prob_std
+1. SGL_RS07605 | prob_std=0.054946 | prob_std=0.054946 | pool_fold=608.18 | over_mean_only=0.092079 | node_cos=0.502963 | node_disp=0.740362
+2. SGL_RS07800 | prob_std=0.036611 | prob_std=0.036611 | pool_fold=792.66 | over_mean_only=0.070648 | node_cos=0.490441 | node_disp=0.755581
+3. SGL_RS17830 | prob_std=0.028912 | prob_std=0.028912 | pool_fold=576.84 | over_mean_only=0.097080 | node_cos=0.526463 | node_disp=0.739013
+4. SGL_RS11800 | prob_std=0.028278 | prob_std=0.028278 | pool_fold=365.75 | over_mean_only=0.153110 | node_cos=0.459256 | node_disp=0.789082
+5. SGL_RS18130 | prob_std=0.024225 | prob_std=0.024225 | pool_fold=967.80 | over_mean_only=0.057863 | node_cos=0.456870 | node_disp=0.790123
+6. SGL_RS17175 | prob_std=0.022003 | prob_std=0.022003 | pool_fold=1387.80 | over_mean_only=0.040352 | node_cos=0.486767 | node_disp=0.734973
+7. SGL_RS07755 | prob_std=0.021048 | prob_std=0.021048 | pool_fold=694.43 | over_mean_only=0.080641 | node_cos=0.520405 | node_disp=0.745585
+8. SGL_RS09760 | prob_std=0.018226 | prob_std=0.018226 | pool_fold=468.25 | over_mean_only=0.119595 | node_cos=0.446394 | node_disp=0.803977
+9. SGL_RS14050 | prob_std=0.018051 | prob_std=0.018051 | pool_fold=1222.81 | over_mean_only=0.045796 | node_cos=0.457499 | node_disp=0.789551
+10. SGL_RS16625 | prob_std=0.017358 | prob_std=0.017358 | pool_fold=547.33 | over_mean_only=0.102315 | node_cos=0.473962 | node_disp=0.761544
+
+[flux_corr]
+## strongest_prepool_homogenization_by_over_mean_only
+1. SGL_RS11510 | observed_over_mean_only_ratio=0.039259 | prob_std=0.000018 | pool_fold=1426.42 | over_mean_only=0.039259 | node_cos=0.894315 | node_disp=0.323798
+2. SGL_RS09075 | observed_over_mean_only_ratio=0.057236 | prob_std=0.000344 | pool_fold=978.40 | over_mean_only=0.057236 | node_cos=0.902971 | node_disp=0.318321
+3. SGL_RS16625 | observed_over_mean_only_ratio=0.071344 | prob_std=0.001053 | pool_fold=784.93 | over_mean_only=0.071344 | node_cos=0.895630 | node_disp=0.327387
+4. SGL_RS17830 | observed_over_mean_only_ratio=0.072446 | prob_std=0.001662 | pool_fold=772.99 | over_mean_only=0.072446 | node_cos=0.897692 | node_disp=0.314379
+5. SGL_RS09040 | observed_over_mean_only_ratio=0.091956 | prob_std=0.000425 | pool_fold=608.99 | over_mean_only=0.091956 | node_cos=0.903093 | node_disp=0.318167
+6. SGL_RS08620 | observed_over_mean_only_ratio=0.093505 | prob_std=0.001273 | pool_fold=598.90 | over_mean_only=0.093505 | node_cos=0.901133 | node_disp=0.321311
+7. SGL_RS09745 | observed_over_mean_only_ratio=0.095334 | prob_std=0.001520 | pool_fold=587.41 | over_mean_only=0.095334 | node_cos=0.901121 | node_disp=0.313160
+8. SGL_RS07755 | observed_over_mean_only_ratio=0.096599 | prob_std=0.002328 | pool_fold=579.72 | over_mean_only=0.096599 | node_cos=0.900519 | node_disp=0.311332
+9. SGL_RS03900 | observed_over_mean_only_ratio=0.099700 | prob_std=0.000017 | pool_fold=561.68 | over_mean_only=0.099700 | node_cos=0.921650 | node_disp=0.280261
+10. SGL_RS10570 | observed_over_mean_only_ratio=0.100954 | prob_std=0.000522 | pool_fold=554.71 | over_mean_only=0.100954 | node_cos=0.888931 | node_disp=0.338021
+
+## weakest_prepool_homogenization_by_over_mean_only
+1. SGL_RS10015 | observed_over_mean_only_ratio=0.287812 | prob_std=0.007354 | pool_fold=194.57 | over_mean_only=0.287812 | node_cos=0.879463 | node_disp=0.344705
+2. SGL_RS07800 | observed_over_mean_only_ratio=0.274199 | prob_std=0.002642 | pool_fold=204.23 | over_mean_only=0.274199 | node_cos=0.871680 | node_disp=0.356688
+3. SGL_RS15845 | observed_over_mean_only_ratio=0.272571 | prob_std=0.000834 | pool_fold=205.45 | over_mean_only=0.272571 | node_cos=0.837294 | node_disp=0.368656
+4. SGL_RS14050 | observed_over_mean_only_ratio=0.256938 | prob_std=0.000320 | pool_fold=217.95 | over_mean_only=0.256938 | node_cos=0.921215 | node_disp=0.281612
+5. SGL_RS18130 | observed_over_mean_only_ratio=0.256065 | prob_std=0.001151 | pool_fold=218.69 | over_mean_only=0.256065 | node_cos=0.920437 | node_disp=0.282816
+6. SGL_RS16540 | observed_over_mean_only_ratio=0.226405 | prob_std=0.000105 | pool_fold=247.34 | over_mean_only=0.226405 | node_cos=0.922373 | node_disp=0.280025
+7. SGL_RS11800 | observed_over_mean_only_ratio=0.226223 | prob_std=0.002296 | pool_fold=247.54 | over_mean_only=0.226223 | node_cos=0.879469 | node_disp=0.350065
+8. SGL_RS05230 | observed_over_mean_only_ratio=0.225617 | prob_std=0.006384 | pool_fold=248.21 | over_mean_only=0.225617 | node_cos=0.880193 | node_disp=0.333567
+9. SGL_RS16430 | observed_over_mean_only_ratio=0.220178 | prob_std=0.002735 | pool_fold=254.34 | over_mean_only=0.220178 | node_cos=0.898608 | node_disp=0.324431
+10. SGL_RS07605 | observed_over_mean_only_ratio=0.211689 | prob_std=0.002418 | pool_fold=264.54 | over_mean_only=0.211689 | node_cos=0.873628 | node_disp=0.355155
+
+## strongest_within_graph_homogenization_by_node_cosine
+1. SGL_RS16150 | within_graph_node_mean_pairwise_cosine_mean=0.924471 | prob_std=0.000059 | pool_fold=378.17 | over_mean_only=0.148081 | node_cos=0.924471 | node_disp=0.276384
+2. SGL_RS02600 | within_graph_node_mean_pairwise_cosine_mean=0.924305 | prob_std=0.000014 | pool_fold=310.75 | over_mean_only=0.180207 | node_cos=0.924305 | node_disp=0.276462
+3. SGL_RS09080 | within_graph_node_mean_pairwise_cosine_mean=0.924240 | prob_std=0.000128 | pool_fold=330.04 | over_mean_only=0.169677 | node_cos=0.924240 | node_disp=0.276695
+4. SGL_RS07215 | within_graph_node_mean_pairwise_cosine_mean=0.924017 | prob_std=0.000223 | pool_fold=474.92 | over_mean_only=0.117914 | node_cos=0.924017 | node_disp=0.276992
+5. SGL_RS03810 | within_graph_node_mean_pairwise_cosine_mean=0.923730 | prob_std=0.000450 | pool_fold=489.77 | over_mean_only=0.114339 | node_cos=0.923730 | node_disp=0.277457
+6. SGL_RS16540 | within_graph_node_mean_pairwise_cosine_mean=0.922373 | prob_std=0.000105 | pool_fold=247.34 | over_mean_only=0.226405 | node_cos=0.922373 | node_disp=0.280025
+7. SGL_RS09760 | within_graph_node_mean_pairwise_cosine_mean=0.922307 | prob_std=0.000454 | pool_fold=311.34 | over_mean_only=0.179866 | node_cos=0.922307 | node_disp=0.279524
+8. SGL_RS03900 | within_graph_node_mean_pairwise_cosine_mean=0.921650 | prob_std=0.000017 | pool_fold=561.68 | over_mean_only=0.099700 | node_cos=0.921650 | node_disp=0.280261
+9. SGL_RS03195 | within_graph_node_mean_pairwise_cosine_mean=0.921438 | prob_std=0.000574 | pool_fold=344.27 | over_mean_only=0.162665 | node_cos=0.921438 | node_disp=0.281504
+10. SGL_RS14050 | within_graph_node_mean_pairwise_cosine_mean=0.921215 | prob_std=0.000320 | pool_fold=217.95 | over_mean_only=0.256938 | node_cos=0.921215 | node_disp=0.281612
+
+## weakest_within_graph_homogenization_by_node_cosine
+1. SGL_RS15845 | within_graph_node_mean_pairwise_cosine_mean=0.837294 | prob_std=0.000834 | pool_fold=205.45 | over_mean_only=0.272571 | node_cos=0.837294 | node_disp=0.368656
+2. SGL_RS03225 | within_graph_node_mean_pairwise_cosine_mean=0.853618 | prob_std=0.000110 | pool_fold=435.24 | over_mean_only=0.128666 | node_cos=0.853618 | node_disp=0.352773
+3. SGL_RS09755 | within_graph_node_mean_pairwise_cosine_mean=0.856362 | prob_std=0.002100 | pool_fold=399.69 | over_mean_only=0.140107 | node_cos=0.856362 | node_disp=0.349534
+4. SGL_RS14425 | within_graph_node_mean_pairwise_cosine_mean=0.867901 | prob_std=0.004331 | pool_fold=292.77 | over_mean_only=0.191278 | node_cos=0.867901 | node_disp=0.339306
+5. SGL_RS07800 | within_graph_node_mean_pairwise_cosine_mean=0.871680 | prob_std=0.002642 | pool_fold=204.23 | over_mean_only=0.274199 | node_cos=0.871680 | node_disp=0.356688
+6. SGL_RS07605 | within_graph_node_mean_pairwise_cosine_mean=0.873628 | prob_std=0.002418 | pool_fold=264.54 | over_mean_only=0.211689 | node_cos=0.873628 | node_disp=0.355155
+7. SGL_RS08610 | within_graph_node_mean_pairwise_cosine_mean=0.879376 | prob_std=0.003295 | pool_fold=267.90 | over_mean_only=0.209035 | node_cos=0.879376 | node_disp=0.345843
+8. SGL_RS10015 | within_graph_node_mean_pairwise_cosine_mean=0.879463 | prob_std=0.007354 | pool_fold=194.57 | over_mean_only=0.287812 | node_cos=0.879463 | node_disp=0.344705
+9. SGL_RS11800 | within_graph_node_mean_pairwise_cosine_mean=0.879469 | prob_std=0.002296 | pool_fold=247.54 | over_mean_only=0.226223 | node_cos=0.879469 | node_disp=0.350065
+10. SGL_RS05230 | within_graph_node_mean_pairwise_cosine_mean=0.880193 | prob_std=0.006384 | pool_fold=248.21 | over_mean_only=0.225617 | node_cos=0.880193 | node_disp=0.333567
+
+## strongest_pool_collapse_by_fold
+1. SGL_RS11510 | observed_pool_l2_fold=1426.419665 | prob_std=0.000018 | pool_fold=1426.42 | over_mean_only=0.039259 | node_cos=0.894315 | node_disp=0.323798
+2. SGL_RS09075 | observed_pool_l2_fold=978.400520 | prob_std=0.000344 | pool_fold=978.40 | over_mean_only=0.057236 | node_cos=0.902971 | node_disp=0.318321
+3. SGL_RS16625 | observed_pool_l2_fold=784.927900 | prob_std=0.001053 | pool_fold=784.93 | over_mean_only=0.071344 | node_cos=0.895630 | node_disp=0.327387
+4. SGL_RS17830 | observed_pool_l2_fold=772.990666 | prob_std=0.001662 | pool_fold=772.99 | over_mean_only=0.072446 | node_cos=0.897692 | node_disp=0.314379
+5. SGL_RS09040 | observed_pool_l2_fold=608.987582 | prob_std=0.000425 | pool_fold=608.99 | over_mean_only=0.091956 | node_cos=0.903093 | node_disp=0.318167
+6. SGL_RS08620 | observed_pool_l2_fold=598.900483 | prob_std=0.001273 | pool_fold=598.90 | over_mean_only=0.093505 | node_cos=0.901133 | node_disp=0.321311
+7. SGL_RS09745 | observed_pool_l2_fold=587.410771 | prob_std=0.001520 | pool_fold=587.41 | over_mean_only=0.095334 | node_cos=0.901121 | node_disp=0.313160
+8. SGL_RS07755 | observed_pool_l2_fold=579.717696 | prob_std=0.002328 | pool_fold=579.72 | over_mean_only=0.096599 | node_cos=0.900519 | node_disp=0.311332
+9. SGL_RS03900 | observed_pool_l2_fold=561.684957 | prob_std=0.000017 | pool_fold=561.68 | over_mean_only=0.099700 | node_cos=0.921650 | node_disp=0.280261
+10. SGL_RS10570 | observed_pool_l2_fold=554.706983 | prob_std=0.000522 | pool_fold=554.71 | over_mean_only=0.100954 | node_cos=0.888931 | node_disp=0.338021
+
+## weakest_pool_collapse_by_fold
+1. SGL_RS10015 | observed_pool_l2_fold=194.571414 | prob_std=0.007354 | pool_fold=194.57 | over_mean_only=0.287812 | node_cos=0.879463 | node_disp=0.344705
+2. SGL_RS07800 | observed_pool_l2_fold=204.231603 | prob_std=0.002642 | pool_fold=204.23 | over_mean_only=0.274199 | node_cos=0.871680 | node_disp=0.356688
+3. SGL_RS15845 | observed_pool_l2_fold=205.450905 | prob_std=0.000834 | pool_fold=205.45 | over_mean_only=0.272571 | node_cos=0.837294 | node_disp=0.368656
+4. SGL_RS14050 | observed_pool_l2_fold=217.951393 | prob_std=0.000320 | pool_fold=217.95 | over_mean_only=0.256938 | node_cos=0.921215 | node_disp=0.281612
+5. SGL_RS18130 | observed_pool_l2_fold=218.694374 | prob_std=0.001151 | pool_fold=218.69 | over_mean_only=0.256065 | node_cos=0.920437 | node_disp=0.282816
+6. SGL_RS16540 | observed_pool_l2_fold=247.344334 | prob_std=0.000105 | pool_fold=247.34 | over_mean_only=0.226405 | node_cos=0.922373 | node_disp=0.280025
+7. SGL_RS11800 | observed_pool_l2_fold=247.543729 | prob_std=0.002296 | pool_fold=247.54 | over_mean_only=0.226223 | node_cos=0.879469 | node_disp=0.350065
+8. SGL_RS05230 | observed_pool_l2_fold=248.208192 | prob_std=0.006384 | pool_fold=248.21 | over_mean_only=0.225617 | node_cos=0.880193 | node_disp=0.333567
+9. SGL_RS16430 | observed_pool_l2_fold=254.339688 | prob_std=0.002735 | pool_fold=254.34 | over_mean_only=0.220178 | node_cos=0.898608 | node_disp=0.324431
+10. SGL_RS07605 | observed_pool_l2_fold=264.539091 | prob_std=0.002418 | pool_fold=264.54 | over_mean_only=0.211689 | node_cos=0.873628 | node_disp=0.355155
+
+## flattest_prediction_by_prob_std
+1. SGL_RS11825 | prob_std=0.000002 | prob_std=0.000002 | pool_fold=461.35 | over_mean_only=0.121382 | node_cos=0.893938 | node_disp=0.324231
+2. SGL_RS02600 | prob_std=0.000014 | prob_std=0.000014 | pool_fold=310.75 | over_mean_only=0.180207 | node_cos=0.924305 | node_disp=0.276462
+3. SGL_RS08135 | prob_std=0.000014 | prob_std=0.000014 | pool_fold=360.88 | over_mean_only=0.155175 | node_cos=0.882934 | node_disp=0.336881
+4. SGL_RS03900 | prob_std=0.000017 | prob_std=0.000017 | pool_fold=561.68 | over_mean_only=0.099700 | node_cos=0.921650 | node_disp=0.280261
+5. SGL_RS11510 | prob_std=0.000018 | prob_std=0.000018 | pool_fold=1426.42 | over_mean_only=0.039259 | node_cos=0.894315 | node_disp=0.323798
+6. SGL_RS16150 | prob_std=0.000059 | prob_std=0.000059 | pool_fold=378.17 | over_mean_only=0.148081 | node_cos=0.924471 | node_disp=0.276384
+7. SGL_RS07665 | prob_std=0.000061 | prob_std=0.000061 | pool_fold=406.69 | over_mean_only=0.137697 | node_cos=0.895472 | node_disp=0.322868
+8. SGL_RS02560 | prob_std=0.000066 | prob_std=0.000066 | pool_fold=311.53 | over_mean_only=0.179759 | node_cos=0.896469 | node_disp=0.321403
+9. SGL_RS09035 | prob_std=0.000086 | prob_std=0.000086 | pool_fold=340.96 | over_mean_only=0.164240 | node_cos=0.884056 | node_disp=0.340919
+10. SGL_RS16540 | prob_std=0.000105 | prob_std=0.000105 | pool_fold=247.34 | over_mean_only=0.226405 | node_cos=0.922373 | node_disp=0.280025
+
+## most_variable_prediction_by_prob_std
+1. SGL_RS10015 | prob_std=0.007354 | prob_std=0.007354 | pool_fold=194.57 | over_mean_only=0.287812 | node_cos=0.879463 | node_disp=0.344705
+2. SGL_RS05230 | prob_std=0.006384 | prob_std=0.006384 | pool_fold=248.21 | over_mean_only=0.225617 | node_cos=0.880193 | node_disp=0.333567
+3. SGL_RS14425 | prob_std=0.004331 | prob_std=0.004331 | pool_fold=292.77 | over_mean_only=0.191278 | node_cos=0.867901 | node_disp=0.339306
+4. SGL_RS08615 | prob_std=0.003864 | prob_std=0.003864 | pool_fold=266.56 | over_mean_only=0.210087 | node_cos=0.891385 | node_disp=0.322035
+5. SGL_RS11390 | prob_std=0.003482 | prob_std=0.003482 | pool_fold=329.23 | over_mean_only=0.170094 | node_cos=0.895738 | node_disp=0.325782
+6. SGL_RS08610 | prob_std=0.003295 | prob_std=0.003295 | pool_fold=267.90 | over_mean_only=0.209035 | node_cos=0.879376 | node_disp=0.345843
+7. SGL_RS15695 | prob_std=0.002945 | prob_std=0.002945 | pool_fold=272.18 | over_mean_only=0.205747 | node_cos=0.903451 | node_disp=0.311733
+8. SGL_RS16430 | prob_std=0.002735 | prob_std=0.002735 | pool_fold=254.34 | over_mean_only=0.220178 | node_cos=0.898608 | node_disp=0.324431
+9. SGL_RS07800 | prob_std=0.002642 | prob_std=0.002642 | pool_fold=204.23 | over_mean_only=0.274199 | node_cos=0.871680 | node_disp=0.356688
+10. SGL_RS17175 | prob_std=0.002568 | prob_std=0.002568 | pool_fold=300.30 | over_mean_only=0.186482 | node_cos=0.883460 | node_disp=0.338984
+

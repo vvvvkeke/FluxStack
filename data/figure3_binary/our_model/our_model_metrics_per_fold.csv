@@ -1,0 +1,6 @@
+fold,method,meta_model,threshold_mode,threshold,features,n_train,n_test,accuracy,precision,recall,f1,auc
+1,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,fixed,0.5,"gnn_mfg,gnn_fcorr,xgb",132,33,0.9090909090909091,0.8947368421052632,0.9444444444444444,0.918918918918919,0.9777777777777779
+2,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,fixed,0.5,"gnn_mfg,gnn_fcorr,xgb",132,33,0.9393939393939394,0.9047619047619048,1.0,0.95,0.9661654135338347
+3,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,fixed,0.5,"gnn_mfg,gnn_fcorr,xgb",132,33,0.9393939393939394,0.9047619047619048,1.0,0.95,0.9586466165413533
+4,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,fixed,0.5,"gnn_mfg,gnn_fcorr,xgb",132,33,0.7878787878787878,0.7307692307692307,1.0,0.8444444444444444,0.9323308270676691
+5,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,fixed,0.5,"gnn_mfg,gnn_fcorr,xgb",132,33,0.9393939393939394,0.9047619047619048,1.0,0.95,0.9548872180451129

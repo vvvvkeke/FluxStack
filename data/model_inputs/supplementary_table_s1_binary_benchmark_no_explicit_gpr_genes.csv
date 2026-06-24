@@ -1,0 +1,15 @@
+gene_id,label_class,mapped_to_model_gene_list,explicit_reaction_gpr_present,note
+SGL_RS03975,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS09960,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS06305,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS06310,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS17825,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS12620,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS17240,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS06585,Essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS12695,Non-essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS09075,Non-essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS09080,Non-essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS02600,Non-essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS11240,Non-essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.
+SGL_RS02560,Non-essential,True,False,Gene is present in the model gene list but has no reaction association in gene_reaction_rule.

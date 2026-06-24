@@ -1,0 +1,12 @@
+Four-class essentiality is supported by light-dependent phenotypes and function.
+
+Panel A shows the 323 CRISPRi genes in high-light versus low-light fitness
+defect space. Shared essential genes show strong defects in both conditions,
+high-light essential genes are biased toward stronger high-light defects,
+low-light essential genes are biased toward stronger low-light defects, and
+non-essential genes stay closer to the low-defect region. Panel B summarizes
+functional annotation features enriched in each class, linking the phenotypic
+classes to biological modules such as photosynthesis, redox, energy, and
+biosynthetic functions. Panel C uses real representative genes from the
+four-class data set, rather than an artificial photon-limited mutant, to show
+the expected high-light, low-light, shared, and neutral perturbation patterns.

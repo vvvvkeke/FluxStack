@@ -1,0 +1,139 @@
+{
+  "label_definitions": {
+    "diffuse-cancel": "Sample variation is spread across many nodes and is strongly canceled by global mean pooling.",
+    "sparse-residual": "Most remaining variation is concentrated in a small subset of nodes; pooling is not the dominant failure mode.",
+    "front-end-homogenized": "The encoder output is already weak or homogeneous before readout, so pooling adds relatively little additional damage."
+  },
+  "genes": [
+    {
+      "edge_weight_source": "mfg",
+      "gene_id": "SGL_RS03225",
+      "mechanism_class": "diffuse-cancel",
+      "evidence_summary": "variation highly diffuse across nodes; extreme mean-pool cancellation dominates collapse",
+      "metrics": {
+        "top3_node_variation_mass": 0.028181295841932297,
+        "mean_dim_cancellation_ratio": 0.08631466329097748,
+        "mean_signed_cancel_ratio": 0.08490119874477386,
+        "strong_cancel_dim_fraction_lt_0p2": 0.925,
+        "prob_std": 0.001170221424881473
+      }
+    },
+    {
+      "edge_weight_source": "mfg",
+      "gene_id": "SGL_RS12695",
+      "mechanism_class": "diffuse-cancel",
+      "evidence_summary": "variation remains diffuse; strong cancellation after pooling with nearly flat probabilities",
+      "metrics": {
+        "top3_node_variation_mass": 0.06609737873077393,
+        "mean_dim_cancellation_ratio": 0.1958211362361908,
+        "mean_signed_cancel_ratio": 0.1799560934305191,
+        "strong_cancel_dim_fraction_lt_0p2": 0.6090625,
+        "prob_std": 0.0001473573764650002
+      }
+    },
+    {
+      "edge_weight_source": "mfg",
+      "gene_id": "SGL_RS02600",
+      "mechanism_class": "diffuse-cancel",
+      "evidence_summary": "less extreme but still diffuse node variation with substantial pooling cancellation",
+      "metrics": {
+        "top3_node_variation_mass": 0.1265653371810913,
+        "mean_dim_cancellation_ratio": 0.2563539743423462,
+        "mean_signed_cancel_ratio": 0.2535865306854248,
+        "strong_cancel_dim_fraction_lt_0p2": 0.3021875,
+        "prob_std": 0.00012090450779634232
+      }
+    },
+    {
+      "edge_weight_source": "mfg",
+      "gene_id": "SGL_RS03195",
+      "mechanism_class": "diffuse-cancel",
+      "evidence_summary": "very diffuse node variation; strong pooling cancellation remains the primary mechanism",
+      "metrics": {
+        "top3_node_variation_mass": 0.03268030285835266,
+        "mean_dim_cancellation_ratio": 0.147666335105896,
+        "mean_signed_cancel_ratio": 0.1371474415063858,
+        "strong_cancel_dim_fraction_lt_0p2": 0.7746875,
+        "prob_std": 0.0028756895491631744
+      }
+    },
+    {
+      "edge_weight_source": "mfg",
+      "gene_id": "SGL_RS16540",
+      "mechanism_class": "diffuse-cancel",
+      "evidence_summary": "diffuse node variation with broad cancellation across dimensions during mean pooling",
+      "metrics": {
+        "top3_node_variation_mass": 0.03051876276731491,
+        "mean_dim_cancellation_ratio": 0.17477117478847504,
+        "mean_signed_cancel_ratio": 0.15877977013587952,
+        "strong_cancel_dim_fraction_lt_0p2": 0.61125,
+        "prob_std": 0.0014009099589378144
+      }
+    },
+    {
+      "edge_weight_source": "flux_corr",
+      "gene_id": "SGL_RS11510",
+      "mechanism_class": "sparse-residual",
+      "evidence_summary": "most residual variation is concentrated in a few nodes; pooling is secondary",
+      "metrics": {
+        "top3_node_variation_mass": 0.9148650169372559,
+        "mean_dim_cancellation_ratio": 0.3740590512752533,
+        "mean_signed_cancel_ratio": 0.3749562203884125,
+        "strong_cancel_dim_fraction_lt_0p2": 0.301875,
+        "prob_std": 0.00003363597738162479
+      }
+    },
+    {
+      "edge_weight_source": "flux_corr",
+      "gene_id": "SGL_RS09075",
+      "mechanism_class": "sparse-residual",
+      "evidence_summary": "residual signal is highly localized to a few nodes with only moderate cancellation",
+      "metrics": {
+        "top3_node_variation_mass": 0.9121344685554504,
+        "mean_dim_cancellation_ratio": 0.3654821813106537,
+        "mean_signed_cancel_ratio": 0.3841131329536438,
+        "strong_cancel_dim_fraction_lt_0p2": 0.309375,
+        "prob_std": 0.0000894921727159727
+      }
+    },
+    {
+      "edge_weight_source": "flux_corr",
+      "gene_id": "SGL_RS16625",
+      "mechanism_class": "sparse-residual",
+      "evidence_summary": "remaining sample variation is partly localized and survives pooling relatively well",
+      "metrics": {
+        "top3_node_variation_mass": 0.2561990022659302,
+        "mean_dim_cancellation_ratio": 0.6545449495315552,
+        "mean_signed_cancel_ratio": 0.651944100856781,
+        "strong_cancel_dim_fraction_lt_0p2": 0.0978125,
+        "prob_std": 0.0014944441468985603
+      }
+    },
+    {
+      "edge_weight_source": "flux_corr",
+      "gene_id": "SGL_RS03900",
+      "mechanism_class": "front-end-homogenized",
+      "evidence_summary": "pooling preserves most of the already-weak variation, indicating pre-pool homogenization",
+      "metrics": {
+        "top3_node_variation_mass": 0.05612567812204361,
+        "mean_dim_cancellation_ratio": 0.8005645871162415,
+        "mean_signed_cancel_ratio": 0.6509206891059875,
+        "strong_cancel_dim_fraction_lt_0p2": 0.1496875,
+        "prob_std": 0.00004630503008021217
+      }
+    },
+    {
+      "edge_weight_source": "flux_corr",
+      "gene_id": "SGL_RS02600",
+      "mechanism_class": "front-end-homogenized",
+      "evidence_summary": "some localized variation remains, but graph-level signal is already too weak before readout",
+      "metrics": {
+        "top3_node_variation_mass": 0.38641390204429626,
+        "mean_dim_cancellation_ratio": 0.5193073749542236,
+        "mean_signed_cancel_ratio": 0.48180270195007324,
+        "strong_cancel_dim_fraction_lt_0p2": 0.1828125,
+        "prob_std": 0.0000025556524502243782
+      }
+    }
+  ]
+}

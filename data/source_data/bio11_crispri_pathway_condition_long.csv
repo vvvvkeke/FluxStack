@@ -1,0 +1,1309 @@
+gene_name,locus,pathway,condition,fitness,condition_label
+aspC,sll0006,Energy,"fitness_HC, HL",-0.7135470787290404,"HC/HL
+(~300 μmol/m²/s)"
+hemL gsa sll0017,sll0017,Amino acid,"fitness_HC, HL",-1.3758538460041994,"HC/HL
+(~300 μmol/m²/s)"
+fbaA fda sll0018,sll0018,Carbon fixation,"fitness_HC, HL",-3.6141431514000057,"HC/HL
+(~300 μmol/m²/s)"
+ndhF,sll0026,Photosynthesis,"fitness_HC, HL",1.0256737965683025,"HC/HL
+(~300 μmol/m²/s)"
+ndhD,sll0027,Photosynthesis,"fitness_HC, HL",1.0799713193063178,"HC/HL
+(~300 μmol/m²/s)"
+accC,sll0053,Carbon fixation,"fitness_HC, HL",-2.6079924664803285,"HC/HL
+(~300 μmol/m²/s)"
+ilvH ilvN sll0065,sll0065,Carbon fixation,"fitness_HC, HL",-2.712825281980428,"HC/HL
+(~300 μmol/m²/s)"
+thrS sll0078,sll0078,Amino acid,"fitness_HC, HL",-3.332807621097522,"HC/HL
+(~300 μmol/m²/s)"
+argC sll0080,sll0080,Amino acid,"fitness_HC, HL",-1.254983489345121,"HC/HL
+(~300 μmol/m²/s)"
+sll0108,sll0108,Transport,"fitness_HC, HL",-0.9289359096764088,"HC/HL
+(~300 μmol/m²/s)"
+gltX sll0179,sll0179,Amino acid,"fitness_HC, HL",-2.8498223877724667,"HC/HL
+(~300 μmol/m²/s)"
+dfa2 sll0217,sll0217,Photosynthesis,"fitness_HC, HL",0.1391296797600227,"HC/HL
+(~300 μmol/m²/s)"
+dfa4 sll0219,sll0219,Photosynthesis,"fitness_HC, HL",0.0748892106601031,"HC/HL
+(~300 μmol/m²/s)"
+glmS sll0220,sll0220,Amino acid,"fitness_HC, HL",-2.04103560626628,"HC/HL
+(~300 μmol/m²/s)"
+ndhB sll0223,sll0223,Photosynthesis,"fitness_HC, HL",-0.155898293787586,"HC/HL
+(~300 μmol/m²/s)"
+psbV petK sll0258,sll0258,Photosynthesis,"fitness_HC, HL",0.6328026024344963,"HC/HL
+(~300 μmol/m²/s)"
+accD zfpA sll0336,sll0336,Carbon fixation,"fitness_HC, HL",-3.4406108022739628,"HC/HL
+(~300 μmol/m²/s)"
+alaS sll0362,sll0362,Nucleotide,"fitness_HC, HL",-2.9089329353314457,"HC/HL
+(~300 μmol/m²/s)"
+carB sll0370,sll0370,Amino acid,"fitness_HC, HL",-3.6886318178441337,"HC/HL
+(~300 μmol/m²/s)"
+proA1 proA sll0373,sll0373,Amino acid,"fitness_HC, HL",-1.2067702356718957,"HC/HL
+(~300 μmol/m²/s)"
+lpxA sll0379,sll0379,Lipid,"fitness_HC, HL",-5.394639662501635,"HC/HL
+(~300 μmol/m²/s)"
+gltA sll0401,sll0401,Energy,"fitness_HC, HL",-1.024694591316036,"HC/HL
+(~300 μmol/m²/s)"
+aspC sll0402,sll0402,Amino acid,"fitness_HC, HL",-2.687242419522657,"HC/HL
+(~300 μmol/m²/s)"
+psbO sll0427,sll0427,Photosynthesis,"fitness_HC, HL",0.411764368619484,"HC/HL
+(~300 μmol/m²/s)"
+pheS sll0454,sll0454,Amino acid,"fitness_HC, HL",-3.1992017539012587,"HC/HL
+(~300 μmol/m²/s)"
+proA2 sll0461,sll0461,Amino acid,"fitness_HC, HL",-1.032798118872042,"HC/HL
+(~300 μmol/m²/s)"
+lysA sll0504,sll0504,Carbon fixation,"fitness_HC, HL",-4.736912309814817,"HC/HL
+(~300 μmol/m²/s)"
+ndhA sll0519,sll0519,Photosynthesis,"fitness_HC, HL",-0.4361255590742424,"HC/HL
+(~300 μmol/m²/s)"
+ndhI sll0520,sll0520,Photosynthesis,"fitness_HC, HL",-0.0538244994166205,"HC/HL
+(~300 μmol/m²/s)"
+ndhG sll0521,sll0521,Photosynthesis,"fitness_HC, HL",-0.5296897749887425,"HC/HL
+(~300 μmol/m²/s)"
+ndhE sll0522,sll0522,Photosynthesis,"fitness_HC, HL",-0.107264978813239,"HC/HL
+(~300 μmol/m²/s)"
+ftrC sll0554,sll0554,Photosynthesis,"fitness_HC, HL",-1.7372521350356256,"HC/HL
+(~300 μmol/m²/s)"
+purK sll0578,sll0578,Carbon fixation,"fitness_HC, HL",-2.425678816339719,"HC/HL
+(~300 μmol/m²/s)"
+glk sll0593,sll0593,Energy,"fitness_HC, HL",-0.4495376376200375,"HC/HL
+(~300 μmol/m²/s)"
+menD sll0603,sll0603,Carbon fixation,"fitness_HC, HL",-0.635832422240426,"HC/HL
+(~300 μmol/m²/s)"
+mraY sll0657,sll0657,Amino acid,"fitness_HC, HL",-2.635808159509232,"HC/HL
+(~300 μmol/m²/s)"
+pstS,sll0680,Transport,"fitness_HC, HL",-2.474606729354528,"HC/HL
+(~300 μmol/m²/s)"
+pstC,sll0681,Transport,"fitness_HC, HL",-2.2493379326583813,"HC/HL
+(~300 μmol/m²/s)"
+pstA,sll0682,Transport,"fitness_HC, HL",-3.1462421855874325,"HC/HL
+(~300 μmol/m²/s)"
+pstB1 sll0683,sll0683,Transport,"fitness_HC, HL",-2.1910240143218576,"HC/HL
+(~300 μmol/m²/s)"
+pstB2 sll0684,sll0684,Transport,"fitness_HC, HL",-2.679356376347355,"HC/HL
+(~300 μmol/m²/s)"
+nhaS3 sll0689,sll0689,Energy,"fitness_HC, HL",3.456419506447231,"HC/HL
+(~300 μmol/m²/s)"
+nifS,sll0704,Amino acid,"fitness_HC, HL",0.2254377931574268,"HC/HL
+(~300 μmol/m²/s)"
+pgm,sll0726,Energy,"fitness_HC, HL",0.0598685850746084,"HC/HL
+(~300 μmol/m²/s)"
+accA sll0728,sll0728,Carbon fixation,"fitness_HC, HL",-3.6575198590171984,"HC/HL
+(~300 μmol/m²/s)"
+purF sll0757,sll0757,Amino acid,"fitness_HC, HL",-3.7269803090966,"HC/HL
+(~300 μmol/m²/s)"
+rpe sll0807,sll0807,Carbon fixation,"fitness_HC, HL",-0.0082105903446722,"HC/HL
+(~300 μmol/m²/s)"
+pyrF sll0838,sll0838,Carbon fixation,"fitness_HC, HL",-2.6290574418178974,"HC/HL
+(~300 μmol/m²/s)"
+psbD sll0849,sll0849,Photosynthesis,"fitness_HC, HL",-0.4904996627363565,"HC/HL
+(~300 μmol/m²/s)"
+psbC sll0851,sll0851,Photosynthesis,"fitness_HC, HL",-2.2508600700399906,"HC/HL
+(~300 μmol/m²/s)"
+hisG sll0900,sll0900,Energy,"fitness_HC, HL",-2.239091233265432,"HC/HL
+(~300 μmol/m²/s)"
+purE sll0901,sll0901,Carbon fixation,"fitness_HC, HL",-1.0964981813040726,"HC/HL
+(~300 μmol/m²/s)"
+ppc sll0920,sll0920,Carbon fixation,"fitness_HC, HL",-4.134013260971656,"HC/HL
+(~300 μmol/m²/s)"
+metK sll0927,sll0927,Energy,"fitness_HC, HL",-0.9379012195725548,"HC/HL
+(~300 μmol/m²/s)"
+apcD sll0928,sll0928,Photosynthesis,"fitness_HC, HL",0.2397334456544562,"HC/HL
+(~300 μmol/m²/s)"
+purL sll1056,sll1056,Amino acid,"fitness_HC, HL",-2.336013456968307,"HC/HL
+(~300 μmol/m²/s)"
+fabF sll1069,sll1069,Lipid,"fitness_HC, HL",-3.124571950708704,"HC/HL
+(~300 μmol/m²/s)"
+tktA,sll1070,Carbon fixation,"fitness_HC, HL",-3.752291349610472,"HC/HL
+(~300 μmol/m²/s)"
+leuS sll1074,sll1074,Nucleotide,"fitness_HC, HL",-3.9990598331921854,"HC/HL
+(~300 μmol/m²/s)"
+fusB fus sll1098,sll1098,Nucleotide,"fitness_HC, HL",-3.2674187878084178,"HC/HL
+(~300 μmol/m²/s)"
+tuf tufA sll1099,sll1099,Nucleotide,"fitness_HC, HL",-4.602882608828515,"HC/HL
+(~300 μmol/m²/s)"
+thrC sll1172,sll1172,Amino acid,"fitness_HC, HL",-4.417671656133388,"HC/HL
+(~300 μmol/m²/s)"
+petC,sll1182,Photosynthesis,"fitness_HC, HL",-0.2648736007894153,"HC/HL
+(~300 μmol/m²/s)"
+psbU sll1194,sll1194,Photosynthesis,"fitness_HC, HL",1.059156554455554,"HC/HL
+(~300 μmol/m²/s)"
+acsF1 sll1214,sll1214,Energy,"fitness_HC, HL",-1.8995664057133368,"HC/HL
+(~300 μmol/m²/s)"
+ahcY sll1234,sll1234,Energy,"fitness_HC, HL",-1.825842748425968,"HC/HL
+(~300 μmol/m²/s)"
+ndhN sll1262,sll1262,Photosynthesis,"fitness_HC, HL",0.3981067983760544,"HC/HL
+(~300 μmol/m²/s)"
+pyk2 sll1275,sll1275,Energy,"fitness_HC, HL",-2.9165404464207545,"HC/HL
+(~300 μmol/m²/s)"
+petC2 sll1316,sll1316,Photosynthesis,"fitness_HC, HL",-2.891445948697547,"HC/HL
+(~300 μmol/m²/s)"
+petA sll1317,sll1317,Photosynthesis,"fitness_HC, HL",-2.3573450451209297,"HC/HL
+(~300 μmol/m²/s)"
+atpI sll1321,sll1321,Photosynthesis,"fitness_HC, HL",-5.0533686852684845,"HC/HL
+(~300 μmol/m²/s)"
+atpB atpI sll1322,sll1322,Photosynthesis,"fitness_HC, HL",-5.720091583285703,"HC/HL
+(~300 μmol/m²/s)"
+atpF2 atpG sll1323,sll1323,Photosynthesis,"fitness_HC, HL",-4.703147638400692,"HC/HL
+(~300 μmol/m²/s)"
+atpF sll1324,sll1324,Photosynthesis,"fitness_HC, HL",-6.10591749036522,"HC/HL
+(~300 μmol/m²/s)"
+atpH atpD sll1325,sll1325,Photosynthesis,"fitness_HC, HL",-6.497496500135417,"HC/HL
+(~300 μmol/m²/s)"
+atpA sll1326,sll1326,Photosynthesis,"fitness_HC, HL",-5.24514620280668,"HC/HL
+(~300 μmol/m²/s)"
+atpG atpC sll1327,sll1327,Photosynthesis,"fitness_HC, HL",-3.656929547033764,"HC/HL
+(~300 μmol/m²/s)"
+gap2 sll1342,sll1342,Carbon fixation,"fitness_HC, HL",-0.8157215874034836,"HC/HL
+(~300 μmol/m²/s)"
+ileS sll1362,sll1362,Amino acid,"fitness_HC, HL",-4.526558206695179,"HC/HL
+(~300 μmol/m²/s)"
+ilvC sll1363,sll1363,Lipid,"fitness_HC, HL",-2.7931185960526674,"HC/HL
+(~300 μmol/m²/s)"
+sll1377,sll1377,Lipid,"fitness_HC, HL",-4.355561313094765,"HC/HL
+(~300 μmol/m²/s)"
+proS sll1425,sll1425,Nucleotide,"fitness_HC, HL",-3.220644298626156,"HC/HL
+(~300 μmol/m²/s)"
+gatB sll1435,sll1435,Amino acid,"fitness_HC, HL",-5.331493176555406,"HC/HL
+(~300 μmol/m²/s)"
+pyrG sll1443,sll1443,Amino acid,"fitness_HC, HL",-4.0255717091573056,"HC/HL
+(~300 μmol/m²/s)"
+narB sll1454,sll1454,Photosynthesis,"fitness_HC, HL",0.3456280949593291,"HC/HL
+(~300 μmol/m²/s)"
+leuC sll1470,sll1470,Energy,"fitness_HC, HL",-1.4523151566636885,"HC/HL
+(~300 μmol/m²/s)"
+sll1496,sll1496,Nucleotide,"fitness_HC, HL",0.2801628887824067,"HC/HL
+(~300 μmol/m²/s)"
+carA sll1498,sll1498,Amino acid,"fitness_HC, HL",-2.9572840934695463,"HC/HL
+(~300 μmol/m²/s)"
+gltS sll1499,sll1499,Photosynthesis,"fitness_HC, HL",0.4686898325650535,"HC/HL
+(~300 μmol/m²/s)"
+prk ptk sll1525,sll1525,Carbon fixation,"fitness_HC, HL",-2.155558880383893,"HC/HL
+(~300 μmol/m²/s)"
+putA,sll1561,Photosynthesis,"fitness_HC, HL",0.0387002116288292,"HC/HL
+(~300 μmol/m²/s)"
+cpcB sll1577,sll1577,Photosynthesis,"fitness_HC, HL",1.785198914875395,"HC/HL
+(~300 μmol/m²/s)"
+cpcA sll1578,sll1578,Photosynthesis,"fitness_HC, HL",1.6246174074414286,"HC/HL
+(~300 μmol/m²/s)"
+cpcC2 sll1579,sll1579,Photosynthesis,"fitness_HC, HL",-1.364741892276043,"HC/HL
+(~300 μmol/m²/s)"
+cpcC1 sll1580,sll1580,Photosynthesis,"fitness_HC, HL",-1.3782146990535464,"HC/HL
+(~300 μmol/m²/s)"
+fabZ sll1605,sll1605,Lipid,"fitness_HC, HL",-4.54897444112569,"HC/HL
+(~300 μmol/m²/s)"
+pheA,sll1662,Energy,"fitness_HC, HL",-3.571057835832561,"HC/HL
+(~300 μmol/m²/s)"
+thrC,sll1688,Amino acid,"fitness_HC, HL",-3.087994463561667,"HC/HL
+(~300 μmol/m²/s)"
+gdh,sll1709,Energy,"fitness_HC, HL",-0.9985839266635,"HC/HL
+(~300 μmol/m²/s)"
+ndhF,sll1732,Photosynthesis,"fitness_HC, HL",0.2741553174756668,"HC/HL
+(~300 μmol/m²/s)"
+ndhD3,sll1733,Photosynthesis,"fitness_HC, HL",0.1251979764583492,"HC/HL
+(~300 μmol/m²/s)"
+sll1734,sll1734,Photosynthesis,"fitness_HC, HL",0.2168990789273501,"HC/HL
+(~300 μmol/m²/s)"
+sll1735,sll1735,Photosynthesis,"fitness_HC, HL",0.0630206752056417,"HC/HL
+(~300 μmol/m²/s)"
+adk1 sll1815,sll1815,Nucleotide,"fitness_HC, HL",-6.250469013170892,"HC/HL
+(~300 μmol/m²/s)"
+purA sll1823,sll1823,Energy,"fitness_HC, HL",-3.689335886518528,"HC/HL
+(~300 μmol/m²/s)"
+ftsI,sll1833,Carbon fixation,"fitness_HC, HL",-1.5766663735524555,"HC/HL
+(~300 μmol/m²/s)"
+sll1878,sll1878,Transport,"fitness_HC, HL",-0.200007603293663,"HC/HL
+(~300 μmol/m²/s)"
+hisF sll1893,sll1893,Lipid,"fitness_HC, HL",-2.717523824535096,"HC/HL
+(~300 μmol/m²/s)"
+serA sll1908,sll1908,Energy,"fitness_HC, HL",-2.1701562802666854,"HC/HL
+(~300 μmol/m²/s)"
+glyA sll1931,sll1931,Amino acid,"fitness_HC, HL",-2.642007878153363,"HC/HL
+(~300 μmol/m²/s)"
+hisC sll1958,sll1958,Amino acid,"fitness_HC, HL",-3.1520597658104017,"HC/HL
+(~300 μmol/m²/s)"
+cbbL rbcL slr0009,slr0009,Carbon fixation,"fitness_HC, HL",-2.307472225195606,"HC/HL
+(~300 μmol/m²/s)"
+cbbS rbcS slr0012,slr0012,Carbon fixation,"fitness_HC, HL",-1.3572642028434982,"HC/HL
+(~300 μmol/m²/s)"
+murA murZ slr0017,slr0017,Carbon fixation,"fitness_HC, HL",-3.1400766382842478,"HC/HL
+(~300 μmol/m²/s)"
+ilvE slr0032,slr0032,Amino acid,"fitness_HC, HL",-1.92938723763552,"HC/HL
+(~300 μmol/m²/s)"
+cmpA slr0040,slr0040,Transport,"fitness_HC, HL",-1.6919725607798253,"HC/HL
+(~300 μmol/m²/s)"
+cmpB slr0041,slr0041,Transport,"fitness_HC, HL",-0.1665038174971952,"HC/HL
+(~300 μmol/m²/s)"
+cmpC slr0043,slr0043,Transport,"fitness_HC, HL",0.3339915784848427,"HC/HL
+(~300 μmol/m²/s)"
+pcyA slr0116,slr0116,Photosynthesis,"fitness_HC, HL",-1.8471169476070368,"HC/HL
+(~300 μmol/m²/s)"
+thiC slr0118,slr0118,Amino acid,"fitness_HC, HL",-1.9259241507140257,"HC/HL
+(~300 μmol/m²/s)"
+metH slr0212,slr0212,Amino acid,"fitness_HC, HL",-2.1238274313979195,"HC/HL
+(~300 μmol/m²/s)"
+guaA slr0213,slr0213,Nucleotide,"fitness_HC, HL",-3.847306548218569,"HC/HL
+(~300 μmol/m²/s)"
+ndhH slr0261,slr0261,Photosynthesis,"fitness_HC, HL",-1.5853559363549738,"HC/HL
+(~300 μmol/m²/s)"
+gcvP slr0293,slr0293,Amino acid,"fitness_HC, HL",-3.6245463802952265,"HC/HL
+(~300 μmol/m²/s)"
+ndhD1 ndhD slr0331,slr0331,Photosynthesis,"fitness_HC, HL",-0.8911309370484651,"HC/HL
+(~300 μmol/m²/s)"
+apcE slr0335,slr0335,Photosynthesis,"fitness_HC, HL",0.8731792145296878,"HC/HL
+(~300 μmol/m²/s)"
+petB slr0342,slr0342,Photosynthesis,"fitness_HC, HL",-2.1263234043389683,"HC/HL
+(~300 μmol/m²/s)"
+petD slr0343,slr0343,Photosynthesis,"fitness_HC, HL",-2.8570399044180936,"HC/HL
+(~300 μmol/m²/s)"
+hisS slr0357,slr0357,Amino acid,"fitness_HC, HL",-4.0233824877224365,"HC/HL
+(~300 μmol/m²/s)"
+tmk slr0379,slr0379,Energy,"fitness_HC, HL",-2.619483347019441,"HC/HL
+(~300 μmol/m²/s)"
+pgk slr0394,slr0394,Carbon fixation,"fitness_HC, HL",0.6629942471371291,"HC/HL
+(~300 μmol/m²/s)"
+nhaS5 napA slr0415,slr0415,Energy,"fitness_HC, HL",0.1219672841979355,"HC/HL
+(~300 μmol/m²/s)"
+accB,slr0435,Carbon fixation,"fitness_HC, HL",-2.8286356353257127,"HC/HL
+(~300 μmol/m²/s)"
+aroA slr0444,slr0444,Carbon fixation,"fitness_HC, HL",-3.592666740659377,"HC/HL
+(~300 μmol/m²/s)"
+amiC,slr0447,Transport,"fitness_HC, HL",0.6076714585327592,"HC/HL
+(~300 μmol/m²/s)"
+murJ mviN slr0488,slr0488,Carbon fixation,"fitness_HC, HL",-1.0116332036404678,"HC/HL
+(~300 μmol/m²/s)"
+hisB slr0500,slr0500,Lipid,"fitness_HC, HL",-4.986967865003107,"HC/HL
+(~300 μmol/m²/s)"
+purS slr0519,slr0519,Amino acid,"fitness_HC, HL",-3.8555975440401022,"HC/HL
+(~300 μmol/m²/s)"
+purQ slr0520,slr0520,Amino acid,"fitness_HC, HL",-3.077543893817885,"HC/HL
+(~300 μmol/m²/s)"
+chlM slr0525,slr0525,Energy,"fitness_HC, HL",-2.902773654995676,"HC/HL
+(~300 μmol/m²/s)"
+murE slr0528,slr0528,Amino acid,"fitness_HC, HL",-2.3977876271249525,"HC/HL
+(~300 μmol/m²/s)"
+hemE slr0536,slr0536,Carbon fixation,"fitness_HC, HL",-1.9003582645800132,"HC/HL
+(~300 μmol/m²/s)"
+trpB slr0543,slr0543,Amino acid,"fitness_HC, HL",-3.2915654389639317,"HC/HL
+(~300 μmol/m²/s)"
+trpC slr0546,slr0546,Lipid,"fitness_HC, HL",-1.9065473801993864,"HC/HL
+(~300 μmol/m²/s)"
+valS slr0557,slr0557,Nucleotide,"fitness_HC, HL",-3.35332534683849,"HC/HL
+(~300 μmol/m²/s)"
+natB,slr0559,Amino acid,"fitness_HC, HL",1.0633318832396803,"HC/HL
+(~300 μmol/m²/s)"
+slr0600,slr0600,Energy,"fitness_HC, HL",1.1063771243796638,"HC/HL
+(~300 μmol/m²/s)"
+hisI hisIE slr0608,slr0608,Energy,"fitness_HC, HL",-3.4829458643186357,"HC/HL
+(~300 μmol/m²/s)"
+glyQ slr0638,slr0638,Nucleotide,"fitness_HC, HL",-2.316347381395089,"HC/HL
+(~300 μmol/m²/s)"
+metG metS slr0649,slr0649,Amino acid,"fitness_HC, HL",-2.521530180261147,"HC/HL
+(~300 μmol/m²/s)"
+hisA slr0652,slr0652,Amino acid,"fitness_HC, HL",-0.5496656464168551,"HC/HL
+(~300 μmol/m²/s)"
+cysC slr0676,slr0676,Nucleotide,"fitness_HC, HL",-1.880491139211277,"HC/HL
+(~300 μmol/m²/s)"
+eno slr0752,slr0752,Energy,"fitness_HC, HL",-2.5349440129871086,"HC/HL
+(~300 μmol/m²/s)"
+lpxD slr0776,slr0776,Lipid,"fitness_HC, HL",-2.887213859343534,"HC/HL
+(~300 μmol/m²/s)"
+dacB,slr0804,Carbon fixation,"fitness_HC, HL",-0.5320676848880072,"HC/HL
+(~300 μmol/m²/s)"
+ndhF slr0844,slr0844,Photosynthesis,"fitness_HC, HL",-1.51336124862055,"HC/HL
+(~300 μmol/m²/s)"
+gatA slr0877,slr0877,Amino acid,"fitness_HC, HL",-2.252194434103112,"HC/HL
+(~300 μmol/m²/s)"
+nirA,slr0898,Photosynthesis,"fitness_HC, HL",-0.1721913575432817,"HC/HL
+(~300 μmol/m²/s)"
+psbB slr0906,slr0906,Photosynthesis,"fitness_HC, HL",0.7699567337568178,"HC/HL
+(~300 μmol/m²/s)"
+slr0909,slr0909,Carbon fixation,"fitness_HC, HL",0.0416939241190522,"HC/HL
+(~300 μmol/m²/s)"
+bioF slr0917,slr0917,Amino acid,"fitness_HC, HL",-4.770060957967198,"HC/HL
+(~300 μmol/m²/s)"
+psbD sll0849,slr0927,Photosynthesis,"fitness_HC, HL",-0.2853208595893955,"HC/HL
+(~300 μmol/m²/s)"
+cysS slr0958,slr0958,Amino acid,"fitness_HC, HL",-2.9921111355192944,"HC/HL
+(~300 μmol/m²/s)"
+sir slr0963,slr0963,Photosynthesis,"fitness_HC, HL",-2.157518773004029,"HC/HL
+(~300 μmol/m²/s)"
+argD slr1022,slr1022,Amino acid,"fitness_HC, HL",-2.773487094587771,"HC/HL
+(~300 μmol/m²/s)"
+fabI envM slr1051,slr1051,Energy,"fitness_HC, HL",-1.621720660716513,"HC/HL
+(~300 μmol/m²/s)"
+folK slr1093,slr1093,Amino acid,"fitness_HC, HL",-1.9014641833106969,"HC/HL
+(~300 μmol/m²/s)"
+ubiX slr1099,slr1099,Photosynthesis,"fitness_HC, HL",-0.6713041438478107,"HC/HL
+(~300 μmol/m²/s)"
+gmk slr1123,slr1123,Energy,"fitness_HC, HL",-1.927134760992781,"HC/HL
+(~300 μmol/m²/s)"
+nrdA slr1164,slr1164,Transport,"fitness_HC, HL",-6.143778762761976,"HC/HL
+(~300 μmol/m²/s)"
+sat slr1165,slr1165,Nucleotide,"fitness_HC, HL",-4.071111413246892,"HC/HL
+(~300 μmol/m²/s)"
+glgC agp slr1176,slr1176,Nucleotide,"fitness_HC, HL",-0.7507398358034106,"HC/HL
+(~300 μmol/m²/s)"
+purC slr1226,slr1226,Energy,"fitness_HC, HL",-3.687396597312033,"HC/HL
+(~300 μmol/m²/s)"
+ndhC slr1279,slr1279,Photosynthesis,"fitness_HC, HL",-0.3607027061639959,"HC/HL
+(~300 μmol/m²/s)"
+ndhK1 psbG slr1280,slr1280,Photosynthesis,"fitness_HC, HL",-0.3781473385849964,"HC/HL
+(~300 μmol/m²/s)"
+ndhJ slr1281,slr1281,Photosynthesis,"fitness_HC, HL",-0.0425523458034582,"HC/HL
+(~300 μmol/m²/s)"
+slr1302,slr1302,Photosynthesis,"fitness_HC, HL",1.052094977472004,"HC/HL
+(~300 μmol/m²/s)"
+atpD atpB slr1329,slr1329,Photosynthesis,"fitness_HC, HL",-7.261775561493764,"HC/HL
+(~300 μmol/m²/s)"
+atpC atpE slr1330,slr1330,Photosynthesis,"fitness_HC, HL",-3.600550275685848,"HC/HL
+(~300 μmol/m²/s)"
+cysE slr1348,slr1348,Amino acid,"fitness_HC, HL",-1.3198024261907086,"HC/HL
+(~300 μmol/m²/s)"
+pyrD slr1418,slr1418,Energy,"fitness_HC, HL",-1.566224855019007,"HC/HL
+(~300 μmol/m²/s)"
+murB slr1424,slr1424,Energy,"fitness_HC, HL",-2.6253721965692667,"HC/HL
+(~300 μmol/m²/s)"
+apcF slr1459,slr1459,Photosynthesis,"fitness_HC, HL",-0.1597237443804691,"HC/HL
+(~300 μmol/m²/s)"
+fusA fus slr1463,slr1463,Nucleotide,"fitness_HC, HL",-0.3394190108226573,"HC/HL
+(~300 μmol/m²/s)"
+slr1512,slr1512,Transport,"fitness_HC, HL",-0.3298790255128791,"HC/HL
+(~300 μmol/m²/s)"
+leuB slr1517,slr1517,Energy,"fitness_HC, HL",-4.022708508349954,"HC/HL
+(~300 μmol/m²/s)"
+lysS slr1550,slr1550,Nucleotide,"fitness_HC, HL",-3.879976771828711,"HC/HL
+(~300 μmol/m²/s)"
+hisZ hisS2 slr1560,slr1560,Energy,"fitness_HC, HL",-1.8307970560816056,"HC/HL
+(~300 μmol/m²/s)"
+ndhM slr1623,slr1623,Photosynthesis,"fitness_HC, HL",-0.5973460543391298,"HC/HL
+(~300 μmol/m²/s)"
+nadE slr1691,slr1691,Nucleotide,"fitness_HC, HL",-0.0416170408301628,"HC/HL
+(~300 μmol/m²/s)"
+drgA slr1719,slr1719,Energy,"fitness_HC, HL",-1.4101636670565514,"HC/HL
+(~300 μmol/m²/s)"
+aspS slr1720,slr1720,Amino acid,"fitness_HC, HL",-2.5552075432260737,"HC/HL
+(~300 μmol/m²/s)"
+murI slr1746,slr1746,Amino acid,"fitness_HC, HL",-1.2916903287145256,"HC/HL
+(~300 μmol/m²/s)"
+slr1748,slr1748,Energy,"fitness_HC, HL",-0.1974907004689507,"HC/HL
+(~300 μmol/m²/s)"
+glnA slr1756,slr1756,Amino acid,"fitness_HC, HL",1.5846977552528323,"HC/HL
+(~300 μmol/m²/s)"
+cysH slr1791,slr1791,Nucleotide,"fitness_HC, HL",-1.3686903180139227,"HC/HL
+(~300 μmol/m²/s)"
+tal talB slr1793,slr1793,Carbon fixation,"fitness_HC, HL",0.2385745856936189,"HC/HL
+(~300 μmol/m²/s)"
+hemA slr1808,slr1808,Amino acid,"fitness_HC, HL",-1.37178889109075,"HC/HL
+(~300 μmol/m²/s)"
+cysK slr1842,slr1842,Amino acid,"fitness_HC, HL",0.1828637740463111,"HC/HL
+(~300 μmol/m²/s)"
+hisD slr1848,slr1848,Amino acid,"fitness_HC, HL",-0.905401605245016,"HC/HL
+(~300 μmol/m²/s)"
+trpS slr1884,slr1884,Amino acid,"fitness_HC, HL",-3.3680272883751408,"HC/HL
+(~300 μmol/m²/s)"
+argB slr1898,slr1898,Amino acid,"fitness_HC, HL",-3.1992975261613528,"HC/HL
+(~300 μmol/m²/s)"
+slr1916,slr1916,Carbon fixation,"fitness_HC, HL",2.550712591497416,"HC/HL
+(~300 μmol/m²/s)"
+gpmI pgm slr1945,slr1945,Energy,"fitness_HC, HL",-4.061575198345025,"HC/HL
+(~300 μmol/m²/s)"
+apcB slr1986,slr1986,Photosynthesis,"fitness_HC, HL",1.3683171297340742,"HC/HL
+(~300 μmol/m²/s)"
+cpcG cpcG1 slr2051,slr2051,Photosynthesis,"fitness_HC, HL",0.4753442940809465,"HC/HL
+(~300 μmol/m²/s)"
+apcA slr2067,slr2067,Photosynthesis,"fitness_HC, HL",1.6889347230653704,"HC/HL
+(~300 μmol/m²/s)"
+ilvA,slr2072,Amino acid,"fitness_HC, HL",-0.6073699072803094,"HC/HL
+(~300 μmol/m²/s)"
+manA,slr2074,Nucleotide,"fitness_HC, HL",-0.9001602988242339,"HC/HL
+(~300 μmol/m²/s)"
+ilvG,slr2088,Carbon fixation,"fitness_HC, HL",-2.52785387002142,"HC/HL
+(~300 μmol/m²/s)"
+slr2094,slr2094,Carbon fixation,"fitness_HC, HL",-1.1201776167545756,"HC/HL
+(~300 μmol/m²/s)"
+psbF smr0006,smr0006,Photosynthesis,"fitness_HC, HL",0.4351817050842129,"HC/HL
+(~300 μmol/m²/s)"
+psbJ smr0008,smr0008,Photosynthesis,"fitness_HC, HL",0.4063336637070249,"HC/HL
+(~300 μmol/m²/s)"
+atpE atpH ssl2615,ssl2615,Photosynthesis,"fitness_HC, HL",-4.835461300710303,"HC/HL
+(~300 μmol/m²/s)"
+ftrV ssr0330,ssr0330,Photosynthesis,"fitness_HC, HL",-0.8368504319437206,"HC/HL
+(~300 μmol/m²/s)"
+ndhL ictA ssr1386,ssr1386,Photosynthesis,"fitness_HC, HL",0.0169090204597627,"HC/HL
+(~300 μmol/m²/s)"
+apcC ssr3383,ssr3383,Photosynthesis,"fitness_HC, HL",0.5135655483853807,"HC/HL
+(~300 μmol/m²/s)"
+psbE ssr3451,ssr3451,Photosynthesis,"fitness_HC, HL",0.3331929856642592,"HC/HL
+(~300 μmol/m²/s)"
+aspC,sll0006,Energy,"fitness_HC, IL",-1.083103323492837,"HC/IL
+(~100 μmol/m²/s)"
+hemL gsa sll0017,sll0017,Amino acid,"fitness_HC, IL",-1.95321362287691,"HC/IL
+(~100 μmol/m²/s)"
+fbaA fda sll0018,sll0018,Carbon fixation,"fitness_HC, IL",-4.763720236894814,"HC/IL
+(~100 μmol/m²/s)"
+ndhF,sll0026,Photosynthesis,"fitness_HC, IL",-0.8378785947916599,"HC/IL
+(~100 μmol/m²/s)"
+ndhD,sll0027,Photosynthesis,"fitness_HC, IL",-0.9043872386161363,"HC/IL
+(~100 μmol/m²/s)"
+accC,sll0053,Carbon fixation,"fitness_HC, IL",-2.260737030316688,"HC/IL
+(~100 μmol/m²/s)"
+ilvH ilvN sll0065,sll0065,Carbon fixation,"fitness_HC, IL",-3.486420159494285,"HC/IL
+(~100 μmol/m²/s)"
+thrS sll0078,sll0078,Amino acid,"fitness_HC, IL",-3.833771716173247,"HC/IL
+(~100 μmol/m²/s)"
+argC sll0080,sll0080,Amino acid,"fitness_HC, IL",-0.3654131642459435,"HC/IL
+(~100 μmol/m²/s)"
+sll0108,sll0108,Transport,"fitness_HC, IL",-0.444513639117628,"HC/IL
+(~100 μmol/m²/s)"
+gltX sll0179,sll0179,Amino acid,"fitness_HC, IL",-2.7779122783250667,"HC/IL
+(~100 μmol/m²/s)"
+dfa2 sll0217,sll0217,Photosynthesis,"fitness_HC, IL",-0.0342455194126623,"HC/IL
+(~100 μmol/m²/s)"
+dfa4 sll0219,sll0219,Photosynthesis,"fitness_HC, IL",0.16685375924315,"HC/IL
+(~100 μmol/m²/s)"
+glmS sll0220,sll0220,Amino acid,"fitness_HC, IL",-2.3134127485623304,"HC/IL
+(~100 μmol/m²/s)"
+ndhB sll0223,sll0223,Photosynthesis,"fitness_HC, IL",-0.3720257518664152,"HC/IL
+(~100 μmol/m²/s)"
+psbV petK sll0258,sll0258,Photosynthesis,"fitness_HC, IL",-2.5451077568604905,"HC/IL
+(~100 μmol/m²/s)"
+accD zfpA sll0336,sll0336,Carbon fixation,"fitness_HC, IL",-5.086942023623002,"HC/IL
+(~100 μmol/m²/s)"
+alaS sll0362,sll0362,Nucleotide,"fitness_HC, IL",-3.0472929829270985,"HC/IL
+(~100 μmol/m²/s)"
+carB sll0370,sll0370,Amino acid,"fitness_HC, IL",-4.652278164078688,"HC/IL
+(~100 μmol/m²/s)"
+proA1 proA sll0373,sll0373,Amino acid,"fitness_HC, IL",-2.1694390142540416,"HC/IL
+(~100 μmol/m²/s)"
+lpxA sll0379,sll0379,Lipid,"fitness_HC, IL",-4.602445659967995,"HC/IL
+(~100 μmol/m²/s)"
+gltA sll0401,sll0401,Energy,"fitness_HC, IL",-3.3427282567688725,"HC/IL
+(~100 μmol/m²/s)"
+aspC sll0402,sll0402,Amino acid,"fitness_HC, IL",-1.6508885748656232,"HC/IL
+(~100 μmol/m²/s)"
+psbO sll0427,sll0427,Photosynthesis,"fitness_HC, IL",-2.7324856572863303,"HC/IL
+(~100 μmol/m²/s)"
+pheS sll0454,sll0454,Amino acid,"fitness_HC, IL",-2.931470628872714,"HC/IL
+(~100 μmol/m²/s)"
+proA2 sll0461,sll0461,Amino acid,"fitness_HC, IL",-0.478732512219059,"HC/IL
+(~100 μmol/m²/s)"
+lysA sll0504,sll0504,Carbon fixation,"fitness_HC, IL",-4.813609651179815,"HC/IL
+(~100 μmol/m²/s)"
+ndhA sll0519,sll0519,Photosynthesis,"fitness_HC, IL",-0.9492143291424808,"HC/IL
+(~100 μmol/m²/s)"
+ndhI sll0520,sll0520,Photosynthesis,"fitness_HC, IL",-0.7837417948953379,"HC/IL
+(~100 μmol/m²/s)"
+ndhG sll0521,sll0521,Photosynthesis,"fitness_HC, IL",-0.9875834862807,"HC/IL
+(~100 μmol/m²/s)"
+ndhE sll0522,sll0522,Photosynthesis,"fitness_HC, IL",-0.3309365723757591,"HC/IL
+(~100 μmol/m²/s)"
+ftrC sll0554,sll0554,Photosynthesis,"fitness_HC, IL",-3.148245059011157,"HC/IL
+(~100 μmol/m²/s)"
+purK sll0578,sll0578,Carbon fixation,"fitness_HC, IL",-3.3218607858220226,"HC/IL
+(~100 μmol/m²/s)"
+glk sll0593,sll0593,Energy,"fitness_HC, IL",-0.2595389662469595,"HC/IL
+(~100 μmol/m²/s)"
+menD sll0603,sll0603,Carbon fixation,"fitness_HC, IL",-1.316984847619005,"HC/IL
+(~100 μmol/m²/s)"
+mraY sll0657,sll0657,Amino acid,"fitness_HC, IL",-1.961099389766817,"HC/IL
+(~100 μmol/m²/s)"
+pstS,sll0680,Transport,"fitness_HC, IL",-0.4485497255465651,"HC/IL
+(~100 μmol/m²/s)"
+pstC,sll0681,Transport,"fitness_HC, IL",-0.4463378252744217,"HC/IL
+(~100 μmol/m²/s)"
+pstA,sll0682,Transport,"fitness_HC, IL",-2.1368903755311943,"HC/IL
+(~100 μmol/m²/s)"
+pstB1 sll0683,sll0683,Transport,"fitness_HC, IL",-0.2925885412581387,"HC/IL
+(~100 μmol/m²/s)"
+pstB2 sll0684,sll0684,Transport,"fitness_HC, IL",-0.604471469465098,"HC/IL
+(~100 μmol/m²/s)"
+nhaS3 sll0689,sll0689,Energy,"fitness_HC, IL",-1.1481463406920993,"HC/IL
+(~100 μmol/m²/s)"
+nifS,sll0704,Amino acid,"fitness_HC, IL",0.2638424205104527,"HC/IL
+(~100 μmol/m²/s)"
+pgm,sll0726,Energy,"fitness_HC, IL",0.058592507323343,"HC/IL
+(~100 μmol/m²/s)"
+accA sll0728,sll0728,Carbon fixation,"fitness_HC, IL",-3.867539171284821,"HC/IL
+(~100 μmol/m²/s)"
+purF sll0757,sll0757,Amino acid,"fitness_HC, IL",-3.2636986377513857,"HC/IL
+(~100 μmol/m²/s)"
+rpe sll0807,sll0807,Carbon fixation,"fitness_HC, IL",-0.9883292555339852,"HC/IL
+(~100 μmol/m²/s)"
+pyrF sll0838,sll0838,Carbon fixation,"fitness_HC, IL",-2.7705850681335296,"HC/IL
+(~100 μmol/m²/s)"
+psbD sll0849,sll0849,Photosynthesis,"fitness_HC, IL",-4.100069850329161,"HC/IL
+(~100 μmol/m²/s)"
+psbC sll0851,sll0851,Photosynthesis,"fitness_HC, IL",-4.543113052942084,"HC/IL
+(~100 μmol/m²/s)"
+hisG sll0900,sll0900,Energy,"fitness_HC, IL",-2.8644370959765646,"HC/IL
+(~100 μmol/m²/s)"
+purE sll0901,sll0901,Carbon fixation,"fitness_HC, IL",-1.264176388037525,"HC/IL
+(~100 μmol/m²/s)"
+ppc sll0920,sll0920,Carbon fixation,"fitness_HC, IL",-3.885610391939725,"HC/IL
+(~100 μmol/m²/s)"
+metK sll0927,sll0927,Energy,"fitness_HC, IL",-1.74224264117038,"HC/IL
+(~100 μmol/m²/s)"
+apcD sll0928,sll0928,Photosynthesis,"fitness_HC, IL",-1.970114609265449,"HC/IL
+(~100 μmol/m²/s)"
+purL sll1056,sll1056,Amino acid,"fitness_HC, IL",-2.3355103281199723,"HC/IL
+(~100 μmol/m²/s)"
+fabF sll1069,sll1069,Lipid,"fitness_HC, IL",-4.098273351079911,"HC/IL
+(~100 μmol/m²/s)"
+tktA,sll1070,Carbon fixation,"fitness_HC, IL",-4.564063555984358,"HC/IL
+(~100 μmol/m²/s)"
+leuS sll1074,sll1074,Nucleotide,"fitness_HC, IL",-4.356935932134959,"HC/IL
+(~100 μmol/m²/s)"
+fusB fus sll1098,sll1098,Nucleotide,"fitness_HC, IL",-3.7857854334549073,"HC/IL
+(~100 μmol/m²/s)"
+tuf tufA sll1099,sll1099,Nucleotide,"fitness_HC, IL",-5.763676047830567,"HC/IL
+(~100 μmol/m²/s)"
+thrC sll1172,sll1172,Amino acid,"fitness_HC, IL",-5.761073371469387,"HC/IL
+(~100 μmol/m²/s)"
+petC,sll1182,Photosynthesis,"fitness_HC, IL",0.1089179999857823,"HC/IL
+(~100 μmol/m²/s)"
+psbU sll1194,sll1194,Photosynthesis,"fitness_HC, IL",-0.582508309535333,"HC/IL
+(~100 μmol/m²/s)"
+acsF1 sll1214,sll1214,Energy,"fitness_HC, IL",-2.6323247533957908,"HC/IL
+(~100 μmol/m²/s)"
+ahcY sll1234,sll1234,Energy,"fitness_HC, IL",-2.123095904242489,"HC/IL
+(~100 μmol/m²/s)"
+ndhN sll1262,sll1262,Photosynthesis,"fitness_HC, IL",-0.4837790511016183,"HC/IL
+(~100 μmol/m²/s)"
+pyk2 sll1275,sll1275,Energy,"fitness_HC, IL",-3.231353737475448,"HC/IL
+(~100 μmol/m²/s)"
+petC2 sll1316,sll1316,Photosynthesis,"fitness_HC, IL",-4.528975584786268,"HC/IL
+(~100 μmol/m²/s)"
+petA sll1317,sll1317,Photosynthesis,"fitness_HC, IL",-4.113928915202289,"HC/IL
+(~100 μmol/m²/s)"
+atpI sll1321,sll1321,Photosynthesis,"fitness_HC, IL",-2.632361883893081,"HC/IL
+(~100 μmol/m²/s)"
+atpB atpI sll1322,sll1322,Photosynthesis,"fitness_HC, IL",-2.4058867920663007,"HC/IL
+(~100 μmol/m²/s)"
+atpF2 atpG sll1323,sll1323,Photosynthesis,"fitness_HC, IL",-1.6283299933367792,"HC/IL
+(~100 μmol/m²/s)"
+atpF sll1324,sll1324,Photosynthesis,"fitness_HC, IL",-2.903477605376493,"HC/IL
+(~100 μmol/m²/s)"
+atpH atpD sll1325,sll1325,Photosynthesis,"fitness_HC, IL",-3.36450546138234,"HC/IL
+(~100 μmol/m²/s)"
+atpA sll1326,sll1326,Photosynthesis,"fitness_HC, IL",-1.7673831217979237,"HC/IL
+(~100 μmol/m²/s)"
+atpG atpC sll1327,sll1327,Photosynthesis,"fitness_HC, IL",-3.29346804305931,"HC/IL
+(~100 μmol/m²/s)"
+gap2 sll1342,sll1342,Carbon fixation,"fitness_HC, IL",-1.946476593396599,"HC/IL
+(~100 μmol/m²/s)"
+ileS sll1362,sll1362,Amino acid,"fitness_HC, IL",-4.757240376735259,"HC/IL
+(~100 μmol/m²/s)"
+ilvC sll1363,sll1363,Lipid,"fitness_HC, IL",-3.4791898515983704,"HC/IL
+(~100 μmol/m²/s)"
+sll1377,sll1377,Lipid,"fitness_HC, IL",-2.621626908234527,"HC/IL
+(~100 μmol/m²/s)"
+proS sll1425,sll1425,Nucleotide,"fitness_HC, IL",-3.232985006653019,"HC/IL
+(~100 μmol/m²/s)"
+gatB sll1435,sll1435,Amino acid,"fitness_HC, IL",-4.460056144680494,"HC/IL
+(~100 μmol/m²/s)"
+pyrG sll1443,sll1443,Amino acid,"fitness_HC, IL",-5.665068337461176,"HC/IL
+(~100 μmol/m²/s)"
+narB sll1454,sll1454,Photosynthesis,"fitness_HC, IL",-2.661709121334402,"HC/IL
+(~100 μmol/m²/s)"
+leuC sll1470,sll1470,Energy,"fitness_HC, IL",-3.666964932051425,"HC/IL
+(~100 μmol/m²/s)"
+sll1496,sll1496,Nucleotide,"fitness_HC, IL",1.2301695508119297,"HC/IL
+(~100 μmol/m²/s)"
+carA sll1498,sll1498,Amino acid,"fitness_HC, IL",-2.948255214000059,"HC/IL
+(~100 μmol/m²/s)"
+gltS sll1499,sll1499,Photosynthesis,"fitness_HC, IL",-0.3769968446145836,"HC/IL
+(~100 μmol/m²/s)"
+prk ptk sll1525,sll1525,Carbon fixation,"fitness_HC, IL",-4.152249798511979,"HC/IL
+(~100 μmol/m²/s)"
+putA,sll1561,Photosynthesis,"fitness_HC, IL",0.1759553138010301,"HC/IL
+(~100 μmol/m²/s)"
+cpcB sll1577,sll1577,Photosynthesis,"fitness_HC, IL",-2.9031271683412205,"HC/IL
+(~100 μmol/m²/s)"
+cpcA sll1578,sll1578,Photosynthesis,"fitness_HC, IL",-2.0599410162664262,"HC/IL
+(~100 μmol/m²/s)"
+cpcC2 sll1579,sll1579,Photosynthesis,"fitness_HC, IL",-1.3712592555651064,"HC/IL
+(~100 μmol/m²/s)"
+cpcC1 sll1580,sll1580,Photosynthesis,"fitness_HC, IL",-1.4438488825433176,"HC/IL
+(~100 μmol/m²/s)"
+fabZ sll1605,sll1605,Lipid,"fitness_HC, IL",-4.064445533841847,"HC/IL
+(~100 μmol/m²/s)"
+pheA,sll1662,Energy,"fitness_HC, IL",-3.464476542340845,"HC/IL
+(~100 μmol/m²/s)"
+thrC,sll1688,Amino acid,"fitness_HC, IL",-2.858114193489216,"HC/IL
+(~100 μmol/m²/s)"
+gdh,sll1709,Energy,"fitness_HC, IL",-1.145182458558485,"HC/IL
+(~100 μmol/m²/s)"
+ndhF,sll1732,Photosynthesis,"fitness_HC, IL",-0.0731076675653965,"HC/IL
+(~100 μmol/m²/s)"
+ndhD3,sll1733,Photosynthesis,"fitness_HC, IL",0.2763075525743293,"HC/IL
+(~100 μmol/m²/s)"
+sll1734,sll1734,Photosynthesis,"fitness_HC, IL",0.2288979580125848,"HC/IL
+(~100 μmol/m²/s)"
+sll1735,sll1735,Photosynthesis,"fitness_HC, IL",0.1221198689202573,"HC/IL
+(~100 μmol/m²/s)"
+adk1 sll1815,sll1815,Nucleotide,"fitness_HC, IL",-5.080231696127128,"HC/IL
+(~100 μmol/m²/s)"
+purA sll1823,sll1823,Energy,"fitness_HC, IL",-2.8061735999202773,"HC/IL
+(~100 μmol/m²/s)"
+ftsI,sll1833,Carbon fixation,"fitness_HC, IL",-0.6479147733215262,"HC/IL
+(~100 μmol/m²/s)"
+sll1878,sll1878,Transport,"fitness_HC, IL",-2.9328845808030404,"HC/IL
+(~100 μmol/m²/s)"
+hisF sll1893,sll1893,Lipid,"fitness_HC, IL",-2.6696513321543263,"HC/IL
+(~100 μmol/m²/s)"
+serA sll1908,sll1908,Energy,"fitness_HC, IL",-3.214422753514574,"HC/IL
+(~100 μmol/m²/s)"
+glyA sll1931,sll1931,Amino acid,"fitness_HC, IL",-3.491663058443198,"HC/IL
+(~100 μmol/m²/s)"
+hisC sll1958,sll1958,Amino acid,"fitness_HC, IL",-3.1858281269319324,"HC/IL
+(~100 μmol/m²/s)"
+cbbL rbcL slr0009,slr0009,Carbon fixation,"fitness_HC, IL",-4.230667597701058,"HC/IL
+(~100 μmol/m²/s)"
+cbbS rbcS slr0012,slr0012,Carbon fixation,"fitness_HC, IL",-2.4959615259160257,"HC/IL
+(~100 μmol/m²/s)"
+murA murZ slr0017,slr0017,Carbon fixation,"fitness_HC, IL",-3.7239228577266577,"HC/IL
+(~100 μmol/m²/s)"
+ilvE slr0032,slr0032,Amino acid,"fitness_HC, IL",-2.513296238450531,"HC/IL
+(~100 μmol/m²/s)"
+cmpA slr0040,slr0040,Transport,"fitness_HC, IL",-3.2365402992661068,"HC/IL
+(~100 μmol/m²/s)"
+cmpB slr0041,slr0041,Transport,"fitness_HC, IL",0.0500074551228457,"HC/IL
+(~100 μmol/m²/s)"
+cmpC slr0043,slr0043,Transport,"fitness_HC, IL",0.007295156106643,"HC/IL
+(~100 μmol/m²/s)"
+pcyA slr0116,slr0116,Photosynthesis,"fitness_HC, IL",-3.057337529465214,"HC/IL
+(~100 μmol/m²/s)"
+thiC slr0118,slr0118,Amino acid,"fitness_HC, IL",-2.6083065918778616,"HC/IL
+(~100 μmol/m²/s)"
+metH slr0212,slr0212,Amino acid,"fitness_HC, IL",-2.5536709472489525,"HC/IL
+(~100 μmol/m²/s)"
+guaA slr0213,slr0213,Nucleotide,"fitness_HC, IL",-4.782529904847265,"HC/IL
+(~100 μmol/m²/s)"
+ndhH slr0261,slr0261,Photosynthesis,"fitness_HC, IL",-2.0036830448298786,"HC/IL
+(~100 μmol/m²/s)"
+gcvP slr0293,slr0293,Amino acid,"fitness_HC, IL",-2.049152720208491,"HC/IL
+(~100 μmol/m²/s)"
+ndhD1 ndhD slr0331,slr0331,Photosynthesis,"fitness_HC, IL",0.0527859712331798,"HC/IL
+(~100 μmol/m²/s)"
+apcE slr0335,slr0335,Photosynthesis,"fitness_HC, IL",-4.548924402305417,"HC/IL
+(~100 μmol/m²/s)"
+petB slr0342,slr0342,Photosynthesis,"fitness_HC, IL",-2.811870407282319,"HC/IL
+(~100 μmol/m²/s)"
+petD slr0343,slr0343,Photosynthesis,"fitness_HC, IL",-4.221988492449476,"HC/IL
+(~100 μmol/m²/s)"
+hisS slr0357,slr0357,Amino acid,"fitness_HC, IL",-4.384562378152061,"HC/IL
+(~100 μmol/m²/s)"
+tmk slr0379,slr0379,Energy,"fitness_HC, IL",-3.822636317161225,"HC/IL
+(~100 μmol/m²/s)"
+pgk slr0394,slr0394,Carbon fixation,"fitness_HC, IL",-0.5603035959194066,"HC/IL
+(~100 μmol/m²/s)"
+nhaS5 napA slr0415,slr0415,Energy,"fitness_HC, IL",-0.2590415257177214,"HC/IL
+(~100 μmol/m²/s)"
+accB,slr0435,Carbon fixation,"fitness_HC, IL",-2.295212372939672,"HC/IL
+(~100 μmol/m²/s)"
+aroA slr0444,slr0444,Carbon fixation,"fitness_HC, IL",-4.313214130343295,"HC/IL
+(~100 μmol/m²/s)"
+amiC,slr0447,Transport,"fitness_HC, IL",-1.0363294146341682,"HC/IL
+(~100 μmol/m²/s)"
+murJ mviN slr0488,slr0488,Carbon fixation,"fitness_HC, IL",-3.0796206113634184,"HC/IL
+(~100 μmol/m²/s)"
+hisB slr0500,slr0500,Lipid,"fitness_HC, IL",-5.15367271899151,"HC/IL
+(~100 μmol/m²/s)"
+purS slr0519,slr0519,Amino acid,"fitness_HC, IL",-4.620611849590691,"HC/IL
+(~100 μmol/m²/s)"
+purQ slr0520,slr0520,Amino acid,"fitness_HC, IL",-2.796162436564446,"HC/IL
+(~100 μmol/m²/s)"
+chlM slr0525,slr0525,Energy,"fitness_HC, IL",-2.259101845481282,"HC/IL
+(~100 μmol/m²/s)"
+murE slr0528,slr0528,Amino acid,"fitness_HC, IL",-3.302391801418088,"HC/IL
+(~100 μmol/m²/s)"
+hemE slr0536,slr0536,Carbon fixation,"fitness_HC, IL",-4.382503105321313,"HC/IL
+(~100 μmol/m²/s)"
+trpB slr0543,slr0543,Amino acid,"fitness_HC, IL",-4.246610172405253,"HC/IL
+(~100 μmol/m²/s)"
+trpC slr0546,slr0546,Lipid,"fitness_HC, IL",-2.8213681213097286,"HC/IL
+(~100 μmol/m²/s)"
+valS slr0557,slr0557,Nucleotide,"fitness_HC, IL",-3.698517586127528,"HC/IL
+(~100 μmol/m²/s)"
+natB,slr0559,Amino acid,"fitness_HC, IL",-0.3213980564547059,"HC/IL
+(~100 μmol/m²/s)"
+slr0600,slr0600,Energy,"fitness_HC, IL",0.6994796793957903,"HC/IL
+(~100 μmol/m²/s)"
+hisI hisIE slr0608,slr0608,Energy,"fitness_HC, IL",-4.898929190813079,"HC/IL
+(~100 μmol/m²/s)"
+glyQ slr0638,slr0638,Nucleotide,"fitness_HC, IL",-2.6638429583825065,"HC/IL
+(~100 μmol/m²/s)"
+metG metS slr0649,slr0649,Amino acid,"fitness_HC, IL",-1.4152946637818065,"HC/IL
+(~100 μmol/m²/s)"
+hisA slr0652,slr0652,Amino acid,"fitness_HC, IL",-1.2647997426066848,"HC/IL
+(~100 μmol/m²/s)"
+cysC slr0676,slr0676,Nucleotide,"fitness_HC, IL",-2.472567921945014,"HC/IL
+(~100 μmol/m²/s)"
+eno slr0752,slr0752,Energy,"fitness_HC, IL",-2.27127556638043,"HC/IL
+(~100 μmol/m²/s)"
+lpxD slr0776,slr0776,Lipid,"fitness_HC, IL",-2.7619685183370937,"HC/IL
+(~100 μmol/m²/s)"
+dacB,slr0804,Carbon fixation,"fitness_HC, IL",0.370963504728364,"HC/IL
+(~100 μmol/m²/s)"
+ndhF slr0844,slr0844,Photosynthesis,"fitness_HC, IL",-0.2134007582959561,"HC/IL
+(~100 μmol/m²/s)"
+gatA slr0877,slr0877,Amino acid,"fitness_HC, IL",-2.05473147334354,"HC/IL
+(~100 μmol/m²/s)"
+nirA,slr0898,Photosynthesis,"fitness_HC, IL",-2.032683243857821,"HC/IL
+(~100 μmol/m²/s)"
+psbB slr0906,slr0906,Photosynthesis,"fitness_HC, IL",-1.7338064713336263,"HC/IL
+(~100 μmol/m²/s)"
+slr0909,slr0909,Carbon fixation,"fitness_HC, IL",3.0141152532804525,"HC/IL
+(~100 μmol/m²/s)"
+bioF slr0917,slr0917,Amino acid,"fitness_HC, IL",-3.408661860566183,"HC/IL
+(~100 μmol/m²/s)"
+psbD sll0849,slr0927,Photosynthesis,"fitness_HC, IL",-2.331584898257101,"HC/IL
+(~100 μmol/m²/s)"
+cysS slr0958,slr0958,Amino acid,"fitness_HC, IL",-3.8089031709827097,"HC/IL
+(~100 μmol/m²/s)"
+sir slr0963,slr0963,Photosynthesis,"fitness_HC, IL",-4.014635633910113,"HC/IL
+(~100 μmol/m²/s)"
+argD slr1022,slr1022,Amino acid,"fitness_HC, IL",-2.243585602727239,"HC/IL
+(~100 μmol/m²/s)"
+fabI envM slr1051,slr1051,Energy,"fitness_HC, IL",-1.691282665022813,"HC/IL
+(~100 μmol/m²/s)"
+folK slr1093,slr1093,Amino acid,"fitness_HC, IL",-1.5314224660081264,"HC/IL
+(~100 μmol/m²/s)"
+ubiX slr1099,slr1099,Photosynthesis,"fitness_HC, IL",-1.0109444342216765,"HC/IL
+(~100 μmol/m²/s)"
+gmk slr1123,slr1123,Energy,"fitness_HC, IL",-2.18758727511779,"HC/IL
+(~100 μmol/m²/s)"
+nrdA slr1164,slr1164,Transport,"fitness_HC, IL",-7.180538081730204,"HC/IL
+(~100 μmol/m²/s)"
+sat slr1165,slr1165,Nucleotide,"fitness_HC, IL",-3.132102881296192,"HC/IL
+(~100 μmol/m²/s)"
+glgC agp slr1176,slr1176,Nucleotide,"fitness_HC, IL",0.0798904965168246,"HC/IL
+(~100 μmol/m²/s)"
+purC slr1226,slr1226,Energy,"fitness_HC, IL",-4.043734145747643,"HC/IL
+(~100 μmol/m²/s)"
+ndhC slr1279,slr1279,Photosynthesis,"fitness_HC, IL",-0.2778602426041017,"HC/IL
+(~100 μmol/m²/s)"
+ndhK1 psbG slr1280,slr1280,Photosynthesis,"fitness_HC, IL",-1.4865513830341253,"HC/IL
+(~100 μmol/m²/s)"
+ndhJ slr1281,slr1281,Photosynthesis,"fitness_HC, IL",-1.324009051067498,"HC/IL
+(~100 μmol/m²/s)"
+slr1302,slr1302,Photosynthesis,"fitness_HC, IL",-1.3528316922711263,"HC/IL
+(~100 μmol/m²/s)"
+atpD atpB slr1329,slr1329,Photosynthesis,"fitness_HC, IL",-4.745340225422053,"HC/IL
+(~100 μmol/m²/s)"
+atpC atpE slr1330,slr1330,Photosynthesis,"fitness_HC, IL",-3.9042212986513216,"HC/IL
+(~100 μmol/m²/s)"
+cysE slr1348,slr1348,Amino acid,"fitness_HC, IL",-1.427138142860162,"HC/IL
+(~100 μmol/m²/s)"
+pyrD slr1418,slr1418,Energy,"fitness_HC, IL",-1.3192361255791618,"HC/IL
+(~100 μmol/m²/s)"
+murB slr1424,slr1424,Energy,"fitness_HC, IL",-2.4393745925739263,"HC/IL
+(~100 μmol/m²/s)"
+apcF slr1459,slr1459,Photosynthesis,"fitness_HC, IL",-1.6185903785836055,"HC/IL
+(~100 μmol/m²/s)"
+fusA fus slr1463,slr1463,Nucleotide,"fitness_HC, IL",-2.613395022499763,"HC/IL
+(~100 μmol/m²/s)"
+slr1512,slr1512,Transport,"fitness_HC, IL",-0.431078125662262,"HC/IL
+(~100 μmol/m²/s)"
+leuB slr1517,slr1517,Energy,"fitness_HC, IL",-5.500450489189065,"HC/IL
+(~100 μmol/m²/s)"
+lysS slr1550,slr1550,Nucleotide,"fitness_HC, IL",-3.4436718224975333,"HC/IL
+(~100 μmol/m²/s)"
+hisZ hisS2 slr1560,slr1560,Energy,"fitness_HC, IL",-2.298399222340733,"HC/IL
+(~100 μmol/m²/s)"
+ndhM slr1623,slr1623,Photosynthesis,"fitness_HC, IL",-1.145896425803597,"HC/IL
+(~100 μmol/m²/s)"
+nadE slr1691,slr1691,Nucleotide,"fitness_HC, IL",-0.2678842188711722,"HC/IL
+(~100 μmol/m²/s)"
+drgA slr1719,slr1719,Energy,"fitness_HC, IL",-3.46692968000276,"HC/IL
+(~100 μmol/m²/s)"
+aspS slr1720,slr1720,Amino acid,"fitness_HC, IL",-4.004348968712466,"HC/IL
+(~100 μmol/m²/s)"
+murI slr1746,slr1746,Amino acid,"fitness_HC, IL",-1.0591408513945255,"HC/IL
+(~100 μmol/m²/s)"
+slr1748,slr1748,Energy,"fitness_HC, IL",-0.2233373864480709,"HC/IL
+(~100 μmol/m²/s)"
+glnA slr1756,slr1756,Amino acid,"fitness_HC, IL",-1.312617263446435,"HC/IL
+(~100 μmol/m²/s)"
+cysH slr1791,slr1791,Nucleotide,"fitness_HC, IL",-2.974646675963898,"HC/IL
+(~100 μmol/m²/s)"
+tal talB slr1793,slr1793,Carbon fixation,"fitness_HC, IL",0.3743119102259116,"HC/IL
+(~100 μmol/m²/s)"
+hemA slr1808,slr1808,Amino acid,"fitness_HC, IL",-4.416098360770401,"HC/IL
+(~100 μmol/m²/s)"
+cysK slr1842,slr1842,Amino acid,"fitness_HC, IL",-0.0781502399063011,"HC/IL
+(~100 μmol/m²/s)"
+hisD slr1848,slr1848,Amino acid,"fitness_HC, IL",-1.994868610572455,"HC/IL
+(~100 μmol/m²/s)"
+trpS slr1884,slr1884,Amino acid,"fitness_HC, IL",-4.24743443254145,"HC/IL
+(~100 μmol/m²/s)"
+argB slr1898,slr1898,Amino acid,"fitness_HC, IL",-2.701606542482732,"HC/IL
+(~100 μmol/m²/s)"
+slr1916,slr1916,Carbon fixation,"fitness_HC, IL",2.451192993973408,"HC/IL
+(~100 μmol/m²/s)"
+gpmI pgm slr1945,slr1945,Energy,"fitness_HC, IL",-4.421942635575775,"HC/IL
+(~100 μmol/m²/s)"
+apcB slr1986,slr1986,Photosynthesis,"fitness_HC, IL",-1.8473055508726903,"HC/IL
+(~100 μmol/m²/s)"
+cpcG cpcG1 slr2051,slr2051,Photosynthesis,"fitness_HC, IL",-2.056685888143074,"HC/IL
+(~100 μmol/m²/s)"
+apcA slr2067,slr2067,Photosynthesis,"fitness_HC, IL",-4.008986040450064,"HC/IL
+(~100 μmol/m²/s)"
+ilvA,slr2072,Amino acid,"fitness_HC, IL",-0.8402976719823064,"HC/IL
+(~100 μmol/m²/s)"
+manA,slr2074,Nucleotide,"fitness_HC, IL",-0.8741965551434833,"HC/IL
+(~100 μmol/m²/s)"
+ilvG,slr2088,Carbon fixation,"fitness_HC, IL",-2.9845333235179714,"HC/IL
+(~100 μmol/m²/s)"
+slr2094,slr2094,Carbon fixation,"fitness_HC, IL",-2.168798492230758,"HC/IL
+(~100 μmol/m²/s)"
+psbF smr0006,smr0006,Photosynthesis,"fitness_HC, IL",-1.104805473068434,"HC/IL
+(~100 μmol/m²/s)"
+psbJ smr0008,smr0008,Photosynthesis,"fitness_HC, IL",-3.1453931834128195,"HC/IL
+(~100 μmol/m²/s)"
+atpE atpH ssl2615,ssl2615,Photosynthesis,"fitness_HC, IL",-2.019317807658159,"HC/IL
+(~100 μmol/m²/s)"
+ftrV ssr0330,ssr0330,Photosynthesis,"fitness_HC, IL",-1.1691846759311515,"HC/IL
+(~100 μmol/m²/s)"
+ndhL ictA ssr1386,ssr1386,Photosynthesis,"fitness_HC, IL",-0.9940672049408568,"HC/IL
+(~100 μmol/m²/s)"
+apcC ssr3383,ssr3383,Photosynthesis,"fitness_HC, IL",-0.0722668930296007,"HC/IL
+(~100 μmol/m²/s)"
+psbE ssr3451,ssr3451,Photosynthesis,"fitness_HC, IL",-1.764497116753959,"HC/IL
+(~100 μmol/m²/s)"
+aspC,sll0006,Energy,"fitness_HC, LL",-0.929351022650864,"HC/LL
+(~30 μmol/m²/s)"
+hemL gsa sll0017,sll0017,Amino acid,"fitness_HC, LL",-1.309559986233649,"HC/LL
+(~30 μmol/m²/s)"
+fbaA fda sll0018,sll0018,Carbon fixation,"fitness_HC, LL",-5.375922495414756,"HC/LL
+(~30 μmol/m²/s)"
+ndhF,sll0026,Photosynthesis,"fitness_HC, LL",-0.9793183559771788,"HC/LL
+(~30 μmol/m²/s)"
+ndhD,sll0027,Photosynthesis,"fitness_HC, LL",-1.211958650230429,"HC/LL
+(~30 μmol/m²/s)"
+accC,sll0053,Carbon fixation,"fitness_HC, LL",-1.71154451392656,"HC/LL
+(~30 μmol/m²/s)"
+ilvH ilvN sll0065,sll0065,Carbon fixation,"fitness_HC, LL",-2.967197654358733,"HC/LL
+(~30 μmol/m²/s)"
+thrS sll0078,sll0078,Amino acid,"fitness_HC, LL",-3.821255142265823,"HC/LL
+(~30 μmol/m²/s)"
+argC sll0080,sll0080,Amino acid,"fitness_HC, LL",-0.6634760873068611,"HC/LL
+(~30 μmol/m²/s)"
+sll0108,sll0108,Transport,"fitness_HC, LL",-0.2700435249626313,"HC/LL
+(~30 μmol/m²/s)"
+gltX sll0179,sll0179,Amino acid,"fitness_HC, LL",-2.989723296151169,"HC/LL
+(~30 μmol/m²/s)"
+dfa2 sll0217,sll0217,Photosynthesis,"fitness_HC, LL",0.0666512466906971,"HC/LL
+(~30 μmol/m²/s)"
+dfa4 sll0219,sll0219,Photosynthesis,"fitness_HC, LL",0.091614293483026,"HC/LL
+(~30 μmol/m²/s)"
+glmS sll0220,sll0220,Amino acid,"fitness_HC, LL",-1.866102368201299,"HC/LL
+(~30 μmol/m²/s)"
+ndhB sll0223,sll0223,Photosynthesis,"fitness_HC, LL",-0.1886511801033261,"HC/LL
+(~30 μmol/m²/s)"
+psbV petK sll0258,sll0258,Photosynthesis,"fitness_HC, LL",-0.9291952416453564,"HC/LL
+(~30 μmol/m²/s)"
+accD zfpA sll0336,sll0336,Carbon fixation,"fitness_HC, LL",-4.319204383678877,"HC/LL
+(~30 μmol/m²/s)"
+alaS sll0362,sll0362,Nucleotide,"fitness_HC, LL",-2.946657400844812,"HC/LL
+(~30 μmol/m²/s)"
+carB sll0370,sll0370,Amino acid,"fitness_HC, LL",-3.338979779165656,"HC/LL
+(~30 μmol/m²/s)"
+proA1 proA sll0373,sll0373,Amino acid,"fitness_HC, LL",-1.231197276120274,"HC/LL
+(~30 μmol/m²/s)"
+lpxA sll0379,sll0379,Lipid,"fitness_HC, LL",-5.4177827026394985,"HC/LL
+(~30 μmol/m²/s)"
+gltA sll0401,sll0401,Energy,"fitness_HC, LL",-1.7821483786629702,"HC/LL
+(~30 μmol/m²/s)"
+aspC sll0402,sll0402,Amino acid,"fitness_HC, LL",-1.0730584933657032,"HC/LL
+(~30 μmol/m²/s)"
+psbO sll0427,sll0427,Photosynthesis,"fitness_HC, LL",-2.7348744850060536,"HC/LL
+(~30 μmol/m²/s)"
+pheS sll0454,sll0454,Amino acid,"fitness_HC, LL",-2.103971105200313,"HC/LL
+(~30 μmol/m²/s)"
+proA2 sll0461,sll0461,Amino acid,"fitness_HC, LL",0.4215510066317598,"HC/LL
+(~30 μmol/m²/s)"
+lysA sll0504,sll0504,Carbon fixation,"fitness_HC, LL",-5.473299495333236,"HC/LL
+(~30 μmol/m²/s)"
+ndhA sll0519,sll0519,Photosynthesis,"fitness_HC, LL",-1.1050570102831454,"HC/LL
+(~30 μmol/m²/s)"
+ndhI sll0520,sll0520,Photosynthesis,"fitness_HC, LL",-0.8746341471892299,"HC/LL
+(~30 μmol/m²/s)"
+ndhG sll0521,sll0521,Photosynthesis,"fitness_HC, LL",-1.0827318833349835,"HC/LL
+(~30 μmol/m²/s)"
+ndhE sll0522,sll0522,Photosynthesis,"fitness_HC, LL",-0.602758643594238,"HC/LL
+(~30 μmol/m²/s)"
+ftrC sll0554,sll0554,Photosynthesis,"fitness_HC, LL",-2.480614573415957,"HC/LL
+(~30 μmol/m²/s)"
+purK sll0578,sll0578,Carbon fixation,"fitness_HC, LL",-1.8750987030345436,"HC/LL
+(~30 μmol/m²/s)"
+glk sll0593,sll0593,Energy,"fitness_HC, LL",-0.0612417335657207,"HC/LL
+(~30 μmol/m²/s)"
+menD sll0603,sll0603,Carbon fixation,"fitness_HC, LL",-0.8097765749433707,"HC/LL
+(~30 μmol/m²/s)"
+mraY sll0657,sll0657,Amino acid,"fitness_HC, LL",-0.8318902055440205,"HC/LL
+(~30 μmol/m²/s)"
+pstS,sll0680,Transport,"fitness_HC, LL",-0.8627211196213522,"HC/LL
+(~30 μmol/m²/s)"
+pstC,sll0681,Transport,"fitness_HC, LL",-0.0376782991477798,"HC/LL
+(~30 μmol/m²/s)"
+pstA,sll0682,Transport,"fitness_HC, LL",-1.376487133456412,"HC/LL
+(~30 μmol/m²/s)"
+pstB1 sll0683,sll0683,Transport,"fitness_HC, LL",-0.1445961520334453,"HC/LL
+(~30 μmol/m²/s)"
+pstB2 sll0684,sll0684,Transport,"fitness_HC, LL",-0.163822416773571,"HC/LL
+(~30 μmol/m²/s)"
+nhaS3 sll0689,sll0689,Energy,"fitness_HC, LL",-0.868017385234683,"HC/LL
+(~30 μmol/m²/s)"
+nifS,sll0704,Amino acid,"fitness_HC, LL",1.1063226723472082,"HC/LL
+(~30 μmol/m²/s)"
+pgm,sll0726,Energy,"fitness_HC, LL",0.0146495321048643,"HC/LL
+(~30 μmol/m²/s)"
+accA sll0728,sll0728,Carbon fixation,"fitness_HC, LL",-3.932255155584065,"HC/LL
+(~30 μmol/m²/s)"
+purF sll0757,sll0757,Amino acid,"fitness_HC, LL",-2.54368901826373,"HC/LL
+(~30 μmol/m²/s)"
+rpe sll0807,sll0807,Carbon fixation,"fitness_HC, LL",-1.4607600737243345,"HC/LL
+(~30 μmol/m²/s)"
+pyrF sll0838,sll0838,Carbon fixation,"fitness_HC, LL",-2.238078948750541,"HC/LL
+(~30 μmol/m²/s)"
+psbD sll0849,sll0849,Photosynthesis,"fitness_HC, LL",-3.7147081527300783,"HC/LL
+(~30 μmol/m²/s)"
+psbC sll0851,sll0851,Photosynthesis,"fitness_HC, LL",-4.5141486905237285,"HC/LL
+(~30 μmol/m²/s)"
+hisG sll0900,sll0900,Energy,"fitness_HC, LL",-2.194662509752403,"HC/LL
+(~30 μmol/m²/s)"
+purE sll0901,sll0901,Carbon fixation,"fitness_HC, LL",-0.2699428114901308,"HC/LL
+(~30 μmol/m²/s)"
+ppc sll0920,sll0920,Carbon fixation,"fitness_HC, LL",-4.022513094292806,"HC/LL
+(~30 μmol/m²/s)"
+metK sll0927,sll0927,Energy,"fitness_HC, LL",-1.55769878851919,"HC/LL
+(~30 μmol/m²/s)"
+apcD sll0928,sll0928,Photosynthesis,"fitness_HC, LL",-1.3371122673634988,"HC/LL
+(~30 μmol/m²/s)"
+purL sll1056,sll1056,Amino acid,"fitness_HC, LL",-1.6332531759930218,"HC/LL
+(~30 μmol/m²/s)"
+fabF sll1069,sll1069,Lipid,"fitness_HC, LL",-4.940354297251824,"HC/LL
+(~30 μmol/m²/s)"
+tktA,sll1070,Carbon fixation,"fitness_HC, LL",-4.735099403432054,"HC/LL
+(~30 μmol/m²/s)"
+leuS sll1074,sll1074,Nucleotide,"fitness_HC, LL",-4.146578246687728,"HC/LL
+(~30 μmol/m²/s)"
+fusB fus sll1098,sll1098,Nucleotide,"fitness_HC, LL",-3.815035487027566,"HC/LL
+(~30 μmol/m²/s)"
+tuf tufA sll1099,sll1099,Nucleotide,"fitness_HC, LL",-5.392487087891365,"HC/LL
+(~30 μmol/m²/s)"
+thrC sll1172,sll1172,Amino acid,"fitness_HC, LL",-5.937700715070154,"HC/LL
+(~30 μmol/m²/s)"
+petC,sll1182,Photosynthesis,"fitness_HC, LL",0.2548183490988149,"HC/LL
+(~30 μmol/m²/s)"
+psbU sll1194,sll1194,Photosynthesis,"fitness_HC, LL",-0.7137036365376243,"HC/LL
+(~30 μmol/m²/s)"
+acsF1 sll1214,sll1214,Energy,"fitness_HC, LL",-2.9998251603730823,"HC/LL
+(~30 μmol/m²/s)"
+ahcY sll1234,sll1234,Energy,"fitness_HC, LL",-1.9088239136263287,"HC/LL
+(~30 μmol/m²/s)"
+ndhN sll1262,sll1262,Photosynthesis,"fitness_HC, LL",-0.4640603695627704,"HC/LL
+(~30 μmol/m²/s)"
+pyk2 sll1275,sll1275,Energy,"fitness_HC, LL",-2.6678231885121404,"HC/LL
+(~30 μmol/m²/s)"
+petC2 sll1316,sll1316,Photosynthesis,"fitness_HC, LL",-4.651444664916253,"HC/LL
+(~30 μmol/m²/s)"
+petA sll1317,sll1317,Photosynthesis,"fitness_HC, LL",-3.339081272239217,"HC/LL
+(~30 μmol/m²/s)"
+atpI sll1321,sll1321,Photosynthesis,"fitness_HC, LL",-1.8873971880315947,"HC/LL
+(~30 μmol/m²/s)"
+atpB atpI sll1322,sll1322,Photosynthesis,"fitness_HC, LL",-3.5145250302181754,"HC/LL
+(~30 μmol/m²/s)"
+atpF2 atpG sll1323,sll1323,Photosynthesis,"fitness_HC, LL",-2.053293437747129,"HC/LL
+(~30 μmol/m²/s)"
+atpF sll1324,sll1324,Photosynthesis,"fitness_HC, LL",-3.0339831126202346,"HC/LL
+(~30 μmol/m²/s)"
+atpH atpD sll1325,sll1325,Photosynthesis,"fitness_HC, LL",-2.544422207962284,"HC/LL
+(~30 μmol/m²/s)"
+atpA sll1326,sll1326,Photosynthesis,"fitness_HC, LL",-3.5363682528594973,"HC/LL
+(~30 μmol/m²/s)"
+atpG atpC sll1327,sll1327,Photosynthesis,"fitness_HC, LL",-3.095242288326915,"HC/LL
+(~30 μmol/m²/s)"
+gap2 sll1342,sll1342,Carbon fixation,"fitness_HC, LL",-1.3714463646087676,"HC/LL
+(~30 μmol/m²/s)"
+ileS sll1362,sll1362,Amino acid,"fitness_HC, LL",-3.9658919317739856,"HC/LL
+(~30 μmol/m²/s)"
+ilvC sll1363,sll1363,Lipid,"fitness_HC, LL",-3.035134034531219,"HC/LL
+(~30 μmol/m²/s)"
+sll1377,sll1377,Lipid,"fitness_HC, LL",-1.8940179376014088,"HC/LL
+(~30 μmol/m²/s)"
+proS sll1425,sll1425,Nucleotide,"fitness_HC, LL",-2.5505755342646355,"HC/LL
+(~30 μmol/m²/s)"
+gatB sll1435,sll1435,Amino acid,"fitness_HC, LL",-5.049628928871693,"HC/LL
+(~30 μmol/m²/s)"
+pyrG sll1443,sll1443,Amino acid,"fitness_HC, LL",-3.4083010153049056,"HC/LL
+(~30 μmol/m²/s)"
+narB sll1454,sll1454,Photosynthesis,"fitness_HC, LL",-3.018615962039418,"HC/LL
+(~30 μmol/m²/s)"
+leuC sll1470,sll1470,Energy,"fitness_HC, LL",-2.034170105061347,"HC/LL
+(~30 μmol/m²/s)"
+sll1496,sll1496,Nucleotide,"fitness_HC, LL",0.6874771237515584,"HC/LL
+(~30 μmol/m²/s)"
+carA sll1498,sll1498,Amino acid,"fitness_HC, LL",-2.173719108187812,"HC/LL
+(~30 μmol/m²/s)"
+gltS sll1499,sll1499,Photosynthesis,"fitness_HC, LL",-0.0463160201518962,"HC/LL
+(~30 μmol/m²/s)"
+prk ptk sll1525,sll1525,Carbon fixation,"fitness_HC, LL",-5.303214221487063,"HC/LL
+(~30 μmol/m²/s)"
+putA,sll1561,Photosynthesis,"fitness_HC, LL",0.0783009250896741,"HC/LL
+(~30 μmol/m²/s)"
+cpcB sll1577,sll1577,Photosynthesis,"fitness_HC, LL",-3.1007794963570463,"HC/LL
+(~30 μmol/m²/s)"
+cpcA sll1578,sll1578,Photosynthesis,"fitness_HC, LL",-2.771895175156792,"HC/LL
+(~30 μmol/m²/s)"
+cpcC2 sll1579,sll1579,Photosynthesis,"fitness_HC, LL",-2.434186139864164,"HC/LL
+(~30 μmol/m²/s)"
+cpcC1 sll1580,sll1580,Photosynthesis,"fitness_HC, LL",-2.0284883210367246,"HC/LL
+(~30 μmol/m²/s)"
+fabZ sll1605,sll1605,Lipid,"fitness_HC, LL",-4.201125466523858,"HC/LL
+(~30 μmol/m²/s)"
+pheA,sll1662,Energy,"fitness_HC, LL",-4.14058898179921,"HC/LL
+(~30 μmol/m²/s)"
+thrC,sll1688,Amino acid,"fitness_HC, LL",-3.3880475089870603,"HC/LL
+(~30 μmol/m²/s)"
+gdh,sll1709,Energy,"fitness_HC, LL",-1.0159586098963416,"HC/LL
+(~30 μmol/m²/s)"
+ndhF,sll1732,Photosynthesis,"fitness_HC, LL",-0.0209871396809721,"HC/LL
+(~30 μmol/m²/s)"
+ndhD3,sll1733,Photosynthesis,"fitness_HC, LL",0.1247398823197469,"HC/LL
+(~30 μmol/m²/s)"
+sll1734,sll1734,Photosynthesis,"fitness_HC, LL",0.2416911036015544,"HC/LL
+(~30 μmol/m²/s)"
+sll1735,sll1735,Photosynthesis,"fitness_HC, LL",0.0469453385098708,"HC/LL
+(~30 μmol/m²/s)"
+adk1 sll1815,sll1815,Nucleotide,"fitness_HC, LL",-4.734725881318951,"HC/LL
+(~30 μmol/m²/s)"
+purA sll1823,sll1823,Energy,"fitness_HC, LL",-1.5345067402014128,"HC/LL
+(~30 μmol/m²/s)"
+ftsI,sll1833,Carbon fixation,"fitness_HC, LL",-0.4928051487907279,"HC/LL
+(~30 μmol/m²/s)"
+sll1878,sll1878,Transport,"fitness_HC, LL",-3.660245979260332,"HC/LL
+(~30 μmol/m²/s)"
+hisF sll1893,sll1893,Lipid,"fitness_HC, LL",-2.8463025665734785,"HC/LL
+(~30 μmol/m²/s)"
+serA sll1908,sll1908,Energy,"fitness_HC, LL",-2.5016214720434813,"HC/LL
+(~30 μmol/m²/s)"
+glyA sll1931,sll1931,Amino acid,"fitness_HC, LL",-4.960587037681669,"HC/LL
+(~30 μmol/m²/s)"
+hisC sll1958,sll1958,Amino acid,"fitness_HC, LL",-3.21673294295698,"HC/LL
+(~30 μmol/m²/s)"
+cbbL rbcL slr0009,slr0009,Carbon fixation,"fitness_HC, LL",-3.503285724961314,"HC/LL
+(~30 μmol/m²/s)"
+cbbS rbcS slr0012,slr0012,Carbon fixation,"fitness_HC, LL",-2.4927711357716453,"HC/LL
+(~30 μmol/m²/s)"
+murA murZ slr0017,slr0017,Carbon fixation,"fitness_HC, LL",-3.91493546512406,"HC/LL
+(~30 μmol/m²/s)"
+ilvE slr0032,slr0032,Amino acid,"fitness_HC, LL",-1.8801155404593244,"HC/LL
+(~30 μmol/m²/s)"
+cmpA slr0040,slr0040,Transport,"fitness_HC, LL",-3.1287801271825626,"HC/LL
+(~30 μmol/m²/s)"
+cmpB slr0041,slr0041,Transport,"fitness_HC, LL",0.2643931923306542,"HC/LL
+(~30 μmol/m²/s)"
+cmpC slr0043,slr0043,Transport,"fitness_HC, LL",-0.0004841860086046411,"HC/LL
+(~30 μmol/m²/s)"
+pcyA slr0116,slr0116,Photosynthesis,"fitness_HC, LL",-2.628043741229926,"HC/LL
+(~30 μmol/m²/s)"
+thiC slr0118,slr0118,Amino acid,"fitness_HC, LL",-3.033202002204444,"HC/LL
+(~30 μmol/m²/s)"
+metH slr0212,slr0212,Amino acid,"fitness_HC, LL",-1.2804496793055116,"HC/LL
+(~30 μmol/m²/s)"
+guaA slr0213,slr0213,Nucleotide,"fitness_HC, LL",-3.872985281730575,"HC/LL
+(~30 μmol/m²/s)"
+ndhH slr0261,slr0261,Photosynthesis,"fitness_HC, LL",-2.120188839029704,"HC/LL
+(~30 μmol/m²/s)"
+gcvP slr0293,slr0293,Amino acid,"fitness_HC, LL",-1.3475858300789694,"HC/LL
+(~30 μmol/m²/s)"
+ndhD1 ndhD slr0331,slr0331,Photosynthesis,"fitness_HC, LL",-0.2080299477355421,"HC/LL
+(~30 μmol/m²/s)"
+apcE slr0335,slr0335,Photosynthesis,"fitness_HC, LL",-4.58757748140863,"HC/LL
+(~30 μmol/m²/s)"
+petB slr0342,slr0342,Photosynthesis,"fitness_HC, LL",-2.5592574592054484,"HC/LL
+(~30 μmol/m²/s)"
+petD slr0343,slr0343,Photosynthesis,"fitness_HC, LL",-2.915532635239328,"HC/LL
+(~30 μmol/m²/s)"
+hisS slr0357,slr0357,Amino acid,"fitness_HC, LL",-3.999548394175796,"HC/LL
+(~30 μmol/m²/s)"
+tmk slr0379,slr0379,Energy,"fitness_HC, LL",-2.5416600494542383,"HC/LL
+(~30 μmol/m²/s)"
+pgk slr0394,slr0394,Carbon fixation,"fitness_HC, LL",-0.4760343099172024,"HC/LL
+(~30 μmol/m²/s)"
+nhaS5 napA slr0415,slr0415,Energy,"fitness_HC, LL",-0.6133552991009207,"HC/LL
+(~30 μmol/m²/s)"
+accB,slr0435,Carbon fixation,"fitness_HC, LL",-2.590250167279729,"HC/LL
+(~30 μmol/m²/s)"
+aroA slr0444,slr0444,Carbon fixation,"fitness_HC, LL",-4.016180544077747,"HC/LL
+(~30 μmol/m²/s)"
+amiC,slr0447,Transport,"fitness_HC, LL",-3.128109372355784,"HC/LL
+(~30 μmol/m²/s)"
+murJ mviN slr0488,slr0488,Carbon fixation,"fitness_HC, LL",-2.9050666664018165,"HC/LL
+(~30 μmol/m²/s)"
+hisB slr0500,slr0500,Lipid,"fitness_HC, LL",-6.0068226001370855,"HC/LL
+(~30 μmol/m²/s)"
+purS slr0519,slr0519,Amino acid,"fitness_HC, LL",-4.574351897733265,"HC/LL
+(~30 μmol/m²/s)"
+purQ slr0520,slr0520,Amino acid,"fitness_HC, LL",-1.5646124468095834,"HC/LL
+(~30 μmol/m²/s)"
+chlM slr0525,slr0525,Energy,"fitness_HC, LL",-2.718015685542152,"HC/LL
+(~30 μmol/m²/s)"
+murE slr0528,slr0528,Amino acid,"fitness_HC, LL",-1.3816621510005156,"HC/LL
+(~30 μmol/m²/s)"
+hemE slr0536,slr0536,Carbon fixation,"fitness_HC, LL",-3.526134037415192,"HC/LL
+(~30 μmol/m²/s)"
+trpB slr0543,slr0543,Amino acid,"fitness_HC, LL",-3.6909005887385846,"HC/LL
+(~30 μmol/m²/s)"
+trpC slr0546,slr0546,Lipid,"fitness_HC, LL",-2.8343023402306646,"HC/LL
+(~30 μmol/m²/s)"
+valS slr0557,slr0557,Nucleotide,"fitness_HC, LL",-3.226132409127298,"HC/LL
+(~30 μmol/m²/s)"
+natB,slr0559,Amino acid,"fitness_HC, LL",-0.4569866062971289,"HC/LL
+(~30 μmol/m²/s)"
+slr0600,slr0600,Energy,"fitness_HC, LL",0.7688154576476498,"HC/LL
+(~30 μmol/m²/s)"
+hisI hisIE slr0608,slr0608,Energy,"fitness_HC, LL",-4.242106742031942,"HC/LL
+(~30 μmol/m²/s)"
+glyQ slr0638,slr0638,Nucleotide,"fitness_HC, LL",-2.025387704984332,"HC/LL
+(~30 μmol/m²/s)"
+metG metS slr0649,slr0649,Amino acid,"fitness_HC, LL",-1.0879898845800895,"HC/LL
+(~30 μmol/m²/s)"
+hisA slr0652,slr0652,Amino acid,"fitness_HC, LL",-1.3279837448037974,"HC/LL
+(~30 μmol/m²/s)"
+cysC slr0676,slr0676,Nucleotide,"fitness_HC, LL",-3.177064822666271,"HC/LL
+(~30 μmol/m²/s)"
+eno slr0752,slr0752,Energy,"fitness_HC, LL",-1.4644547931908107,"HC/LL
+(~30 μmol/m²/s)"
+lpxD slr0776,slr0776,Lipid,"fitness_HC, LL",-2.74967937212208,"HC/LL
+(~30 μmol/m²/s)"
+dacB,slr0804,Carbon fixation,"fitness_HC, LL",0.3005564706975737,"HC/LL
+(~30 μmol/m²/s)"
+ndhF slr0844,slr0844,Photosynthesis,"fitness_HC, LL",-0.1668790827540847,"HC/LL
+(~30 μmol/m²/s)"
+gatA slr0877,slr0877,Amino acid,"fitness_HC, LL",-1.903798135067715,"HC/LL
+(~30 μmol/m²/s)"
+nirA,slr0898,Photosynthesis,"fitness_HC, LL",-2.448707496615281,"HC/LL
+(~30 μmol/m²/s)"
+psbB slr0906,slr0906,Photosynthesis,"fitness_HC, LL",-2.129285538260384,"HC/LL
+(~30 μmol/m²/s)"
+slr0909,slr0909,Carbon fixation,"fitness_HC, LL",3.4496037232883032,"HC/LL
+(~30 μmol/m²/s)"
+bioF slr0917,slr0917,Amino acid,"fitness_HC, LL",-4.004005443794793,"HC/LL
+(~30 μmol/m²/s)"
+psbD sll0849,slr0927,Photosynthesis,"fitness_HC, LL",-2.381851884674949,"HC/LL
+(~30 μmol/m²/s)"
+cysS slr0958,slr0958,Amino acid,"fitness_HC, LL",-3.139266082499823,"HC/LL
+(~30 μmol/m²/s)"
+sir slr0963,slr0963,Photosynthesis,"fitness_HC, LL",-4.976928948592089,"HC/LL
+(~30 μmol/m²/s)"
+argD slr1022,slr1022,Amino acid,"fitness_HC, LL",-2.60033529329107,"HC/LL
+(~30 μmol/m²/s)"
+fabI envM slr1051,slr1051,Energy,"fitness_HC, LL",-1.3197343702606876,"HC/LL
+(~30 μmol/m²/s)"
+folK slr1093,slr1093,Amino acid,"fitness_HC, LL",-1.465671759566012,"HC/LL
+(~30 μmol/m²/s)"
+ubiX slr1099,slr1099,Photosynthesis,"fitness_HC, LL",-0.9746272289558792,"HC/LL
+(~30 μmol/m²/s)"
+gmk slr1123,slr1123,Energy,"fitness_HC, LL",-1.7778514222895254,"HC/LL
+(~30 μmol/m²/s)"
+nrdA slr1164,slr1164,Transport,"fitness_HC, LL",-7.508971933446298,"HC/LL
+(~30 μmol/m²/s)"
+sat slr1165,slr1165,Nucleotide,"fitness_HC, LL",-3.11041813208526,"HC/LL
+(~30 μmol/m²/s)"
+glgC agp slr1176,slr1176,Nucleotide,"fitness_HC, LL",0.3206537900384908,"HC/LL
+(~30 μmol/m²/s)"
+purC slr1226,slr1226,Energy,"fitness_HC, LL",-3.331618139151458,"HC/LL
+(~30 μmol/m²/s)"
+ndhC slr1279,slr1279,Photosynthesis,"fitness_HC, LL",-0.5090611310792859,"HC/LL
+(~30 μmol/m²/s)"
+ndhK1 psbG slr1280,slr1280,Photosynthesis,"fitness_HC, LL",-1.927290282881741,"HC/LL
+(~30 μmol/m²/s)"
+ndhJ slr1281,slr1281,Photosynthesis,"fitness_HC, LL",-1.702101699041476,"HC/LL
+(~30 μmol/m²/s)"
+slr1302,slr1302,Photosynthesis,"fitness_HC, LL",-1.7567001026628697,"HC/LL
+(~30 μmol/m²/s)"
+atpD atpB slr1329,slr1329,Photosynthesis,"fitness_HC, LL",-4.709549859337258,"HC/LL
+(~30 μmol/m²/s)"
+atpC atpE slr1330,slr1330,Photosynthesis,"fitness_HC, LL",-3.644614696881753,"HC/LL
+(~30 μmol/m²/s)"
+cysE slr1348,slr1348,Amino acid,"fitness_HC, LL",-2.265343848194512,"HC/LL
+(~30 μmol/m²/s)"
+pyrD slr1418,slr1418,Energy,"fitness_HC, LL",-0.583024358221202,"HC/LL
+(~30 μmol/m²/s)"
+murB slr1424,slr1424,Energy,"fitness_HC, LL",-3.0566826668173483,"HC/LL
+(~30 μmol/m²/s)"
+apcF slr1459,slr1459,Photosynthesis,"fitness_HC, LL",-1.7552765956214005,"HC/LL
+(~30 μmol/m²/s)"
+fusA fus slr1463,slr1463,Nucleotide,"fitness_HC, LL",-2.488355847483959,"HC/LL
+(~30 μmol/m²/s)"
+slr1512,slr1512,Transport,"fitness_HC, LL",-0.8076378609727147,"HC/LL
+(~30 μmol/m²/s)"
+leuB slr1517,slr1517,Energy,"fitness_HC, LL",-4.492658660492273,"HC/LL
+(~30 μmol/m²/s)"
+lysS slr1550,slr1550,Nucleotide,"fitness_HC, LL",-3.150639258501428,"HC/LL
+(~30 μmol/m²/s)"
+hisZ hisS2 slr1560,slr1560,Energy,"fitness_HC, LL",-2.195770491881277,"HC/LL
+(~30 μmol/m²/s)"
+ndhM slr1623,slr1623,Photosynthesis,"fitness_HC, LL",-1.2792312052456063,"HC/LL
+(~30 μmol/m²/s)"
+nadE slr1691,slr1691,Nucleotide,"fitness_HC, LL",0.4794562243198368,"HC/LL
+(~30 μmol/m²/s)"
+drgA slr1719,slr1719,Energy,"fitness_HC, LL",-2.865003350724929,"HC/LL
+(~30 μmol/m²/s)"
+aspS slr1720,slr1720,Amino acid,"fitness_HC, LL",-3.370867955333707,"HC/LL
+(~30 μmol/m²/s)"
+murI slr1746,slr1746,Amino acid,"fitness_HC, LL",-2.9905959974892355,"HC/LL
+(~30 μmol/m²/s)"
+slr1748,slr1748,Energy,"fitness_HC, LL",-0.3706625851609651,"HC/LL
+(~30 μmol/m²/s)"
+glnA slr1756,slr1756,Amino acid,"fitness_HC, LL",-0.9794476206585058,"HC/LL
+(~30 μmol/m²/s)"
+cysH slr1791,slr1791,Nucleotide,"fitness_HC, LL",-3.7552624502274106,"HC/LL
+(~30 μmol/m²/s)"
+tal talB slr1793,slr1793,Carbon fixation,"fitness_HC, LL",0.2305706666763256,"HC/LL
+(~30 μmol/m²/s)"
+hemA slr1808,slr1808,Amino acid,"fitness_HC, LL",-4.202178415791371,"HC/LL
+(~30 μmol/m²/s)"
+cysK slr1842,slr1842,Amino acid,"fitness_HC, LL",0.0130719927013211,"HC/LL
+(~30 μmol/m²/s)"
+hisD slr1848,slr1848,Amino acid,"fitness_HC, LL",-0.5649151690895281,"HC/LL
+(~30 μmol/m²/s)"
+trpS slr1884,slr1884,Amino acid,"fitness_HC, LL",-3.976102688119009,"HC/LL
+(~30 μmol/m²/s)"
+argB slr1898,slr1898,Amino acid,"fitness_HC, LL",-2.5549758787793726,"HC/LL
+(~30 μmol/m²/s)"
+slr1916,slr1916,Carbon fixation,"fitness_HC, LL",1.7765993684473635,"HC/LL
+(~30 μmol/m²/s)"
+gpmI pgm slr1945,slr1945,Energy,"fitness_HC, LL",-3.884158061274335,"HC/LL
+(~30 μmol/m²/s)"
+apcB slr1986,slr1986,Photosynthesis,"fitness_HC, LL",-2.4447051142878826,"HC/LL
+(~30 μmol/m²/s)"
+cpcG cpcG1 slr2051,slr2051,Photosynthesis,"fitness_HC, LL",-2.6990088269762254,"HC/LL
+(~30 μmol/m²/s)"
+apcA slr2067,slr2067,Photosynthesis,"fitness_HC, LL",-3.884634924542589,"HC/LL
+(~30 μmol/m²/s)"
+ilvA,slr2072,Amino acid,"fitness_HC, LL",-0.4666425219119028,"HC/LL
+(~30 μmol/m²/s)"
+manA,slr2074,Nucleotide,"fitness_HC, LL",-0.8730018657689829,"HC/LL
+(~30 μmol/m²/s)"
+ilvG,slr2088,Carbon fixation,"fitness_HC, LL",-3.3659740760165904,"HC/LL
+(~30 μmol/m²/s)"
+slr2094,slr2094,Carbon fixation,"fitness_HC, LL",-1.932348029620042,"HC/LL
+(~30 μmol/m²/s)"
+psbF smr0006,smr0006,Photosynthesis,"fitness_HC, LL",-1.3059749649298067,"HC/LL
+(~30 μmol/m²/s)"
+psbJ smr0008,smr0008,Photosynthesis,"fitness_HC, LL",-2.560978161426288,"HC/LL
+(~30 μmol/m²/s)"
+atpE atpH ssl2615,ssl2615,Photosynthesis,"fitness_HC, LL",-2.451816273799271,"HC/LL
+(~30 μmol/m²/s)"
+ftrV ssr0330,ssr0330,Photosynthesis,"fitness_HC, LL",-0.6798578250237562,"HC/LL
+(~30 μmol/m²/s)"
+ndhL ictA ssr1386,ssr1386,Photosynthesis,"fitness_HC, LL",-1.3637521267127783,"HC/LL
+(~30 μmol/m²/s)"
+apcC ssr3383,ssr3383,Photosynthesis,"fitness_HC, LL",-0.3569280921325708,"HC/LL
+(~30 μmol/m²/s)"
+psbE ssr3451,ssr3451,Photosynthesis,"fitness_HC, LL",-1.9327661958888636,"HC/LL
+(~30 μmol/m²/s)"

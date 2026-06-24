@@ -1,0 +1,5 @@
+model,Accuracy,Balanced Acc,Macro F1
+GNN_mfg,0.519,0.250,0.171
+GNN_fcorr,0.519,0.250,0.171
+XGB_flux,0.943 ± 0.007,0.905 ± 0.015,0.926 ± 0.013
+FluxStack = GNN_mfg + GNN_fcorr + XGB_flux,0.943 ± 0.007,0.902 ± 0.011,0.926 ± 0.010

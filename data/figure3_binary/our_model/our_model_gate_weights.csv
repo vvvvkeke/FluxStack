@@ -1,0 +1,16 @@
+fold,method,meta_model,feature,coefficient,intercept
+1,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_mfg,2.0174755842231997,0.638236892081617
+1,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_fcorr,1.0052006654350991,0.638236892081617
+1,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_xgb,0.878392270992679,0.638236892081617
+2,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_mfg,1.9820291794891358,0.7058379058776232
+2,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_fcorr,0.8277660624978609,0.7058379058776232
+2,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_xgb,0.60206047494236,0.7058379058776232
+3,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_mfg,1.3920547116242157,0.5595151487428208
+3,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_fcorr,1.4069310954407968,0.5595151487428208
+3,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_xgb,0.8089716550686605,0.5595151487428208
+4,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_mfg,1.261057669452142,0.7318453848043199
+4,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_fcorr,1.1521137842549616,0.7318453848043199
+4,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_xgb,1.1225984027299771,0.7318453848043199
+5,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_mfg,1.7171247801835356,0.662937041702638
+5,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_gnn_fcorr,0.9503410721595492,0.662937041702638
+5,Stack(logreg):gnn_mfg+gnn_fcorr+xgb,logistic,p_xgb,0.8274829896671899,0.662937041702638

@@ -1,0 +1,9 @@
+pathway,GNN_count,XGBoost_count
+Photosynthesis,5,2
+Carbon fixation,1,6
+Energy,6,14
+Amino acid,4,6
+Lipid,3,3
+Transport,22,3
+Nucleotide,0,9
+Other,9,7

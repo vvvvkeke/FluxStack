@@ -1,0 +1,11 @@
+gene_id,true_label,p_gnn_mfg_contrib_std,mechanism_class,sample_count,node_count,feature_dim,node_variation_total,top3_node_variation_mass,top10_node_variation_mass,top50_node_variation_mass,nodes_for_90pct_mass,concentration_gini_like
+SGL_RS12240,0,7.646922099464861e-07,,,,,,,,,,
+SGL_RS04875,0,6.708988518313721e-07,,,,,,,,,,
+SGL_RS14335,0,6.28635311197494e-07,,,,,,,,,,
+SGL_RS08810,0,6.092178546316803e-07,,,,,,,,,,
+SGL_RS05240,0,6.011521377613691e-07,,,,,,,,,,
+SGL_RS05250,0,5.879071223362959e-07,,,,,,,,,,
+SGL_RS03195,1,5.867864226430387e-07,diffuse-cancel,100.0,3136.0,6.0,30859226.0,0.011333339847624302,0.03643180802464485,0.16721248626708984,321.0,-0.8927241563796997
+SGL_RS15350,0,5.714211046502897e-07,,,,,,,,,,
+SGL_RS09760,1,5.439947187150516e-07,,,,,,,,,,
+SGL_RS06285,0,5.312547228855985e-07,,,,,,,,,,

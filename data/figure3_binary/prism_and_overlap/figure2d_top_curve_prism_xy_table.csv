@@ -1,0 +1,41 @@
+rank,mean_abs_shap,std_abs_shap,reaction_id,reaction_name
+1,1.3609486471522938,1.3781006636320647,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)"
+2,0.63360643621647,0.4351336068908136,CUabcpp_num1,"Copper transport via ABC system (periplasm)"
+3,0.4170969818577622,0.9390762310686428,DAPE,"Diaminopimelate epimerase"
+4,0.384681664091168,0.8522418642805054,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)"
+5,0.3194246915140838,0.2616223498907085,NAKt2pp,"Potassium/sodium symport system (periplasm)"
+6,0.3143224036603262,0.2602255658544294,NH3c,"Ammomnium proton dissociation"
+7,0.2575534246184609,0.2595397362046696,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)"
+8,0.2319826596501198,0.2967155763265912,ACOATA,"Acetyl-CoA ACP transacylase"
+9,0.1801130930582682,0.3924596189433351,HSERTA,"Homoserine O trans acetylase"
+10,0.1214293592637687,0.1875169150128864,SUCOAS,"Succinyl-CoA synthetase (ADP-forming)"
+11,0.1174381111607407,0.106761032199943,DHORTS_reverse_num2,DHORTS_reverse_num2
+12,0.0875300606543367,0.2598000774137812,ATPM,"ATP maintenance requirement"
+13,0.0823458933751239,0.1227228611507994,TALA_reverse,TALA_reverse
+14,0.0331844607227002,0.0476293416442022,PKETF_num1,"Phosphoketolase (fructose-6-phosphate utilizing)"
+15,0.0303121738361589,0.07968877023185,GMPS,"GMP synthase"
+16,0.0250053254308912,0.0481275028266172,GAPDi_nadp,"Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating)"
+17,0.0238427042326127,0.0384092054486399,ASNS1,"Asparagine synthase (glutamine-hydrolysing)"
+18,0.0196526172260443,0.0458660935388648,SDPTA_reverse_num2,SDPTA_reverse_num2
+19,0.0099720251944028,0.0248182362921472,UREA_1,"Urease"
+20,0.0099254330704835,0.0207553535348774,GLYCLa,"Glycine Cleavage System"
+21,0.0095947285493214,0.0268280206187287,TKT1_reverse,TKT1_reverse
+22,0.0086934769667233,0.0172215789365507,GLYCLc,"Glycine Cleavage System"
+23,0.0061747927726669,0.0142992838267664,PRUK,"Phosphoribulokinase"
+24,0.0049319906781117,0.0118315147036724,ENO,"Enolase"
+25,0.0048597624130321,0.0127562029851166,FUM,"Fumarase"
+26,0.0035131186980641,0.0110595882875432,GLGC,"Glucose-1-phosphate adenylyltransferase"
+27,0.0025192508361104,0.0063712892777498,FBP_num1,"Fructose-bisphosphatase"
+28,0.0024976616400773,0.0062738421869195,O2tex,"Oxygen transport via diffusion (extracellular to periplasm)"
+29,0.0020048541553092,0.0052153884806638,Htex,"Proton transport via diffusion (extracellular to periplasm)"
+30,0.0019211934935865,0.0049467576485184,MTHFC,"Methenyltetrahydrofolate cyclohydrolase"
+31,0.0018242202854404,0.0045439795344363,NAR_syn,"Ferredoxin-nitrate reductase"
+32,0.0016331312500617,0.0042061579719682,PSTA,"Phosphoserine aminotransferase"
+33,0.0008885567923161,0.0023586775738345,PRASCSi,"Phosphoribosylaminoimidazolesuccinocarboxamide synthase"
+34,0.0008500741978147,0.0022362044392152,PMDPHT,"Pyrimidine phosphatase"
+35,0.0,0.0,NDPK5_reverse,NDPK5_reverse
+36,0.0,0.0,NDPK5,"Nucleoside-diphosphate kinase (ATP:dGDP)"
+37,0.0,0.0,NDPK4_reverse,NDPK4_reverse
+38,0.0,0.0,NDPK4,"Nucleoside-diphosphate kinase (ATP:dTDP)"
+39,0.0,0.0,MTHFC_reverse,MTHFC_reverse
+40,0.0,0.0,MTHFD,"Methylenetetrahydrofolate dehydrogenase (NADP)"

@@ -1,0 +1,2 @@
+method,n_genes,n_missing_genes,wt_biomass,essential_threshold_relative_biomass,accuracy,balanced_accuracy,macro_f1,weighted_f1,f1_LIE,f1_HLE,f1_LLE,f1_LINE
+plain FBA gene KO; binary relative biomass mapped to LIE/LINE,323,0,21.115945078726703,0.1,0.3281733746130031,0.30805176132278933,0.2115358661178217,0.2290576673699587,0.4520547945205479,0.0,0.0,0.39408866995073893

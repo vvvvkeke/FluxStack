@@ -1,0 +1,15 @@
+{
+  "hybrid_label_genes": 764,
+  "class_counts": {
+    "LIE": 115,
+    "LLE": 82,
+    "HLE": 166,
+    "LINE": 401
+  },
+  "fba_genes": 764,
+  "la_kofba_genes": 764,
+  "la_kofba_features": 111,
+  "fcl_features_file_exists": true,
+  "fcl_genes": 764,
+  "fcl_features": 3136
+}

@@ -1,0 +1,21 @@
+reaction_id,reaction_name,mean_abs_shap,std_abs_shap,rank
+MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.3609486471522938,1.3781006636320647,1
+CUabcpp_num1,Copper transport via ABC system (periplasm),0.63360643621647,0.4351336068908136,2
+DAPE,Diaminopimelate epimerase,0.4170969818577622,0.9390762310686428,3
+MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",0.384681664091168,0.8522418642805054,4
+NAKt2pp,Potassium/sodium symport system (periplasm),0.3194246915140838,0.2616223498907085,5
+NH3c,Ammomnium proton dissociation,0.3143224036603262,0.2602255658544294,6
+PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",0.2575534246184609,0.2595397362046696,7
+ACOATA,Acetyl-CoA ACP transacylase,0.2319826596501198,0.2967155763265912,8
+HSERTA,Homoserine O trans acetylase,0.1801130930582682,0.3924596189433351,9
+SUCOAS,Succinyl-CoA synthetase (ADP-forming),0.1214293592637687,0.1875169150128864,10
+DHORTS_reverse_num2,DHORTS_reverse_num2,0.1174381111607407,0.106761032199943,11
+ATPM,ATP maintenance requirement,0.0875300606543367,0.2598000774137812,12
+TALA_reverse,TALA_reverse,0.0823458933751239,0.1227228611507994,13
+PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),0.0331844607227002,0.0476293416442022,14
+GMPS,GMP synthase,0.0303121738361589,0.07968877023185,15
+GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),0.0250053254308912,0.0481275028266172,16
+ASNS1,Asparagine synthase (glutamine-hydrolysing),0.0238427042326127,0.0384092054486399,17
+SDPTA_reverse_num2,SDPTA_reverse_num2,0.0196526172260443,0.0458660935388648,18
+UREA_1,Urease,0.0099720251944028,0.0248182362921472,19
+GLYCLa,Glycine Cleavage System,0.0099254330704835,0.0207553535348774,20

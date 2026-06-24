@@ -1,0 +1,10 @@
+gene_id,mean_prediction_score,pool_l2_compression_fold,predicted_side,mechanism_consensus,confidence_class,suspected_cause
+SGL_RS18130,0.0673617549461974,,essential→nonessential,none,extreme wrong,high-confidence opposite-cluster
+SGL_RS14050,0.0673617560154297,,essential→nonessential,none,extreme wrong,high-confidence opposite-cluster
+SGL_RS09760,0.4163965836567905,,essential→nonessential,none,high-confidence wrong,high-confidence opposite-cluster
+SGL_RS03195,0.4312597796498499,2099.3421876547613,essential→nonessential,confirmed-diffuse-cancel,boundary,graph pooling cancellation
+SGL_RS16540,0.4323522551271918,1751.4385687825925,essential→nonessential,confirmed-diffuse-cancel,boundary,graph pooling cancellation
+SGL_RS05240,0.5445605961158063,,nonessential→essential,none,boundary,feature-collapse / invariant-input regime
+SGL_RS05250,0.544560602398738,,nonessential→essential,none,boundary,feature-collapse / invariant-input regime
+SGL_RS03975,0.8638928293986057,,nonessential→essential,none,extreme wrong,feature-collapse / invariant-input regime
+SGL_RS15355,0.8687436604507215,,nonessential→essential,none,extreme wrong,feature-collapse / invariant-input regime

@@ -1,0 +1,101 @@
+fold,reaction_id,reaction_name,pathway,mean_abs_shap,rank
+1,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",Lipid,2.305785262223446,1
+2,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",Lipid,0.0,1
+3,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",Lipid,2.6373685490001333,1
+4,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",Lipid,1.86158942453789,1
+5,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",Lipid,0.0,1
+1,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",Lipid,0.0,4
+2,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",Lipid,0.0,4
+3,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",Lipid,0.0,4
+4,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",Lipid,0.0,4
+5,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",Lipid,1.92340832045584,4
+1,ACOATA,Acetyl-CoA ACP transacylase,Lipid,0.19178195427538766,8
+2,ACOATA,Acetyl-CoA ACP transacylase,Lipid,0.3430127108638937,8
+3,ACOATA,Acetyl-CoA ACP transacylase,Lipid,0.28329598813345935,8
+4,ACOATA,Acetyl-CoA ACP transacylase,Lipid,0.3418226449778585,8
+5,ACOATA,Acetyl-CoA ACP transacylase,Lipid,0.0,8
+1,CUabcpp_num1,Copper transport via ABC system (periplasm),Transport,0.9747247750108893,2
+2,CUabcpp_num1,Copper transport via ABC system (periplasm),Transport,0.8350520928700765,2
+3,CUabcpp_num1,Copper transport via ABC system (periplasm),Transport,0.0,2
+4,CUabcpp_num1,Copper transport via ABC system (periplasm),Transport,0.5368362764517466,2
+5,CUabcpp_num1,Copper transport via ABC system (periplasm),Transport,0.8214190367496373,2
+1,NAKt2pp,Potassium/sodium symport system (periplasm),Transport,0.3659804847204324,5
+2,NAKt2pp,Potassium/sodium symport system (periplasm),Transport,0.26404666968367313,5
+3,NAKt2pp,Potassium/sodium symport system (periplasm),Transport,0.1686929868477763,5
+4,NAKt2pp,Potassium/sodium symport system (periplasm),Transport,0.1669857058899872,5
+5,NAKt2pp,Potassium/sodium symport system (periplasm),Transport,0.63141761042855,5
+1,NH3c,Ammomnium proton dissociation,Energy,0.0,6
+2,NH3c,Ammomnium proton dissociation,Energy,0.31461764397946274,6
+3,NH3c,Ammomnium proton dissociation,Energy,0.4130052012024504,6
+4,NH3c,Ammomnium proton dissociation,Energy,0.44703410836783325,6
+5,NH3c,Ammomnium proton dissociation,Energy,0.39695506475188513,6
+1,SUCOAS,Succinyl-CoA synthetase (ADP-forming),Energy,0.3743844822500691,10
+2,SUCOAS,Succinyl-CoA synthetase (ADP-forming),Energy,0.01817587280476632,10
+3,SUCOAS,Succinyl-CoA synthetase (ADP-forming),Energy,0.0,10
+4,SUCOAS,Succinyl-CoA synthetase (ADP-forming),Energy,0.21458644126400797,10
+5,SUCOAS,Succinyl-CoA synthetase (ADP-forming),Energy,0.0,10
+1,ATPM,ATP maintenance requirement,Energy,0.0,12
+2,ATPM,ATP maintenance requirement,Energy,0.0,12
+3,ATPM,ATP maintenance requirement,Energy,0.0,12
+4,ATPM,ATP maintenance requirement,Energy,0.0,12
+5,ATPM,ATP maintenance requirement,Energy,0.43765030327168386,12
+1,DAPE,Diaminopimelate epimerase,Amino acid,0.0,3
+2,DAPE,Diaminopimelate epimerase,Amino acid,2.085484909288811,3
+3,DAPE,Diaminopimelate epimerase,Amino acid,0.0,3
+4,DAPE,Diaminopimelate epimerase,Amino acid,0.0,3
+5,DAPE,Diaminopimelate epimerase,Amino acid,0.0,3
+1,HSERTA,Homoserine O trans acetylase,Amino acid,0.0,9
+2,HSERTA,Homoserine O trans acetylase,Amino acid,0.0,9
+3,HSERTA,Homoserine O trans acetylase,Amino acid,0.9005654652913412,9
+4,HSERTA,Homoserine O trans acetylase,Amino acid,0.0,9
+5,HSERTA,Homoserine O trans acetylase,Amino acid,0.0,9
+1,ASNS1,Asparagine synthase (glutamine-hydrolysing),Amino acid,0.075780964879827,17
+2,ASNS1,Asparagine synthase (glutamine-hydrolysing),Amino acid,0.012694863736572982,17
+3,ASNS1,Asparagine synthase (glutamine-hydrolysing),Amino acid,0.0,17
+4,ASNS1,Asparagine synthase (glutamine-hydrolysing),Amino acid,0.030737692546663815,17
+5,ASNS1,Asparagine synthase (glutamine-hydrolysing),Amino acid,0.0,17
+1,GLYCLa,Glycine Cleavage System,Amino acid,0.03236153529900487,20
+2,GLYCLa,Glycine Cleavage System,Amino acid,0.017265630053412695,20
+3,GLYCLa,Glycine Cleavage System,Amino acid,0.0,20
+4,GLYCLa,Glycine Cleavage System,Amino acid,0.0,20
+5,GLYCLa,Glycine Cleavage System,Amino acid,0.0,20
+1,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",Carbon fixation,0.3231797873070746,7
+2,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",Carbon fixation,0.3467161707354314,7
+3,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",Carbon fixation,0.0,7
+4,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",Carbon fixation,0.41732198654702213,7
+5,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",Carbon fixation,0.20054917850277634,7
+1,TALA_reverse,TALA_reverse,Carbon fixation,0.10451336238871918,13
+2,TALA_reverse,TALA_reverse,Carbon fixation,0.05366797748049998,13
+3,TALA_reverse,TALA_reverse,Carbon fixation,0.0,13
+4,TALA_reverse,TALA_reverse,Carbon fixation,0.05451526402524016,13
+5,TALA_reverse,TALA_reverse,Carbon fixation,0.19903286298116044,13
+1,GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),Carbon fixation,0.07779989086768839,16
+2,GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),Carbon fixation,0.016904306929614876,16
+3,GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),Carbon fixation,0.0,16
+4,GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),Carbon fixation,0.030322429357152937,16
+5,GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),Carbon fixation,0.0,16
+1,DHORTS_reverse_num2,DHORTS_reverse_num2,Other,0.1873806949817773,11
+2,DHORTS_reverse_num2,DHORTS_reverse_num2,Other,0.10251622624469518,11
+3,DHORTS_reverse_num2,DHORTS_reverse_num2,Other,0.0,11
+4,DHORTS_reverse_num2,DHORTS_reverse_num2,Other,0.10177824036641551,11
+5,DHORTS_reverse_num2,DHORTS_reverse_num2,Other,0.19551539421081537,11
+1,PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),Other,0.10069263749050372,14
+2,PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),Other,0.054536650239518134,14
+3,PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),Other,0.0,14
+4,PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),Other,0.0,14
+5,PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),Other,0.010693015883479068,14
+1,SDPTA_reverse_num2,SDPTA_reverse_num2,Other,0.0,18
+2,SDPTA_reverse_num2,SDPTA_reverse_num2,Other,0.0,18
+3,SDPTA_reverse_num2,SDPTA_reverse_num2,Other,0.0,18
+4,SDPTA_reverse_num2,SDPTA_reverse_num2,Other,0.09826308613022165,18
+5,SDPTA_reverse_num2,SDPTA_reverse_num2,Other,0.0,18
+1,UREA_1,Urease,Other,0.04986012597201447,19
+2,UREA_1,Urease,Other,0.0,19
+3,UREA_1,Urease,Other,0.0,19
+4,UREA_1,Urease,Other,0.0,19
+5,UREA_1,Urease,Other,0.0,19
+1,GMPS,GMP synthase,Nucleotide,0.1515608691807949,15
+2,GMPS,GMP synthase,Nucleotide,0.0,15
+3,GMPS,GMP synthase,Nucleotide,0.0,15
+4,GMPS,GMP synthase,Nucleotide,0.0,15
+5,GMPS,GMP synthase,Nucleotide,0.0,15

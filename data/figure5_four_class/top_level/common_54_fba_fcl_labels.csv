@@ -1,0 +1,55 @@
+gene_id,dynamic_category,y,class
+SGL_RS01895,Low-light essential,2,LLE
+SGL_RS02560,Condition-neutral,3,LINE
+SGL_RS02610,Condition-neutral,3,LINE
+SGL_RS02635,Condition-neutral,3,LINE
+SGL_RS02645,Condition-neutral,3,LINE
+SGL_RS03265,Low-light essential,2,LLE
+SGL_RS03305,Low-light essential,2,LLE
+SGL_RS03435,Constitutively essential,0,LIE
+SGL_RS03465,Low-light essential,2,LLE
+SGL_RS03975,Low-light essential,2,LLE
+SGL_RS04875,Constitutively essential,0,LIE
+SGL_RS05235,Condition-neutral,3,LINE
+SGL_RS05240,Low-light essential,2,LLE
+SGL_RS05245,Low-light essential,2,LLE
+SGL_RS05250,Low-light essential,2,LLE
+SGL_RS06280,Condition-neutral,3,LINE
+SGL_RS06285,Condition-neutral,3,LINE
+SGL_RS06290,Condition-neutral,3,LINE
+SGL_RS06295,Condition-neutral,3,LINE
+SGL_RS06305,Low-light essential,2,LLE
+SGL_RS06310,Low-light essential,2,LLE
+SGL_RS06365,Low-light essential,2,LLE
+SGL_RS06585,Low-light essential,2,LLE
+SGL_RS08200,Low-light essential,2,LLE
+SGL_RS08205,Low-light essential,2,LLE
+SGL_RS08920,Constitutively essential,0,LIE
+SGL_RS09335,Condition-neutral,3,LINE
+SGL_RS09385,Constitutively essential,0,LIE
+SGL_RS09885,Low-light essential,2,LLE
+SGL_RS10355,Low-light essential,2,LLE
+SGL_RS10570,High-light essential,1,HLE
+SGL_RS10725,Condition-neutral,3,LINE
+SGL_RS10730,Low-light essential,2,LLE
+SGL_RS11735,Low-light essential,2,LLE
+SGL_RS11810,Low-light essential,2,LLE
+SGL_RS11935,Low-light essential,2,LLE
+SGL_RS12620,Low-light essential,2,LLE
+SGL_RS12650,Low-light essential,2,LLE
+SGL_RS13060,Constitutively essential,0,LIE
+SGL_RS14335,Condition-neutral,3,LINE
+SGL_RS14825,Low-light essential,2,LLE
+SGL_RS14915,Low-light essential,2,LLE
+SGL_RS15190,High-light essential,1,HLE
+SGL_RS15695,Condition-neutral,3,LINE
+SGL_RS16565,Low-light essential,2,LLE
+SGL_RS16570,Condition-neutral,3,LINE
+SGL_RS16580,Condition-neutral,3,LINE
+SGL_RS16590,Low-light essential,2,LLE
+SGL_RS16595,Low-light essential,2,LLE
+SGL_RS16625,High-light essential,1,HLE
+SGL_RS16825,Low-light essential,2,LLE
+SGL_RS16985,Condition-neutral,3,LINE
+SGL_RS17045,Constitutively essential,0,LIE
+SGL_RS17175,Low-light essential,2,LLE

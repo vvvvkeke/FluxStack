@@ -1,0 +1,10 @@
+gene_id,x_mean_prediction_score,y_diffuse_cancel_red_square,y_other_red_circle,y_other_green_circle,y_source
+SGL_RS18130,0.0673617549461974,,7.524149038368868,,derived_-log10(std_probability)
+SGL_RS14050,0.0673617560154297,,7.551024733805388,,derived_-log10(std_probability)
+SGL_RS09760,0.4163965836567905,,6.728401775836589,,derived_-log10(std_probability)
+SGL_RS03195,0.4312597796498499,2099.3421876547613,,,pool_l2_compression_fold
+SGL_RS16540,0.4323522551271918,1751.4385687825925,,,pool_l2_compression_fold
+SGL_RS05240,0.5445605961158063,,,6.648935747069026,derived_-log10(std_probability)
+SGL_RS05250,0.544560602398738,,,6.655986689125272,derived_-log10(std_probability)
+SGL_RS03975,0.8638928293986057,,,7.282509377529094,derived_-log10(std_probability)
+SGL_RS15355,0.8687436604507215,,,7.22692340656347,derived_-log10(std_probability)

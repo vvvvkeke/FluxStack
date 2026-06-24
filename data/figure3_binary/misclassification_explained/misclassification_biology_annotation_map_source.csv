@@ -1,0 +1,10 @@
+gene_id,old_locus_tag,gene_symbol,fba_matches_stack_error,cyanobase_note_present,conditional_note_present,likely_module,module_or_pair_evidence,old_locus_mapped,gene_symbol_available,fba_agrees_with_stack_error,cyanobase_note_present_flag,light_or_temperature_note,photosystem_or_redox_theme,membrane_or_glycolipid_theme,paired_or_module_evidence
+SGL_RS18130,slr1181,psbA,yes,yes,yes,photosystem / light stress,Theme-level coherence is present across mapped annotation and local experimental notes.,1,1,1,1,1,1,0,0
+SGL_RS14050,sml0002,,yes,yes,no,weak / unresolved,No direct pair evidence beyond shared reaction-context structure.,1,0,1,1,0,0,0,0
+SGL_RS09760,sll1220,hoxE,yes,yes,no,redox / hydrogenase,Theme-level coherence is present across mapped annotation and local experimental notes.,1,1,1,1,0,1,0,0
+SGL_RS03195,sll1653,,yes,yes,no,weak / unresolved,No direct pair evidence beyond shared reaction-context structure.,1,0,1,1,0,0,0,0
+SGL_RS16540,sll0033,crtH,yes,yes,no,photosystem / light stress,Theme-level coherence is present across mapped annotation and local experimental notes.,1,1,1,1,0,1,0,0
+SGL_RS05240,sll1579,,no,yes,yes,phycobilisome / light harvesting,Direct paired behavior with matching scores/FBA calls and shared sll1577-sll1579 neighborhood notes.,1,0,0,1,1,0,0,1
+SGL_RS05250,sll1577,,no,yes,yes,phycobilisome / light harvesting,Direct paired behavior with matching scores/FBA calls and shared sll1577-sll1579 neighborhood notes.,1,0,0,1,1,0,0,1
+SGL_RS03975,sll0634,,yes,yes,yes,photosystem / light stress,Theme-level coherence is present across mapped annotation and local experimental notes.,1,0,1,1,1,1,0,0
+SGL_RS15355,slr0090,hppD,yes,yes,yes,photosystem / light stress,Theme-level coherence is present across mapped annotation and local experimental notes.,1,1,1,1,1,1,0,0

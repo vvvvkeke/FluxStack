@@ -1,0 +1,2 @@
+method,n_genes,n_missing_genes,accuracy,balanced_accuracy,macro_f1,weighted_f1,f1_LIE,f1_LLE,f1_HLE,f1_LINE,wt_biomass,essential_threshold_relative_biomass
+Hybrid plain FBA KO mapped to LIE/LINE,764,0,0.46335078534031415,0.33233221294589615,0.249804619834511,0.40386437438041384,0.3221476510067114,0.0,0.0,0.6770708283313326,21.115945078726703,0.1

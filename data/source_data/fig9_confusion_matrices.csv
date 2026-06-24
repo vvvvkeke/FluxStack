@@ -1,0 +1,4 @@
+model,TP,TN,FP,FN
+XGBoost,92,56,15,2
+GNN-MFG,93,55,16,1
+Stacking,93,56,15,1

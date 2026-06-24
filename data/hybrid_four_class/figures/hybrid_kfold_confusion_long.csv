@@ -1,0 +1,65 @@
+method,eval_type,true_class,pred_class,count,row_percent
+FBA direct,"direct rule, all Hybrid genes",LIE,LIE,72,62.60869565217392
+FBA direct,"direct rule, all Hybrid genes",LIE,LLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",LIE,HLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",LIE,LINE,43,37.391304347826086
+FBA direct,"direct rule, all Hybrid genes",LLE,LIE,57,69.51219512195121
+FBA direct,"direct rule, all Hybrid genes",LLE,LLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",LLE,HLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",LLE,LINE,25,30.48780487804878
+FBA direct,"direct rule, all Hybrid genes",HLE,LIE,84,50.602409638554214
+FBA direct,"direct rule, all Hybrid genes",HLE,LLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",HLE,HLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",HLE,LINE,82,49.39759036144578
+FBA direct,"direct rule, all Hybrid genes",LINE,LIE,119,29.67581047381546
+FBA direct,"direct rule, all Hybrid genes",LINE,LLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",LINE,HLE,0,0.0
+FBA direct,"direct rule, all Hybrid genes",LINE,LINE,282,70.32418952618454
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LIE,LIE,43,37.391304347826086
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LIE,LLE,4,3.4782608695652173
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LIE,HLE,11,9.565217391304348
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LIE,LINE,57,49.56521739130435
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LLE,LIE,28,34.146341463414636
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LLE,LLE,18,21.951219512195124
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LLE,HLE,0,0.0
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LLE,LINE,36,43.90243902439025
+light-aware kdFBA direct,"direct rule, all Hybrid genes",HLE,LIE,58,34.93975903614458
+light-aware kdFBA direct,"direct rule, all Hybrid genes",HLE,LLE,6,3.614457831325301
+light-aware kdFBA direct,"direct rule, all Hybrid genes",HLE,HLE,5,3.0120481927710845
+light-aware kdFBA direct,"direct rule, all Hybrid genes",HLE,LINE,97,58.43373493975904
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LINE,LIE,67,16.708229426433917
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LINE,LLE,21,5.236907730673317
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LINE,HLE,3,0.7481296758104738
+light-aware kdFBA direct,"direct rule, all Hybrid genes",LINE,LINE,310,77.3067331670823
+FCL,5-fold out-of-fold,LIE,LIE,39,33.91304347826087
+FCL,5-fold out-of-fold,LIE,LLE,15,13.043478260869565
+FCL,5-fold out-of-fold,LIE,HLE,7,6.086956521739131
+FCL,5-fold out-of-fold,LIE,LINE,54,46.95652173913044
+FCL,5-fold out-of-fold,LLE,LIE,31,37.80487804878049
+FCL,5-fold out-of-fold,LLE,LLE,6,7.317073170731707
+FCL,5-fold out-of-fold,LLE,HLE,2,2.4390243902439024
+FCL,5-fold out-of-fold,LLE,LINE,43,52.4390243902439
+FCL,5-fold out-of-fold,HLE,LIE,48,28.915662650602407
+FCL,5-fold out-of-fold,HLE,LLE,18,10.843373493975903
+FCL,5-fold out-of-fold,HLE,HLE,11,6.626506024096386
+FCL,5-fold out-of-fold,HLE,LINE,89,53.6144578313253
+FCL,5-fold out-of-fold,LINE,LIE,69,17.206982543640898
+FCL,5-fold out-of-fold,LINE,LLE,20,4.987531172069826
+FCL,5-fold out-of-fold,LINE,HLE,19,4.738154613466334
+FCL,5-fold out-of-fold,LINE,LINE,293,73.06733167082294
+FluxStack,5-fold out-of-fold,LIE,LIE,102,88.69565217391305
+FluxStack,5-fold out-of-fold,LIE,LLE,0,0.0
+FluxStack,5-fold out-of-fold,LIE,HLE,2,1.7391304347826086
+FluxStack,5-fold out-of-fold,LIE,LINE,11,9.565217391304348
+FluxStack,5-fold out-of-fold,LLE,LIE,0,0.0
+FluxStack,5-fold out-of-fold,LLE,LLE,64,78.04878048780488
+FluxStack,5-fold out-of-fold,LLE,HLE,0,0.0
+FluxStack,5-fold out-of-fold,LLE,LINE,18,21.951219512195124
+FluxStack,5-fold out-of-fold,HLE,LIE,1,0.6024096385542169
+FluxStack,5-fold out-of-fold,HLE,LLE,1,0.6024096385542169
+FluxStack,5-fold out-of-fold,HLE,HLE,145,87.34939759036145
+FluxStack,5-fold out-of-fold,HLE,LINE,19,11.44578313253012
+FluxStack,5-fold out-of-fold,LINE,LIE,0,0.0
+FluxStack,5-fold out-of-fold,LINE,LLE,1,0.24937655860349126
+FluxStack,5-fold out-of-fold,LINE,HLE,2,0.4987531172069825
+FluxStack,5-fold out-of-fold,LINE,LINE,398,99.25187032418953

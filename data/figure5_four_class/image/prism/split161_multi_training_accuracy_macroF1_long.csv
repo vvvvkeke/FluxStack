@@ -1,0 +1,33 @@
+method,source_method,split_seed,model_seed,repeat_label,n_test,is_deterministic,metric,value
+FBA,Plain FBA knockout predictions mapped to LIE/LINE,161,-1,deterministic,60,True,accuracy,0.316667
+light-aware kdFBA,XGB_kdFBA_light_response,161,0,model_seed=0,60,False,accuracy,0.4166666666666667
+light-aware kdFBA,XGB_kdFBA_light_response,161,1,model_seed=1,60,False,accuracy,0.4333333333333333
+light-aware kdFBA,XGB_kdFBA_light_response,161,2,model_seed=2,60,False,accuracy,0.4333333333333333
+light-aware kdFBA,XGB_kdFBA_light_response,161,3,model_seed=3,60,False,accuracy,0.4333333333333333
+light-aware kdFBA,XGB_kdFBA_light_response,161,4,model_seed=4,60,False,accuracy,0.4333333333333333
+FCL,FCL-RF NoEC,161,0,model_seed=0,60,False,accuracy,0.4
+FCL,FCL-RF NoEC,161,1,model_seed=1,60,False,accuracy,0.45
+FCL,FCL-RF NoEC,161,2,model_seed=2,60,False,accuracy,0.4
+FCL,FCL-RF NoEC,161,3,model_seed=3,60,False,accuracy,0.4333333333333333
+FCL,FCL-RF NoEC,161,4,model_seed=4,60,False,accuracy,0.4
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,0,model_seed=0,60,False,accuracy,0.6
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,1,model_seed=1,60,False,accuracy,0.6166666666666667
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,2,model_seed=2,60,False,accuracy,0.6166666666666667
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,3,model_seed=3,60,False,accuracy,0.6
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,4,model_seed=4,60,False,accuracy,0.5833333333333334
+FBA,Plain FBA knockout predictions mapped to LIE/LINE,161,-1,deterministic,60,True,macro_f1,0.198654
+light-aware kdFBA,XGB_kdFBA_light_response,161,0,model_seed=0,60,False,macro_f1,0.3256704980842911
+light-aware kdFBA,XGB_kdFBA_light_response,161,1,model_seed=1,60,False,macro_f1,0.3415094339622642
+light-aware kdFBA,XGB_kdFBA_light_response,161,2,model_seed=2,60,False,macro_f1,0.3381761006289308
+light-aware kdFBA,XGB_kdFBA_light_response,161,3,model_seed=3,60,False,macro_f1,0.3381761006289308
+light-aware kdFBA,XGB_kdFBA_light_response,161,4,model_seed=4,60,False,macro_f1,0.3355555555555555
+FCL,FCL-RF NoEC,161,0,model_seed=0,60,False,macro_f1,0.3026455026455026
+FCL,FCL-RF NoEC,161,1,model_seed=1,60,False,macro_f1,0.3568100358422938
+FCL,FCL-RF NoEC,161,2,model_seed=2,60,False,macro_f1,0.307095251893861
+FCL,FCL-RF NoEC,161,3,model_seed=3,60,False,macro_f1,0.3335166177908113
+FCL,FCL-RF NoEC,161,4,model_seed=4,60,False,macro_f1,0.3
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,0,model_seed=0,60,False,macro_f1,0.585727969348659
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,1,model_seed=1,60,False,macro_f1,0.6016081871345029
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,2,model_seed=2,60,False,macro_f1,0.5892524649116941
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,3,model_seed=3,60,False,macro_f1,0.5798739079989079
+FluxStack,Anno2+OriginalFluxStack-wavg-bias_accuracy,161,4,model_seed=4,60,False,macro_f1,0.5640651528013583

@@ -1,0 +1,324 @@
+gene_id,dynamic_category,true_label,true_class,fba_binary_prediction,fba_binary_prediction_str,prediction,pred_class,wt_biomass,ko_biomass,relative_biomass,status,method,correct
+SGL_RS01875,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS01895,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS01905,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02220,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.571875082067392e-12,2.1651292731734444e-13,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02240,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,3.839017438103186e-15,1.8180656483951603e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02315,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.548527055314945e-14,1.2069206686289704e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02380,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02435,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02440,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.4540154643427324e-14,1.6357380413072236e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02445,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.2129202019648863e-14,1.047985393840741e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02560,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02610,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02630,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.5507416420441303e-14,1.2079694432497268e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02635,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02645,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02670,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02675,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02680,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02685,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02690,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02695,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02700,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02705,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02755,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02780,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02795,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS02850,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS02940,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-4.2746923926314834e-15,-2.0243907514885658e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS03020,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03055,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03060,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-1.0229817108454454e-13,-4.8445935383496054e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03075,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-6.475147634729284e-15,-3.0664730423326793e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS03080,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS03135,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-3.079082374261014e-14,-1.4581788135843567e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS03265,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03305,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03350,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03380,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-1.8652340156610197e-13,-8.833296396191867e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03435,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-8.795043083042337e-14,-4.165119321087323e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS03465,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03470,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,1.5771018791234785e-12,7.468772405135362e-14,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS03555,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03640,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03840,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.4446497622464785e-14,-2.1048784440741178e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS03975,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04190,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04250,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,2.5315814493572654e-14,1.198895640199269e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04275,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-4.2746923926314834e-15,-2.0243907514885658e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS04340,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04435,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-3.2450078550646554e-14,-1.536757101311958e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04465,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS04515,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.551712728705582e-14,1.2084293263654627e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04530,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04535,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04545,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04660,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04690,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,20.62660756126647,0.97682616072187,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04775,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS04790,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04800,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04850,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,4.9414058961221317e-14,2.340130113854274e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS04875,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS04915,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-4.2746923926314834e-15,-2.0243907514885658e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS05235,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05240,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05245,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05250,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05615,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05660,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,6.509792353926243e-12,3.0828799419849526e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05665,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05700,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,2.80318680427374e-12,1.3275213559339174e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05755,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05860,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS05885,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06140,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-9.246860631833038e-16,-4.379089165726617e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06150,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06190,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-5.89094159879847e-14,-2.7898072176429885e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06280,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06285,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06290,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06295,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06305,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06310,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06345,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06365,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06370,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06375,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06450,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-9.302666801241024e-16,-4.405517615507067e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06460,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-6.329335491812446e-15,-2.9974199441297784e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06545,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06575,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,8.00474575659641e-13,3.7908536543130176e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06580,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06585,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06590,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06595,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06605,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727012,1.0000000000000147,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06690,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.571868149221144e-12,2.165125989945428e-13,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06810,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.2763534782010302e-14,1.078025856628291e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS06815,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06865,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS06985,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-4.7950253356119264e-14,-2.2708078268505646e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07035,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07055,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07100,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS07160,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07315,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07320,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07690,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07710,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.3033238080786603e-13,1.564374123802112e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07775,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.5516240493210198e-14,1.2083873299574254e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07840,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS07880,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.5881369680438564e-13,1.699254736014033e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS07980,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08125,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,4.148025266680083e-14,1.9644042694821264e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08200,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08205,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08270,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.032479894227339e-14,-9.625332357370849e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS08440,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-3.2492343550318414e-14,-1.5387586692983437e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS08445,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.939797253579591e-14,2.3393682997197216e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS08510,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08515,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-1.9384980126956088e-14,-9.180256936018234e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS08580,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08585,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08590,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08600,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,20.39103601110195,0.9656700628400922,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08655,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08755,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-1.2032657939951173e-15,-5.698375277587502e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS08770,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08775,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS08920,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09105,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.87188541089891e-14,1.3600553516272383e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09110,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09170,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.11594507872703,1.0000000000000155,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09270,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09335,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09370,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,20.107170304853433,0.9522268707314663,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09375,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,1.2554415935760899e-14,5.945467223443798e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09385,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.1480252666800826e-14,1.964404269482126e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09590,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.215227360752094e-13,1.522653780716299e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09600,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.0196146658394644e-14,-9.56440575266569e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09665,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.932642575810094e-12,1.3888284729271198e-13,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09705,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09710,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09775,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS09795,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09810,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09825,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09870,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-1.057742525904901e-15,-5.009212336749851e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09885,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09915,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09950,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.600649620653367e-12,-2.1787561975089147e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS09990,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10110,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10115,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.5514384395850336e-14,1.2082994296833461e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10125,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-5.307796281766925e-29,-2.5136437237252876e-30,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10130,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.5315814493572666e-14,1.1988956401992696e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10240,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.287365233588628e-15,1.0832407571911325e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS10250,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10355,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.460782141321349e-15,-2.1125183479546799e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10570,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10620,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10720,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10725,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10730,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10735,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10805,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,3.722212701136891e-14,1.7627497548697647e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS10865,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10925,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10930,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS10995,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-1.5572675568346935e-14,-7.37484186016171e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11000,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-4.4446497622464785e-14,-2.1048784440741178e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11170,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS11230,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS11255,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-4.5847658201320317e-11,-2.1712340144088373e-12,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11290,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS11330,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-3.2492343550318414e-14,-1.5387586692983437e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11415,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.5516240493210198e-14,1.2083873299574254e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11450,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11490,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS11625,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,5.279968267598346e-12,2.500465050421854e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11630,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11685,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS11735,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11755,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-1.3482307675333435e-13,-6.384894270688462e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS11810,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11885,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,1.4528957749287553e-14,6.880562387863368e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11935,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11955,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727012,1.0000000000000147,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11980,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,13.279008058515258,0.6288616497631081,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS11990,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12025,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS12060,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-8.762932237417661e-16,-4.149912402569134e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12080,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS12255,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-5.698888461500042e-16,-2.6988555048106264e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS12345,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12450,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12465,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12575,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-4.7950253356119264e-14,-2.2708078268505646e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12620,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12625,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12650,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12820,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS12840,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,1.4945371856574431e-15,7.0777660203479e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12910,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.4465054589718498e-14,1.1586057123422744e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12945,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-1.5561298552398175e-14,-7.3694539810465e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS12975,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-3.2492343550318395e-14,-1.538758669298343e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS12985,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13060,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-1.5637134414866048e-14,-7.405368008188137e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13120,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,4.571875082067392e-12,2.1651292731734444e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13155,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,20.606183305559963,0.975858917454739,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13200,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13205,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13250,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,1.4945371856574386e-15,7.077766020347878e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13330,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13385,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.11594507872701,1.0000000000000144,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13390,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,3.0450860822526306e-13,1.4420789933387392e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13415,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,5.186460598187957e-12,2.456182083658224e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13425,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,5.186460598187957e-12,2.456182083658224e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13450,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13460,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-4.277307343809448e-15,-2.0256291290123825e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13490,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13520,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,5.5636754406213524e-14,2.634821894013395e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13530,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,1.460741404386041e-14,6.917717388163069e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13735,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.4465054589718498e-14,1.1586057123422744e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13785,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13790,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-1.4669900987570677e-14,-6.947309690793757e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13860,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.87188541089891e-14,1.3600553516272383e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13885,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.694344586562754e-14,-1.2759763186148728e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS13900,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS13980,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,2.4465054589718498e-14,1.1586057123422744e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14025,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14090,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,2.2135060114565894e-14,1.0482628190232367e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14135,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14155,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14180,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14185,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14190,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14195,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14200,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14290,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14335,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,4.148025266680083e-14,1.9644042694821264e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14365,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14400,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS14465,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-3.2492343550318414e-14,-1.5387586692983437e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS14480,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-1.0577425259048963e-15,-5.009212336749828e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14505,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS14530,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14545,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-3.095850912396944e-11,-1.4661199869836111e-12,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14665,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.943150386253613e-13,1.3938047173738368e-14,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS14680,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727034,1.0000000000000155,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS14710,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,4.2942676882427715e-13,2.0336611372270706e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14775,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,8.018782474119596e-13,3.7975011036556125e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14825,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14835,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14860,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14915,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14935,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727034,1.0000000000000155,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS14955,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS14980,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.936704060537148e-14,2.337903438435554e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS15040,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,1.4945371856574431e-15,7.0777660203479e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15155,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-1.5520660891424878e-14,-7.350208969363723e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15190,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15325,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-1.6371420795278933e-14,-7.753108247933619e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15335,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15395,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-9.450341346060395e-16,-4.475452702129424e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15440,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15525,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.571875082067392e-12,2.1651292731734444e-13,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS15530,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,4.571875082067392e-12,2.1651292731734444e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15555,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,1.6508922054152333e-12,7.818225512806564e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15560,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS15590,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS15695,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS15810,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS15825,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16390,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-3.2492343550318414e-14,-1.5387586692983437e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16510,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,1.510669564732323e-14,7.154165059153567e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16565,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16570,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16580,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16590,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16595,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16610,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,3.1736844551440475e-15,1.5029800671064358e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16615,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,4.148025266680083e-14,1.9644042694821264e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16625,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,-4.460782141321349e-15,-2.1125183479546799e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16655,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16675,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.739442183273758e-13,1.7709092201802825e-14,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16700,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,6.599096608782168e-15,3.1251722734543573e-16,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16710,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.551907991682491e-14,1.2085217981805679e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16740,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-9.602283744559892e-16,-4.547408940854715e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16805,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,4.5188194812716935e-12,2.1400034260480183e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16820,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16825,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,3.1504644644459344e-12,1.4919836420771314e-13,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16845,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.182369570368473e-14,1.980668899627897e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16850,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,7.850038195936931e-15,3.7175879017820833e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16890,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-9.602283744559892e-16,-4.547408940854715e-17,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16950,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727037,1.0000000000000158,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16980,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16985,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS16990,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS16995,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17000,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-2.913281935309067e-14,-1.3796597426482503e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17005,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17045,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,13.279008058515258,0.6288616497631081,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17055,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-9.050141498463182e-16,-4.2859277502008485e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17175,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-4.926484749227505e-14,-2.333063820188991e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17200,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17215,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-3.610022237467286e-15,-1.7096190693847796e-16,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17225,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-3.079082374261018e-14,-1.4581788135843585e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17380,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17390,Constitutively essential,0,LIE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17400,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17415,Low-light essential,2,LLE,0,Essential,0,LIE,21.115945078726703,-9.889513146912813e-14,-4.683433826921638e-15,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17420,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.182369570368473e-14,1.980668899627897e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17620,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-6.061093579569293e-14,-2.8703870733569733e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17675,High-light essential,1,HLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727034,1.0000000000000155,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17700,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.4465054589718498e-14,1.1586057123422744e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS17740,Condition-neutral,3,LINE,0,Essential,0,LIE,21.115945078726703,-4.07189410920883e-29,-1.9283503977811855e-30,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS17820,Low-light essential,2,LLE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS18015,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,2.87188541089891e-14,1.3600553516272383e-15,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS18090,High-light essential,1,HLE,0,Essential,0,LIE,21.115945078726703,0.0,0.0,optimal,plain FBA binary KO mapped to LIE/LINE,False
+SGL_RS18210,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,4.5188485562697886e-12,2.1400171952626978e-13,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS18325,Condition-neutral,3,LINE,1,Non-essential,3,LINE,21.115945078726703,21.115945078727027,1.0000000000000153,optimal,plain FBA binary KO mapped to LIE/LINE,True
+SGL_RS18375,Constitutively essential,0,LIE,0,Essential,0,LIE,21.115945078726703,-9.306379578874727e-16,-4.407275897042589e-17,optimal,plain FBA binary KO mapped to LIE/LINE,True

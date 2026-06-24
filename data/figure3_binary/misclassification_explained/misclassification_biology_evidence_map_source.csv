@@ -1,0 +1,10 @@
+gene_id,FBA supports stack error,FBA supports experiment,Paired-module hint,membrane/lipid state,membrane/lipid state; cofactor / vitamin metabolism,membrane/lipid state; photosynthetic redox
+SGL_RS18130,1,0,0,1,0,0
+SGL_RS14050,1,0,0,1,0,0
+SGL_RS09760,1,0,0,1,0,0
+SGL_RS03195,1,0,0,1,0,0
+SGL_RS16540,1,0,0,1,0,0
+SGL_RS05240,0,1,1,1,0,0
+SGL_RS05250,0,1,1,1,0,0
+SGL_RS03975,1,0,0,1,0,0
+SGL_RS15355,1,0,0,1,0,0

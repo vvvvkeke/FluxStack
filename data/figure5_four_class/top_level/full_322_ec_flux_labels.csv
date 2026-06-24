@@ -1,0 +1,323 @@
+gene_id,dynamic_category,y,class
+SGL_RS01875,Constitutively essential,0,LIE
+SGL_RS01895,Low-light essential,2,LLE
+SGL_RS01905,High-light essential,1,HLE
+SGL_RS02220,Constitutively essential,0,LIE
+SGL_RS02240,Constitutively essential,0,LIE
+SGL_RS02315,Constitutively essential,0,LIE
+SGL_RS02380,High-light essential,1,HLE
+SGL_RS02435,Constitutively essential,0,LIE
+SGL_RS02440,Low-light essential,2,LLE
+SGL_RS02445,Constitutively essential,0,LIE
+SGL_RS02560,Condition-neutral,3,LINE
+SGL_RS02610,Condition-neutral,3,LINE
+SGL_RS02630,Constitutively essential,0,LIE
+SGL_RS02635,Condition-neutral,3,LINE
+SGL_RS02645,Condition-neutral,3,LINE
+SGL_RS02670,Constitutively essential,0,LIE
+SGL_RS02675,High-light essential,1,HLE
+SGL_RS02680,High-light essential,1,HLE
+SGL_RS02685,High-light essential,1,HLE
+SGL_RS02690,High-light essential,1,HLE
+SGL_RS02695,High-light essential,1,HLE
+SGL_RS02700,High-light essential,1,HLE
+SGL_RS02705,High-light essential,1,HLE
+SGL_RS02755,Constitutively essential,0,LIE
+SGL_RS02780,High-light essential,1,HLE
+SGL_RS02795,Condition-neutral,3,LINE
+SGL_RS02850,Low-light essential,2,LLE
+SGL_RS02940,Constitutively essential,0,LIE
+SGL_RS03020,Constitutively essential,0,LIE
+SGL_RS03055,Low-light essential,2,LLE
+SGL_RS03060,Low-light essential,2,LLE
+SGL_RS03075,Constitutively essential,0,LIE
+SGL_RS03080,Condition-neutral,3,LINE
+SGL_RS03135,Constitutively essential,0,LIE
+SGL_RS03265,Low-light essential,2,LLE
+SGL_RS03305,Low-light essential,2,LLE
+SGL_RS03350,Constitutively essential,0,LIE
+SGL_RS03380,Low-light essential,2,LLE
+SGL_RS03435,Constitutively essential,0,LIE
+SGL_RS03465,Low-light essential,2,LLE
+SGL_RS03470,Constitutively essential,0,LIE
+SGL_RS03555,Low-light essential,2,LLE
+SGL_RS03640,Low-light essential,2,LLE
+SGL_RS03840,Low-light essential,2,LLE
+SGL_RS03975,Low-light essential,2,LLE
+SGL_RS04190,Low-light essential,2,LLE
+SGL_RS04250,Condition-neutral,3,LINE
+SGL_RS04275,Constitutively essential,0,LIE
+SGL_RS04340,Low-light essential,2,LLE
+SGL_RS04435,Low-light essential,2,LLE
+SGL_RS04465,Condition-neutral,3,LINE
+SGL_RS04515,Low-light essential,2,LLE
+SGL_RS04530,Low-light essential,2,LLE
+SGL_RS04535,Low-light essential,2,LLE
+SGL_RS04545,Low-light essential,2,LLE
+SGL_RS04660,Low-light essential,2,LLE
+SGL_RS04690,Low-light essential,2,LLE
+SGL_RS04775,Condition-neutral,3,LINE
+SGL_RS04790,High-light essential,1,HLE
+SGL_RS04800,High-light essential,1,HLE
+SGL_RS04850,Low-light essential,2,LLE
+SGL_RS04875,Constitutively essential,0,LIE
+SGL_RS04915,Constitutively essential,0,LIE
+SGL_RS05235,Condition-neutral,3,LINE
+SGL_RS05240,Low-light essential,2,LLE
+SGL_RS05245,Low-light essential,2,LLE
+SGL_RS05250,Low-light essential,2,LLE
+SGL_RS05615,Constitutively essential,0,LIE
+SGL_RS05660,Low-light essential,2,LLE
+SGL_RS05665,Low-light essential,2,LLE
+SGL_RS05700,High-light essential,1,HLE
+SGL_RS05755,High-light essential,1,HLE
+SGL_RS05860,Low-light essential,2,LLE
+SGL_RS05885,Constitutively essential,0,LIE
+SGL_RS06140,Condition-neutral,3,LINE
+SGL_RS06150,Condition-neutral,3,LINE
+SGL_RS06190,Constitutively essential,0,LIE
+SGL_RS06280,Condition-neutral,3,LINE
+SGL_RS06285,Condition-neutral,3,LINE
+SGL_RS06290,Condition-neutral,3,LINE
+SGL_RS06295,Condition-neutral,3,LINE
+SGL_RS06305,Low-light essential,2,LLE
+SGL_RS06310,Low-light essential,2,LLE
+SGL_RS06345,Low-light essential,2,LLE
+SGL_RS06365,Low-light essential,2,LLE
+SGL_RS06370,Condition-neutral,3,LINE
+SGL_RS06375,Condition-neutral,3,LINE
+SGL_RS06450,Constitutively essential,0,LIE
+SGL_RS06460,Condition-neutral,3,LINE
+SGL_RS06545,Constitutively essential,0,LIE
+SGL_RS06575,Low-light essential,2,LLE
+SGL_RS06580,Condition-neutral,3,LINE
+SGL_RS06585,Low-light essential,2,LLE
+SGL_RS06590,Low-light essential,2,LLE
+SGL_RS06595,Low-light essential,2,LLE
+SGL_RS06605,Condition-neutral,3,LINE
+SGL_RS06690,Constitutively essential,0,LIE
+SGL_RS06810,Constitutively essential,0,LIE
+SGL_RS06815,Constitutively essential,0,LIE
+SGL_RS06865,Constitutively essential,0,LIE
+SGL_RS06985,High-light essential,1,HLE
+SGL_RS07035,Constitutively essential,0,LIE
+SGL_RS07055,Constitutively essential,0,LIE
+SGL_RS07100,Condition-neutral,3,LINE
+SGL_RS07160,Constitutively essential,0,LIE
+SGL_RS07315,Low-light essential,2,LLE
+SGL_RS07320,Low-light essential,2,LLE
+SGL_RS07690,Constitutively essential,0,LIE
+SGL_RS07710,Low-light essential,2,LLE
+SGL_RS07775,Low-light essential,2,LLE
+SGL_RS07840,Condition-neutral,3,LINE
+SGL_RS07880,Low-light essential,2,LLE
+SGL_RS07980,Constitutively essential,0,LIE
+SGL_RS08125,Low-light essential,2,LLE
+SGL_RS08200,Low-light essential,2,LLE
+SGL_RS08205,Low-light essential,2,LLE
+SGL_RS08270,Constitutively essential,0,LIE
+SGL_RS08440,Constitutively essential,0,LIE
+SGL_RS08445,Constitutively essential,0,LIE
+SGL_RS08510,Constitutively essential,0,LIE
+SGL_RS08515,Constitutively essential,0,LIE
+SGL_RS08580,Low-light essential,2,LLE
+SGL_RS08585,Low-light essential,2,LLE
+SGL_RS08590,Low-light essential,2,LLE
+SGL_RS08600,Constitutively essential,0,LIE
+SGL_RS08655,Low-light essential,2,LLE
+SGL_RS08755,Constitutively essential,0,LIE
+SGL_RS08770,Low-light essential,2,LLE
+SGL_RS08775,Low-light essential,2,LLE
+SGL_RS08920,Constitutively essential,0,LIE
+SGL_RS09105,Low-light essential,2,LLE
+SGL_RS09110,Condition-neutral,3,LINE
+SGL_RS09170,Low-light essential,2,LLE
+SGL_RS09270,Constitutively essential,0,LIE
+SGL_RS09335,Condition-neutral,3,LINE
+SGL_RS09370,Condition-neutral,3,LINE
+SGL_RS09375,Constitutively essential,0,LIE
+SGL_RS09385,Constitutively essential,0,LIE
+SGL_RS09590,Low-light essential,2,LLE
+SGL_RS09600,Low-light essential,2,LLE
+SGL_RS09665,Constitutively essential,0,LIE
+SGL_RS09705,High-light essential,1,HLE
+SGL_RS09710,Constitutively essential,0,LIE
+SGL_RS09775,Condition-neutral,3,LINE
+SGL_RS09795,High-light essential,1,HLE
+SGL_RS09810,High-light essential,1,HLE
+SGL_RS09825,Constitutively essential,0,LIE
+SGL_RS09870,High-light essential,1,HLE
+SGL_RS09885,Low-light essential,2,LLE
+SGL_RS09915,Constitutively essential,0,LIE
+SGL_RS09950,Low-light essential,2,LLE
+SGL_RS09990,Low-light essential,2,LLE
+SGL_RS10110,Constitutively essential,0,LIE
+SGL_RS10115,Low-light essential,2,LLE
+SGL_RS10125,Low-light essential,2,LLE
+SGL_RS10130,Low-light essential,2,LLE
+SGL_RS10240,Constitutively essential,0,LIE
+SGL_RS10250,Constitutively essential,0,LIE
+SGL_RS10355,Low-light essential,2,LLE
+SGL_RS10570,High-light essential,1,HLE
+SGL_RS10620,Condition-neutral,3,LINE
+SGL_RS10720,Low-light essential,2,LLE
+SGL_RS10725,Condition-neutral,3,LINE
+SGL_RS10730,Low-light essential,2,LLE
+SGL_RS10735,Low-light essential,2,LLE
+SGL_RS10805,Constitutively essential,0,LIE
+SGL_RS10865,Constitutively essential,0,LIE
+SGL_RS10925,Constitutively essential,0,LIE
+SGL_RS10930,Constitutively essential,0,LIE
+SGL_RS10995,Low-light essential,2,LLE
+SGL_RS11000,High-light essential,1,HLE
+SGL_RS11170,Condition-neutral,3,LINE
+SGL_RS11230,Condition-neutral,3,LINE
+SGL_RS11255,Condition-neutral,3,LINE
+SGL_RS11290,Constitutively essential,0,LIE
+SGL_RS11330,Condition-neutral,3,LINE
+SGL_RS11415,Low-light essential,2,LLE
+SGL_RS11450,Constitutively essential,0,LIE
+SGL_RS11490,Constitutively essential,0,LIE
+SGL_RS11625,Low-light essential,2,LLE
+SGL_RS11630,Low-light essential,2,LLE
+SGL_RS11685,Condition-neutral,3,LINE
+SGL_RS11735,Low-light essential,2,LLE
+SGL_RS11755,Constitutively essential,0,LIE
+SGL_RS11810,Low-light essential,2,LLE
+SGL_RS11885,Condition-neutral,3,LINE
+SGL_RS11935,Low-light essential,2,LLE
+SGL_RS11955,High-light essential,1,HLE
+SGL_RS11980,Low-light essential,2,LLE
+SGL_RS11990,Constitutively essential,0,LIE
+SGL_RS12025,Condition-neutral,3,LINE
+SGL_RS12060,Low-light essential,2,LLE
+SGL_RS12080,Condition-neutral,3,LINE
+SGL_RS12255,Constitutively essential,0,LIE
+SGL_RS12345,Low-light essential,2,LLE
+SGL_RS12450,Constitutively essential,0,LIE
+SGL_RS12465,Constitutively essential,0,LIE
+SGL_RS12575,Condition-neutral,3,LINE
+SGL_RS12620,Low-light essential,2,LLE
+SGL_RS12625,Condition-neutral,3,LINE
+SGL_RS12650,Low-light essential,2,LLE
+SGL_RS12820,Condition-neutral,3,LINE
+SGL_RS12840,Condition-neutral,3,LINE
+SGL_RS12910,Low-light essential,2,LLE
+SGL_RS12945,Constitutively essential,0,LIE
+SGL_RS12975,Low-light essential,2,LLE
+SGL_RS12985,Condition-neutral,3,LINE
+SGL_RS13060,Constitutively essential,0,LIE
+SGL_RS13120,High-light essential,1,HLE
+SGL_RS13155,Constitutively essential,0,LIE
+SGL_RS13200,Constitutively essential,0,LIE
+SGL_RS13205,Constitutively essential,0,LIE
+SGL_RS13250,Constitutively essential,0,LIE
+SGL_RS13330,Constitutively essential,0,LIE
+SGL_RS13385,Low-light essential,2,LLE
+SGL_RS13390,Condition-neutral,3,LINE
+SGL_RS13415,Low-light essential,2,LLE
+SGL_RS13425,Low-light essential,2,LLE
+SGL_RS13450,Condition-neutral,3,LINE
+SGL_RS13460,Constitutively essential,0,LIE
+SGL_RS13490,Condition-neutral,3,LINE
+SGL_RS13520,Constitutively essential,0,LIE
+SGL_RS13530,Constitutively essential,0,LIE
+SGL_RS13735,Constitutively essential,0,LIE
+SGL_RS13785,High-light essential,1,HLE
+SGL_RS13790,Constitutively essential,0,LIE
+SGL_RS13860,Constitutively essential,0,LIE
+SGL_RS13885,Low-light essential,2,LLE
+SGL_RS13900,Condition-neutral,3,LINE
+SGL_RS13980,High-light essential,1,HLE
+SGL_RS14025,High-light essential,1,HLE
+SGL_RS14090,Low-light essential,2,LLE
+SGL_RS14135,High-light essential,1,HLE
+SGL_RS14155,Low-light essential,2,LLE
+SGL_RS14180,High-light essential,1,HLE
+SGL_RS14185,High-light essential,1,HLE
+SGL_RS14190,High-light essential,1,HLE
+SGL_RS14195,High-light essential,1,HLE
+SGL_RS14200,High-light essential,1,HLE
+SGL_RS14290,Constitutively essential,0,LIE
+SGL_RS14335,Condition-neutral,3,LINE
+SGL_RS14365,High-light essential,1,HLE
+SGL_RS14400,Condition-neutral,3,LINE
+SGL_RS14465,Constitutively essential,0,LIE
+SGL_RS14480,Low-light essential,2,LLE
+SGL_RS14505,Condition-neutral,3,LINE
+SGL_RS14530,Constitutively essential,0,LIE
+SGL_RS14545,High-light essential,1,HLE
+SGL_RS14665,Constitutively essential,0,LIE
+SGL_RS14680,Condition-neutral,3,LINE
+SGL_RS14710,High-light essential,1,HLE
+SGL_RS14775,Low-light essential,2,LLE
+SGL_RS14825,Low-light essential,2,LLE
+SGL_RS14835,High-light essential,1,HLE
+SGL_RS14860,Constitutively essential,0,LIE
+SGL_RS14915,Low-light essential,2,LLE
+SGL_RS14935,Constitutively essential,0,LIE
+SGL_RS14955,Condition-neutral,3,LINE
+SGL_RS14980,Constitutively essential,0,LIE
+SGL_RS15040,Low-light essential,2,LLE
+SGL_RS15190,High-light essential,1,HLE
+SGL_RS15325,Condition-neutral,3,LINE
+SGL_RS15335,Constitutively essential,0,LIE
+SGL_RS15395,Low-light essential,2,LLE
+SGL_RS15440,Constitutively essential,0,LIE
+SGL_RS15525,Constitutively essential,0,LIE
+SGL_RS15530,High-light essential,1,HLE
+SGL_RS15555,Low-light essential,2,LLE
+SGL_RS15560,Condition-neutral,3,LINE
+SGL_RS15590,Condition-neutral,3,LINE
+SGL_RS15695,Condition-neutral,3,LINE
+SGL_RS15810,Constitutively essential,0,LIE
+SGL_RS15825,Low-light essential,2,LLE
+SGL_RS16390,High-light essential,1,HLE
+SGL_RS16510,Constitutively essential,0,LIE
+SGL_RS16565,Low-light essential,2,LLE
+SGL_RS16570,Condition-neutral,3,LINE
+SGL_RS16580,Condition-neutral,3,LINE
+SGL_RS16590,Low-light essential,2,LLE
+SGL_RS16595,Low-light essential,2,LLE
+SGL_RS16610,Constitutively essential,0,LIE
+SGL_RS16615,High-light essential,1,HLE
+SGL_RS16625,High-light essential,1,HLE
+SGL_RS16655,Condition-neutral,3,LINE
+SGL_RS16675,Low-light essential,2,LLE
+SGL_RS16700,Low-light essential,2,LLE
+SGL_RS16710,Constitutively essential,0,LIE
+SGL_RS16740,Constitutively essential,0,LIE
+SGL_RS16805,High-light essential,1,HLE
+SGL_RS16820,Constitutively essential,0,LIE
+SGL_RS16825,Low-light essential,2,LLE
+SGL_RS16845,Constitutively essential,0,LIE
+SGL_RS16850,Constitutively essential,0,LIE
+SGL_RS16890,Low-light essential,2,LLE
+SGL_RS16950,Condition-neutral,3,LINE
+SGL_RS16980,Constitutively essential,0,LIE
+SGL_RS16985,Condition-neutral,3,LINE
+SGL_RS16990,Constitutively essential,0,LIE
+SGL_RS16995,Low-light essential,2,LLE
+SGL_RS17000,Constitutively essential,0,LIE
+SGL_RS17005,High-light essential,1,HLE
+SGL_RS17045,Constitutively essential,0,LIE
+SGL_RS17055,Constitutively essential,0,LIE
+SGL_RS17175,Low-light essential,2,LLE
+SGL_RS17200,Low-light essential,2,LLE
+SGL_RS17215,Constitutively essential,0,LIE
+SGL_RS17225,Condition-neutral,3,LINE
+SGL_RS17380,Condition-neutral,3,LINE
+SGL_RS17390,Constitutively essential,0,LIE
+SGL_RS17400,Condition-neutral,3,LINE
+SGL_RS17415,Low-light essential,2,LLE
+SGL_RS17420,Constitutively essential,0,LIE
+SGL_RS17620,Constitutively essential,0,LIE
+SGL_RS17675,High-light essential,1,HLE
+SGL_RS17700,Constitutively essential,0,LIE
+SGL_RS17740,Condition-neutral,3,LINE
+SGL_RS17820,Low-light essential,2,LLE
+SGL_RS18015,Constitutively essential,0,LIE
+SGL_RS18090,High-light essential,1,HLE
+SGL_RS18210,Constitutively essential,0,LIE
+SGL_RS18325,Condition-neutral,3,LINE
+SGL_RS18375,Constitutively essential,0,LIE

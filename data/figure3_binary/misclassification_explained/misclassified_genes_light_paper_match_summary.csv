@@ -1,0 +1,10 @@
+gene_id,old_locus_tag,gene_symbol,likely_module,light_paper_match,light_paper_gene_name
+SGL_RS18130,slr1181,psbA,photosystem / light stress,False,
+SGL_RS14050,sml0002,,weak / unresolved,False,
+SGL_RS09760,sll1220,hoxE,redox / hydrogenase,False,
+SGL_RS03195,sll1653,,weak / unresolved,False,
+SGL_RS16540,sll0033,crtH,photosystem / light stress,False,
+SGL_RS05240,sll1579,,phycobilisome / light harvesting,True,cpcC2 sll1579
+SGL_RS05250,sll1577,,phycobilisome / light harvesting,True,cpcB sll1577
+SGL_RS03975,sll0634,,photosystem / light stress,True,btpA sll0634
+SGL_RS15355,slr0090,hppD,photosystem / light stress,False,

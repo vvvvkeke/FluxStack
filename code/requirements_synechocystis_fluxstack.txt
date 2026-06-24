@@ -1,0 +1,19 @@
+# Validated with conda environment: fluxstack
+# Python 3.11.14
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.8.0
+xgboost==3.1.3
+joblib==1.5.3
+cobra==0.30.0
+optlang==1.8.3
+swiglpk==5.0.12
+torch==2.3.0+cu118
+torch-geometric==2.7.0
+networkx==3.6.1
+matplotlib==3.10.8
+seaborn==0.13.2
+openpyxl==3.1.5
+Pillow==12.1.0
+tqdm==4.67.1

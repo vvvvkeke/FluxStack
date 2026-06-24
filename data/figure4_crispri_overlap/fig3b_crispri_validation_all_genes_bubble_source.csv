@@ -1,0 +1,970 @@
+gene_id,dynamic_category,display_category,category_short,row_order,condition,condition_column,fitness,bubble_size
+SGL_RS10925,Constitutively essential,Light-independent essential (LIE),LIE,0,LL,"fitness_HC, LL",-5.392487087891365,2.2437788455198944
+SGL_RS10925,Constitutively essential,Light-independent essential (LIE),LIE,0,IL,"fitness_HC, IL",-5.763676047830567,1.9523135182862479
+SGL_RS10925,Constitutively essential,Light-independent essential (LIE),LIE,0,HL,"fitness_HC, HL",-4.602882608828515,2.8637927810445447
+SGL_RS14465,Constitutively essential,Light-independent essential (LIE),LIE,1,LL,"fitness_HC, LL",-5.4177827026394985,2.2239162002748727
+SGL_RS14465,Constitutively essential,Light-independent essential (LIE),LIE,1,IL,"fitness_HC, IL",-4.602445659967995,2.864135882419749
+SGL_RS14465,Constitutively essential,Light-independent essential (LIE),LIE,1,HL,"fitness_HC, HL",-5.394639662501635,2.242088598958467
+SGL_RS16710,Constitutively essential,Light-independent essential (LIE),LIE,2,LL,"fitness_HC, LL",-5.473299495333236,2.1803232546439117
+SGL_RS16710,Constitutively essential,Light-independent essential (LIE),LIE,2,IL,"fitness_HC, IL",-4.813609651179815,2.6983255043077574
+SGL_RS16710,Constitutively essential,Light-independent essential (LIE),LIE,2,HL,"fitness_HC, HL",-4.736912309814817,2.758549859317027
+SGL_RS10865,Constitutively essential,Light-independent essential (LIE),LIE,3,LL,"fitness_HC, LL",-5.049628928871693,2.5129982359073737
+SGL_RS10865,Constitutively essential,Light-independent essential (LIE),LIE,3,IL,"fitness_HC, IL",-4.460056144680494,2.975943105012548
+SGL_RS10865,Constitutively essential,Light-independent essential (LIE),LIE,3,HL,"fitness_HC, HL",-5.331493176555406,2.2916725391515884
+SGL_RS09375,Constitutively essential,Light-independent essential (LIE),LIE,4,LL,"fitness_HC, LL",-4.492658660492273,2.9503429283767
+SGL_RS09375,Constitutively essential,Light-independent essential (LIE),LIE,4,IL,"fitness_HC, IL",-5.500450489189065,2.1590037269559
+SGL_RS09375,Constitutively essential,Light-independent essential (LIE),LIE,4,HL,"fitness_HC, HL",-4.022708508349954,3.319357607315692
+SGL_RS12465,Constitutively essential,Light-independent essential (LIE),LIE,5,LL,"fitness_HC, LL",-4.765400786817764,2.736180111915562
+SGL_RS12465,Constitutively essential,Light-independent essential (LIE),LIE,5,IL,"fitness_HC, IL",-4.549671902269339,2.9055749396576243
+SGL_RS12465,Constitutively essential,Light-independent essential (LIE),LIE,5,HL,"fitness_HC, HL",-4.247242044276441,3.14304918334085
+SGL_RS06865,Constitutively essential,Light-independent essential (LIE),LIE,6,LL,"fitness_HC, LL",-3.9658919317739856,3.363971170409601
+SGL_RS06865,Constitutively essential,Light-independent essential (LIE),LIE,6,IL,"fitness_HC, IL",-4.757240376735259,2.742587836421829
+SGL_RS06865,Constitutively essential,Light-independent essential (LIE),LIE,6,HL,"fitness_HC, HL",-4.526558206695179,2.923724296376652
+SGL_RS10805,Constitutively essential,Light-independent essential (LIE),LIE,7,LL,"fitness_HC, LL",-3.4083010153049056,3.801803208727196
+SGL_RS10805,Constitutively essential,Light-independent essential (LIE),LIE,7,IL,"fitness_HC, IL",-5.665068337461176,2.0297423528487917
+SGL_RS10805,Constitutively essential,Light-independent essential (LIE),LIE,7,HL,"fitness_HC, HL",-4.0255717091573056,3.31710936221598
+SGL_RS15525,Constitutively essential,Light-independent essential (LIE),LIE,8,LL,"fitness_HC, LL",-4.574351897733265,2.8861956915377553
+SGL_RS15525,Constitutively essential,Light-independent essential (LIE),LIE,8,IL,"fitness_HC, IL",-4.620611849590691,2.8498714107505627
+SGL_RS15525,Constitutively essential,Light-independent essential (LIE),LIE,8,HL,"fitness_HC, HL",-3.8555975440401022,3.4505766282285952
+SGL_RS03435,Constitutively essential,Light-independent essential (LIE),LIE,9,LL,"fitness_HC, LL",-4.121353233057808,3.2418997083211827
+SGL_RS03435,Constitutively essential,Light-independent essential (LIE),LIE,9,IL,"fitness_HC, IL",-4.287969539253905,3.111069103294942
+SGL_RS03435,Constitutively essential,Light-independent essential (LIE),LIE,9,HL,"fitness_HC, HL",-4.4425891273102485,2.989658572020102
+SGL_RS08755,Constitutively essential,Light-independent essential (LIE),LIE,10,LL,"fitness_HC, LL",-4.201125466523858,3.179260883785158
+SGL_RS08755,Constitutively essential,Light-independent essential (LIE),LIE,10,IL,"fitness_HC, IL",-4.064445533841847,3.2865848228159957
+SGL_RS08755,Constitutively essential,Light-independent essential (LIE),LIE,10,HL,"fitness_HC, HL",-4.54897444112569,2.906122600720873
+SGL_RS18375,Constitutively essential,Light-independent essential (LIE),LIE,11,LL,"fitness_HC, LL",-4.242106742031942,3.147081529963933
+SGL_RS18375,Constitutively essential,Light-independent essential (LIE),LIE,11,IL,"fitness_HC, IL",-4.898929190813079,2.631330819059828
+SGL_RS18375,Constitutively essential,Light-independent essential (LIE),LIE,11,HL,"fitness_HC, HL",-3.482945864318636,3.7431905135983956
+SGL_RS13520,Constitutively essential,Light-independent essential (LIE),LIE,12,LL,"fitness_HC, LL",-3.872985281730575,3.436923413282125
+SGL_RS13520,Constitutively essential,Light-independent essential (LIE),LIE,12,IL,"fitness_HC, IL",-4.782529904847265,2.7227299705306733
+SGL_RS13520,Constitutively essential,Light-independent essential (LIE),LIE,12,HL,"fitness_HC, HL",-3.847306548218569,3.4570868913857
+SGL_RS05615,Constitutively essential,Light-independent essential (LIE),LIE,13,LL,"fitness_HC, LL",-4.146578246687728,3.2220925005493726
+SGL_RS05615,Constitutively essential,Light-independent essential (LIE),LIE,13,IL,"fitness_HC, IL",-4.356935932134959,3.0569152505712687
+SGL_RS05615,Constitutively essential,Light-independent essential (LIE),LIE,13,HL,"fitness_HC, HL",-3.9990598331921854,3.3379270411820174
+SGL_RS13330,Constitutively essential,Light-independent essential (LIE),LIE,14,LL,"fitness_HC, LL",-3.999548394175796,3.3375434128893415
+SGL_RS13330,Constitutively essential,Light-independent essential (LIE),LIE,14,IL,"fitness_HC, IL",-4.384562378152061,3.0352223879117872
+SGL_RS13330,Constitutively essential,Light-independent essential (LIE),LIE,14,HL,"fitness_HC, HL",-4.0233824877224365,3.318828384629808
+SGL_RS12450,Constitutively essential,Light-independent essential (LIE),LIE,15,LL,"fitness_HC, LL",-3.884158061274335,3.428150313332265
+SGL_RS12450,Constitutively essential,Light-independent essential (LIE),LIE,15,IL,"fitness_HC, IL",-4.421942635575775,3.0058706287326746
+SGL_RS12450,Constitutively essential,Light-independent essential (LIE),LIE,15,HL,"fitness_HC, HL",-4.061575198345025,3.288838670222957
+SGL_RS14860,Constitutively essential,Light-independent essential (LIE),LIE,16,LL,"fitness_HC, LL",-4.004005443794793,3.334043644399701
+SGL_RS14860,Constitutively essential,Light-independent essential (LIE),LIE,16,IL,"fitness_HC, IL",-3.408661860566183,3.801519865488281
+SGL_RS14860,Constitutively essential,Light-independent essential (LIE),LIE,16,HL,"fitness_HC, HL",-4.770060957967198,2.7325208481560557
+SGL_RS11290,Constitutively essential,Light-independent essential (LIE),LIE,17,LL,"fitness_HC, LL",-4.022513094292806,3.3195110505164864
+SGL_RS11290,Constitutively essential,Light-independent essential (LIE),LIE,17,IL,"fitness_HC, IL",-3.885610391939725,3.4270099129477583
+SGL_RS11290,Constitutively essential,Light-independent essential (LIE),LIE,17,HL,"fitness_HC, HL",-4.134013260971656,3.2319587898754905
+SGL_RS11755,Constitutively essential,Light-independent essential (LIE),LIE,18,LL,"fitness_HC, LL",-4.016180544077747,3.3244835012622143
+SGL_RS11755,Constitutively essential,Light-independent essential (LIE),LIE,18,IL,"fitness_HC, IL",-4.313214130343295,3.0912465228928907
+SGL_RS11755,Constitutively essential,Light-independent essential (LIE),LIE,18,HL,"fitness_HC, HL",-3.592666740659377,3.657035388908657
+SGL_RS14530,Constitutively essential,Light-independent essential (LIE),LIE,19,LL,"fitness_HC, LL",-3.338979779165656,3.8562356917915546
+SGL_RS14530,Constitutively essential,Light-independent essential (LIE),LIE,19,IL,"fitness_HC, IL",-4.652278164078688,2.8250063589558128
+SGL_RS14530,Constitutively essential,Light-independent essential (LIE),LIE,19,HL,"fitness_HC, HL",-3.6886318178441337,3.581681605139768
+SGL_RS07690,Constitutively essential,Light-independent essential (LIE),LIE,20,LL,"fitness_HC, LL",-3.976102688119009,3.355953471176594
+SGL_RS07690,Constitutively essential,Light-independent essential (LIE),LIE,20,IL,"fitness_HC, IL",-4.24743443254145,3.1428981160552665
+SGL_RS07690,Constitutively essential,Light-independent essential (LIE),LIE,20,HL,"fitness_HC, HL",-3.3680272883751408,3.833426980620695
+SGL_RS09915,Constitutively essential,Light-independent essential (LIE),LIE,21,LL,"fitness_HC, LL",-3.6417529692681367,3.618491856562056
+SGL_RS09915,Constitutively essential,Light-independent essential (LIE),LIE,21,IL,"fitness_HC, IL",-4.730861486290169,2.763301092378844
+SGL_RS09915,Constitutively essential,Light-independent essential (LIE),LIE,21,HL,"fitness_HC, HL",-3.1714436849200123,3.9877885336130126
+SGL_RS17700,Constitutively essential,Light-independent essential (LIE),LIE,22,LL,"fitness_HC, LL",-3.932255155584065,3.390383469904947
+SGL_RS17700,Constitutively essential,Light-independent essential (LIE),LIE,22,IL,"fitness_HC, IL",-3.867539171284821,3.4411998129990846
+SGL_RS17700,Constitutively essential,Light-independent essential (LIE),LIE,22,HL,"fitness_HC, HL",-3.6575198590171984,3.6061113652863463
+SGL_RS13530,Constitutively essential,Light-independent essential (LIE),LIE,23,LL,"fitness_HC, LL",-3.7779159436719056,3.511573843972992
+SGL_RS13530,Constitutively essential,Light-independent essential (LIE),LIE,23,IL,"fitness_HC, IL",-3.851571453832836,3.4537379983833683
+SGL_RS13530,Constitutively essential,Light-independent essential (LIE),LIE,23,HL,"fitness_HC, HL",-3.769293599446581,3.5183442888201855
+SGL_RS16740,Constitutively essential,Light-independent essential (LIE),LIE,24,LL,"fitness_HC, LL",-3.6909005887385846,3.579900118828113
+SGL_RS16740,Constitutively essential,Light-independent essential (LIE),LIE,24,IL,"fitness_HC, IL",-4.246610172405253,3.1435453423368926
+SGL_RS16740,Constitutively essential,Light-independent essential (LIE),LIE,24,HL,"fitness_HC, HL",-3.291565438963932,3.893466422427311
+SGL_RS03135,Constitutively essential,Light-independent essential (LIE),LIE,25,LL,"fitness_HC, LL",-4.14058898179921,3.2267953964838494
+SGL_RS03135,Constitutively essential,Light-independent essential (LIE),LIE,25,IL,"fitness_HC, IL",-3.464476542340845,3.7576930111266686
+SGL_RS03135,Constitutively essential,Light-independent essential (LIE),LIE,25,HL,"fitness_HC, HL",-3.571057835832561,3.6740031524906884
+SGL_RS09710,Constitutively essential,Light-independent essential (LIE),LIE,26,LL,"fitness_HC, LL",-3.644614696881753,3.6162447682448473
+SGL_RS09710,Constitutively essential,Light-independent essential (LIE),LIE,26,IL,"fitness_HC, IL",-3.9042212986513216,3.4123962401281283
+SGL_RS09710,Constitutively essential,Light-independent essential (LIE),LIE,26,HL,"fitness_HC, HL",-3.600550275685848,3.6508450724816144
+SGL_RS06690,Constitutively essential,Light-independent essential (LIE),LIE,27,LL,"fitness_HC, LL",-3.331618139151458,3.862016205350109
+SGL_RS06690,Constitutively essential,Light-independent essential (LIE),LIE,27,IL,"fitness_HC, IL",-4.043734145747643,3.30284783750622
+SGL_RS06690,Constitutively essential,Light-independent essential (LIE),LIE,27,HL,"fitness_HC, HL",-3.687396597312033,3.582651526111161
+SGL_RS15335,Constitutively essential,Light-independent essential (LIE),LIE,28,LL,"fitness_HC, LL",-3.821255142265823,3.4775429996766283
+SGL_RS15335,Constitutively essential,Light-independent essential (LIE),LIE,28,IL,"fitness_HC, IL",-3.833771716173247,3.467714724314212
+SGL_RS15335,Constitutively essential,Light-independent essential (LIE),LIE,28,HL,"fitness_HC, HL",-3.332807621097522,3.8610821992721673
+SGL_RS10930,Constitutively essential,Light-independent essential (LIE),LIE,29,LL,"fitness_HC, LL",-3.815035487027566,3.482426802927663
+SGL_RS10930,Constitutively essential,Light-independent essential (LIE),LIE,29,IL,"fitness_HC, IL",-3.7857854334549073,3.5053945561645934
+SGL_RS10930,Constitutively essential,Light-independent essential (LIE),LIE,29,HL,"fitness_HC, HL",-3.2674187878084178,3.912426877452135
+SGL_RS13460,Constitutively essential,Light-independent essential (LIE),LIE,30,LL,"fitness_HC, LL",-3.91493546512406,3.4039832527442253
+SGL_RS13460,Constitutively essential,Light-independent essential (LIE),LIE,30,IL,"fitness_HC, IL",-3.7239228577266577,3.5539703432276135
+SGL_RS13460,Constitutively essential,Light-independent essential (LIE),LIE,30,HL,"fitness_HC, HL",-3.140076638284248,4.012418594037071
+SGL_RS06190,Constitutively essential,Light-independent essential (LIE),LIE,31,LL,"fitness_HC, LL",-3.5622014027096163,3.680957408831515
+SGL_RS06190,Constitutively essential,Light-independent essential (LIE),LIE,31,IL,"fitness_HC, IL",-4.214899696632759,3.1684450704949674
+SGL_RS06190,Constitutively essential,Light-independent essential (LIE),LIE,31,HL,"fitness_HC, HL",-2.931814454118657,4.175950412623918
+SGL_RS06545,Constitutively essential,Light-independent essential (LIE),LIE,32,LL,"fitness_HC, LL",-3.150639258501428,4.00412460393955
+SGL_RS06545,Constitutively essential,Light-independent essential (LIE),LIE,32,IL,"fitness_HC, IL",-3.4436718224975333,3.7740293118564328
+SGL_RS06545,Constitutively essential,Light-independent essential (LIE),LIE,32,HL,"fitness_HC, HL",-3.879976771828711,3.4314335491718415
+SGL_RS01875,Constitutively essential,Light-independent essential (LIE),LIE,33,LL,"fitness_HC, LL",-3.5853740226757096,3.6627617834487327
+SGL_RS01875,Constitutively essential,Light-independent essential (LIE),LIE,33,IL,"fitness_HC, IL",-3.8783205907891554,3.4327340171295395
+SGL_RS01875,Constitutively essential,Light-independent essential (LIE),LIE,33,HL,"fitness_HC, HL",-2.8236875791476104,4.260853894131961
+SGL_RS16980,Constitutively essential,Light-independent essential (LIE),LIE,34,LL,"fitness_HC, LL",-3.226132409127298,3.944845804659873
+SGL_RS16980,Constitutively essential,Light-independent essential (LIE),LIE,34,IL,"fitness_HC, IL",-3.698517586127528,3.573919093323287
+SGL_RS16980,Constitutively essential,Light-independent essential (LIE),LIE,34,HL,"fitness_HC, HL",-3.35332534683849,3.844971252308226
+SGL_RS02670,Constitutively essential,Light-independent essential (LIE),LIE,35,LL,"fitness_HC, LL",-3.095242288326915,4.047623462424759
+SGL_RS02670,Constitutively essential,Light-independent essential (LIE),LIE,35,IL,"fitness_HC, IL",-3.29346804305931,3.89197245793724
+SGL_RS02670,Constitutively essential,Light-independent essential (LIE),LIE,35,HL,"fitness_HC, HL",-3.656929547033764,3.6065748905901427
+SGL_RS13205,Constitutively essential,Light-independent essential (LIE),LIE,36,LL,"fitness_HC, LL",-2.915532635239328,4.188735237012014
+SGL_RS13205,Constitutively essential,Light-independent essential (LIE),LIE,36,IL,"fitness_HC, IL",-4.221988492449476,3.1628787999012773
+SGL_RS13205,Constitutively essential,Light-independent essential (LIE),LIE,36,HL,"fitness_HC, HL",-2.8570399044180936,4.23466495144208
+SGL_RS08445,Constitutively essential,Light-independent essential (LIE),LIE,37,LL,"fitness_HC, LL",-3.5962662145793525,3.654209006776692
+SGL_RS08445,Constitutively essential,Light-independent essential (LIE),LIE,37,IL,"fitness_HC, IL",-3.330529679020515,3.862870886987995
+SGL_RS08445,Constitutively essential,Light-independent essential (LIE),LIE,37,HL,"fitness_HC, HL",-3.057240631628488,4.0774631572983395
+SGL_RS11450,Constitutively essential,Light-independent essential (LIE),LIE,38,LL,"fitness_HC, LL",-3.139266082499823,4.013055059375338
+SGL_RS11450,Constitutively essential,Light-independent essential (LIE),LIE,38,IL,"fitness_HC, IL",-3.8089031709827097,3.4872420256191106
+SGL_RS11450,Constitutively essential,Light-independent essential (LIE),LIE,38,HL,"fitness_HC, HL",-2.9921111355192944,4.1286041985058635
+SGL_RS03350,Constitutively essential,Light-independent essential (LIE),LIE,39,LL,"fitness_HC, LL",-4.057679199100843,3.291897890235302
+SGL_RS03350,Constitutively essential,Light-independent essential (LIE),LIE,39,IL,"fitness_HC, IL",-2.4944847807248207,4.519350810053832
+SGL_RS03350,Constitutively essential,Light-independent essential (LIE),LIE,39,HL,"fitness_HC, HL",-3.2771500905620345,3.9047856551971494
+SGL_RS14980,Constitutively essential,Light-independent essential (LIE),LIE,40,LL,"fitness_HC, LL",-3.1750175197707264,3.984982283813954
+SGL_RS14980,Constitutively essential,Light-independent essential (LIE),LIE,40,IL,"fitness_HC, IL",-3.585694725655723,3.662509960767827
+SGL_RS14980,Constitutively essential,Light-independent essential (LIE),LIE,40,HL,"fitness_HC, HL",-2.904760936898488,4.197193399620862
+SGL_RS08515,Constitutively essential,Light-independent essential (LIE),LIE,41,LL,"fitness_HC, LL",-3.21673294295698,3.9522264618960206
+SGL_RS08515,Constitutively essential,Light-independent essential (LIE),LIE,41,IL,"fitness_HC, IL",-3.1858281269319324,3.976493569186365
+SGL_RS08515,Constitutively essential,Light-independent essential (LIE),LIE,41,HL,"fitness_HC, HL",-3.1520597658104017,4.003009191919442
+SGL_RS12255,Constitutively essential,Light-independent essential (LIE),LIE,42,LL,"fitness_HC, LL",-2.708820389901829,4.351050011245506
+SGL_RS12255,Constitutively essential,Light-independent essential (LIE),LIE,42,IL,"fitness_HC, IL",-3.3567488276059745,3.8422830636769243
+SGL_RS12255,Constitutively essential,Light-independent essential (LIE),LIE,42,HL,"fitness_HC, HL",-3.362035164314583,3.8381321216368
+SGL_RS07980,Constitutively essential,Light-independent essential (LIE),LIE,43,LL,"fitness_HC, LL",-3.3880475089870603,3.8177066850793118
+SGL_RS07980,Constitutively essential,Light-independent essential (LIE),LIE,43,IL,"fitness_HC, IL",-2.858114193489216,4.233821397216466
+SGL_RS07980,Constitutively essential,Light-independent essential (LIE),LIE,43,HL,"fitness_HC, HL",-3.087994463561667,4.053314605871701
+SGL_RS17215,Constitutively essential,Light-independent essential (LIE),LIE,44,LL,"fitness_HC, LL",-3.035134034531219,4.094821719250271
+SGL_RS17215,Constitutively essential,Light-independent essential (LIE),LIE,44,IL,"fitness_HC, IL",-3.4791898515983704,3.7461398132671824
+SGL_RS17215,Constitutively essential,Light-independent essential (LIE),LIE,44,HL,"fitness_HC, HL",-2.7931185960526674,4.284857298388453
+SGL_RS03075,Constitutively essential,Light-independent essential (LIE),LIE,45,LL,"fitness_HC, LL",-3.092672796854064,4.049641080818046
+SGL_RS03075,Constitutively essential,Light-independent essential (LIE),LIE,45,IL,"fitness_HC, IL",-3.253364650957677,3.9234624793645914
+SGL_RS03075,Constitutively essential,Light-independent essential (LIE),LIE,45,HL,"fitness_HC, HL",-2.8473648541619574,4.242262003060664
+SGL_RS13860,Constitutively essential,Light-independent essential (LIE),LIE,46,LL,"fitness_HC, LL",-2.967197654358733,4.148166784473349
+SGL_RS13860,Constitutively essential,Light-independent essential (LIE),LIE,46,IL,"fitness_HC, IL",-3.486420159494285,3.7404624244320512
+SGL_RS13860,Constitutively essential,Light-independent essential (LIE),LIE,46,HL,"fitness_HC, HL",-2.712825281980428,4.347905286304291
+SGL_RS02315,Constitutively essential,Light-independent essential (LIE),LIE,47,LL,"fitness_HC, LL",-2.7357647814539385,4.3298927120032715
+SGL_RS02315,Constitutively essential,Light-independent essential (LIE),LIE,47,IL,"fitness_HC, IL",-3.8505505330365097,3.454539646724498
+SGL_RS02315,Constitutively essential,Light-independent essential (LIE),LIE,47,HL,"fitness_HC, HL",-2.552236732143826,4.474002771088775
+SGL_RS09270,Constitutively essential,Light-independent essential (LIE),LIE,48,LL,"fitness_HC, LL",-2.5505755342646355,4.47530717837378
+SGL_RS09270,Constitutively essential,Light-independent essential (LIE),LIE,48,IL,"fitness_HC, IL",-3.232985006653019,3.9394650018995705
+SGL_RS09270,Constitutively essential,Light-independent essential (LIE),LIE,48,HL,"fitness_HC, HL",-3.220644298626156,3.9491551836979015
+SGL_RS12945,Constitutively essential,Light-independent essential (LIE),LIE,49,LL,"fitness_HC, LL",-2.5416600494542383,4.4823078033334625
+SGL_RS12945,Constitutively essential,Light-independent essential (LIE),LIE,49,IL,"fitness_HC, IL",-3.822636317161225,3.4764584722894964
+SGL_RS12945,Constitutively essential,Light-independent essential (LIE),LIE,49,HL,"fitness_HC, HL",-2.619483347019441,4.421199323989253
+SGL_RS11990,Constitutively essential,Light-independent essential (LIE),LIE,50,LL,"fitness_HC, LL",-2.946657400844812,4.164295420715326
+SGL_RS11990,Constitutively essential,Light-independent essential (LIE),LIE,50,IL,"fitness_HC, IL",-3.0472929829270985,4.085274258912005
+SGL_RS11990,Constitutively essential,Light-independent essential (LIE),LIE,50,HL,"fitness_HC, HL",-2.9089329353314457,4.193917459278565
+SGL_RS08510,Constitutively essential,Light-independent essential (LIE),LIE,51,LL,"fitness_HC, LL",-2.8296804007534275,4.256148205388745
+SGL_RS08510,Constitutively essential,Light-independent essential (LIE),LIE,51,IL,"fitness_HC, IL",-3.4143770430321427,3.797032184798872
+SGL_RS08510,Constitutively essential,Light-independent essential (LIE),LIE,51,HL,"fitness_HC, HL",-2.647512189616258,4.399190491127414
+SGL_RS07035,Constitutively essential,Light-independent essential (LIE),LIE,52,LL,"fitness_HC, LL",-2.6678231885121404,4.383241870401733
+SGL_RS07035,Constitutively essential,Light-independent essential (LIE),LIE,52,IL,"fitness_HC, IL",-3.231353737475448,3.940745908542712
+SGL_RS07035,Constitutively essential,Light-independent essential (LIE),LIE,52,HL,"fitness_HC, HL",-2.9165404464207545,4.187943882614426
+SGL_RS02940,Constitutively essential,Light-independent essential (LIE),LIE,53,LL,"fitness_HC, LL",-2.7080225371928472,4.351676501863507
+SGL_RS02940,Constitutively essential,Light-independent essential (LIE),LIE,53,IL,"fitness_HC, IL",-3.4190101560700814,3.793394167633883
+SGL_RS02940,Constitutively essential,Light-independent essential (LIE),LIE,53,HL,"fitness_HC, HL",-2.6349443687299754,4.409059006688421
+SGL_RS08440,Constitutively essential,Light-independent essential (LIE),LIE,54,LL,"fitness_HC, LL",-2.776439113971366,4.297954376231798
+SGL_RS08440,Constitutively essential,Light-independent essential (LIE),LIE,54,IL,"fitness_HC, IL",-2.865311235256899,4.228170129640308
+SGL_RS08440,Constitutively essential,Light-independent essential (LIE),LIE,54,HL,"fitness_HC, HL",-3.045407376800977,4.086754876241447
+SGL_RS14665,Constitutively essential,Light-independent essential (LIE),LIE,55,LL,"fitness_HC, LL",-2.989723296151169,4.13047917987095
+SGL_RS14665,Constitutively essential,Light-independent essential (LIE),LIE,55,IL,"fitness_HC, IL",-2.7779122783250667,4.296797616799916
+SGL_RS14665,Constitutively essential,Light-independent essential (LIE),LIE,55,HL,"fitness_HC, HL",-2.8498223877724667,4.240332296320216
+SGL_RS05885,Constitutively essential,Light-independent essential (LIE),LIE,56,LL,"fitness_HC, LL",-2.5549758787793726,4.471851935916842
+SGL_RS05885,Constitutively essential,Light-independent essential (LIE),LIE,56,IL,"fitness_HC, IL",-2.701606542482732,4.356714474970302
+SGL_RS05885,Constitutively essential,Light-independent essential (LIE),LIE,56,HL,"fitness_HC, HL",-3.1992975261613528,3.9659171154720987
+SGL_RS13060,Constitutively essential,Light-independent essential (LIE),LIE,57,LL,"fitness_HC, LL",-2.74967937212208,4.318966684669172
+SGL_RS13060,Constitutively essential,Light-independent essential (LIE),LIE,57,IL,"fitness_HC, IL",-2.7619685183370937,4.309316990282873
+SGL_RS13060,Constitutively essential,Light-independent essential (LIE),LIE,57,HL,"fitness_HC, HL",-2.887213859343534,4.210971731558285
+SGL_RS10250,Constitutively essential,Light-independent essential (LIE),LIE,58,LL,"fitness_HC, LL",-2.8463025665734785,4.243096133471339
+SGL_RS10250,Constitutively essential,Light-independent essential (LIE),LIE,58,IL,"fitness_HC, IL",-2.6696513321543263,4.381806373815339
+SGL_RS10250,Constitutively essential,Light-independent essential (LIE),LIE,58,HL,"fitness_HC, HL",-2.717523824535096,4.344215892515634
+SGL_RS17055,Constitutively essential,Light-independent essential (LIE),LIE,59,LL,"fitness_HC, LL",-3.0566826668173483,4.077901282926565
+SGL_RS17055,Constitutively essential,Light-independent essential (LIE),LIE,59,IL,"fitness_HC, IL",-2.4393745925739263,4.562624481301865
+SGL_RS17055,Constitutively essential,Light-independent essential (LIE),LIE,59,HL,"fitness_HC, HL",-2.6253721965692667,4.416575276276867
+SGL_RS17390,Constitutively essential,Light-independent essential (LIE),LIE,60,LL,"fitness_HC, LL",-2.173719108187812,4.771222718438804
+SGL_RS17390,Constitutively essential,Light-independent essential (LIE),LIE,60,IL,"fitness_HC, IL",-2.948255214000059,4.163040784439968
+SGL_RS17390,Constitutively essential,Light-independent essential (LIE),LIE,60,HL,"fitness_HC, HL",-2.9572840934695463,4.155951119624618
+SGL_RS08600,Constitutively essential,Light-independent essential (LIE),LIE,61,LL,"fitness_HC, LL",-2.5016214720434813,4.513746930911253
+SGL_RS08600,Constitutively essential,Light-independent essential (LIE),LIE,61,IL,"fitness_HC, IL",-3.214422753514574,3.9540404709169588
+SGL_RS08600,Constitutively essential,Light-independent essential (LIE),LIE,61,HL,"fitness_HC, HL",-2.1701562802666854,4.774020325366765
+SGL_RS16610,Constitutively essential,Light-independent essential (LIE),LIE,62,LL,"fitness_HC, LL",-2.718015685542152,4.343829672975596
+SGL_RS16610,Constitutively essential,Light-independent essential (LIE),LIE,62,IL,"fitness_HC, IL",-2.259101845481282,4.704178409067583
+SGL_RS16610,Constitutively essential,Light-independent essential (LIE),LIE,62,HL,"fitness_HC, HL",-2.902773654995676,4.198753854894649
+SGL_RS06450,Constitutively essential,Light-independent essential (LIE),LIE,63,LL,"fitness_HC, LL",-2.396097884642326,4.596606256624452
+SGL_RS06450,Constitutively essential,Light-independent essential (LIE),LIE,63,IL,"fitness_HC, IL",-3.375486211050025,3.8275700786842757
+SGL_RS06450,Constitutively essential,Light-independent essential (LIE),LIE,63,HL,"fitness_HC, HL",-2.077470656661414,4.846799013661777
+SGL_RS10240,Constitutively essential,Light-independent essential (LIE),LIE,64,LL,"fitness_HC, LL",-2.1358362170918928,4.800969156079723
+SGL_RS10240,Constitutively essential,Light-independent essential (LIE),LIE,64,IL,"fitness_HC, IL",-2.756779669987361,4.313391382426617
+SGL_RS10240,Constitutively essential,Light-independent essential (LIE),LIE,64,HL,"fitness_HC, HL",-2.900696435016575,4.2003849314251696
+SGL_RS07055,Constitutively essential,Light-independent essential (LIE),LIE,65,LL,"fitness_HC, LL",-2.228439078758779,4.728255454188018
+SGL_RS07055,Constitutively essential,Light-independent essential (LIE),LIE,65,IL,"fitness_HC, IL",-2.541552231004628,4.482392464632933
+SGL_RS07055,Constitutively essential,Light-independent essential (LIE),LIE,65,HL,"fitness_HC, HL",-2.9875537624348456,4.1321827430768066
+SGL_RS13735,Constitutively essential,Light-independent essential (LIE),LIE,66,LL,"fitness_HC, LL",-2.590250167279729,4.444153827539981
+SGL_RS13735,Constitutively essential,Light-independent essential (LIE),LIE,66,IL,"fitness_HC, IL",-2.295212372939672,4.675823668387895
+SGL_RS13735,Constitutively essential,Light-independent essential (LIE),LIE,66,HL,"fitness_HC, HL",-2.8286356353257127,4.256968577032667
+SGL_RS06810,Constitutively essential,Light-independent essential (LIE),LIE,67,LL,"fitness_HC, LL",-2.3299943321399943,4.648512147264503
+SGL_RS06810,Constitutively essential,Light-independent essential (LIE),LIE,67,IL,"fitness_HC, IL",-2.859323860230406,4.232871541615635
+SGL_RS06810,Constitutively essential,Light-independent essential (LIE),LIE,67,HL,"fitness_HC, HL",-2.505771021805384,4.510488617734526
+SGL_RS08270,Constitutively essential,Light-independent essential (LIE),LIE,68,LL,"fitness_HC, LL",-2.238078948750541,4.720686026848101
+SGL_RS08270,Constitutively essential,Light-independent essential (LIE),LIE,68,IL,"fitness_HC, IL",-2.7705850681335296,4.3025510953423165
+SGL_RS08270,Constitutively essential,Light-independent essential (LIE),LIE,68,HL,"fitness_HC, HL",-2.6290574418178974,4.413681544705475
+SGL_RS18210,Constitutively essential,Light-independent essential (LIE),LIE,69,LL,"fitness_HC, LL",-1.875098703034544,5.005705700154903
+SGL_RS18210,Constitutively essential,Light-independent essential (LIE),LIE,69,IL,"fitness_HC, IL",-3.3218607858220226,3.8696778830615486
+SGL_RS18210,Constitutively essential,Light-independent essential (LIE),LIE,69,HL,"fitness_HC, HL",-2.425678816339719,4.573378690970374
+SGL_RS04875,Constitutively essential,Light-independent essential (LIE),LIE,70,LL,"fitness_HC, LL",-2.60033529329107,4.436234775869991
+SGL_RS04875,Constitutively essential,Light-independent essential (LIE),LIE,70,IL,"fitness_HC, IL",-2.243585602727239,4.716362087085606
+SGL_RS04875,Constitutively essential,Light-independent essential (LIE),LIE,70,HL,"fitness_HC, HL",-2.773487094587771,4.3002723635334155
+SGL_RS15810,Constitutively essential,Light-independent essential (LIE),LIE,71,LL,"fitness_HC, LL",-2.628043741229926,4.414477523588141
+SGL_RS15810,Constitutively essential,Light-independent essential (LIE),LIE,71,IL,"fitness_HC, IL",-3.057337529465214,4.077387071092289
+SGL_RS15810,Constitutively essential,Light-independent essential (LIE),LIE,71,HL,"fitness_HC, HL",-1.8471169476070368,5.027677559187525
+SGL_RS13200,Constitutively essential,Light-independent essential (LIE),LIE,72,LL,"fitness_HC, LL",-2.5592574592054484,4.468489949503863
+SGL_RS13200,Constitutively essential,Light-independent essential (LIE),LIE,72,IL,"fitness_HC, IL",-2.811870407282319,4.270132984397085
+SGL_RS13200,Constitutively essential,Light-independent essential (LIE),LIE,72,HL,"fitness_HC, HL",-2.1263234043389683,4.808438815420877
+SGL_RS02445,Constitutively essential,Light-independent essential (LIE),LIE,73,LL,"fitness_HC, LL",-2.0647403475917216,4.8567951183395435
+SGL_RS02445,Constitutively essential,Light-independent essential (LIE),LIE,73,IL,"fitness_HC, IL",-3.0074683868705323,4.116545363859404
+SGL_RS02445,Constitutively essential,Light-independent essential (LIE),LIE,73,HL,"fitness_HC, HL",-2.40515328764164,4.58949576497928
+SGL_RS04915,Constitutively essential,Light-independent essential (LIE),LIE,74,LL,"fitness_HC, LL",-2.684186510889476,4.37039304776401
+SGL_RS04915,Constitutively essential,Light-independent essential (LIE),LIE,74,IL,"fitness_HC, IL",-2.7771093353922502,4.297428104368032
+SGL_RS04915,Constitutively essential,Light-independent essential (LIE),LIE,74,HL,"fitness_HC, HL",-2.0141701614314345,4.896503885162481
+SGL_RS14935,Constitutively essential,Light-independent essential (LIE),LIE,75,LL,"fitness_HC, LL",-2.480614573415957,4.53024198664685
+SGL_RS14935,Constitutively essential,Light-independent essential (LIE),LIE,75,IL,"fitness_HC, IL",-3.148245059011157,4.006004579405439
+SGL_RS14935,Constitutively essential,Light-independent essential (LIE),LIE,75,HL,"fitness_HC, HL",-1.7372521350356256,5.113945705613094
+SGL_RS13155,Constitutively essential,Light-independent essential (LIE),LIE,76,LL,"fitness_HC, LL",-2.334220920709684,4.645193341606198
+SGL_RS13155,Constitutively essential,Light-independent essential (LIE),LIE,76,IL,"fitness_HC, IL",-2.423634804507948,4.574983691769735
+SGL_RS13155,Constitutively essential,Light-independent essential (LIE),LIE,76,HL,"fitness_HC, HL",-2.56770835169734,4.461854132140197
+SGL_RS16845,Constitutively essential,Light-independent essential (LIE),LIE,77,LL,"fitness_HC, LL",-2.194662509752403,4.754777521923776
+SGL_RS16845,Constitutively essential,Light-independent essential (LIE),LIE,77,IL,"fitness_HC, IL",-2.8644370959765646,4.2288565220681225
+SGL_RS16845,Constitutively essential,Light-independent essential (LIE),LIE,77,HL,"fitness_HC, HL",-2.239091233265432,4.7198911598956075
+SGL_RS13250,Constitutively essential,Light-independent essential (LIE),LIE,78,LL,"fitness_HC, LL",-2.465679262736533,4.541969504661468
+SGL_RS13250,Constitutively essential,Light-independent essential (LIE),LIE,78,IL,"fitness_HC, IL",-2.439142109861505,4.5628070315853195
+SGL_RS13250,Constitutively essential,Light-independent essential (LIE),LIE,78,HL,"fitness_HC, HL",-2.300465431774966,4.671698856829229
+SGL_RS17620,Constitutively essential,Light-independent essential (LIE),LIE,79,LL,"fitness_HC, LL",-2.034170105061347,4.880799511531051
+SGL_RS17620,Constitutively essential,Light-independent essential (LIE),LIE,79,IL,"fitness_HC, IL",-3.666964932051425,3.5986948965877152
+SGL_RS17620,Constitutively essential,Light-independent essential (LIE),LIE,79,HL,"fitness_HC, HL",-1.4523151566636885,5.33768417470912
+SGL_RS06815,Constitutively essential,Light-independent essential (LIE),LIE,80,LL,"fitness_HC, LL",-2.3052822675481845,4.667916576733663
+SGL_RS06815,Constitutively essential,Light-independent essential (LIE),LIE,80,IL,"fitness_HC, IL",-2.709734325585801,4.35033236985002
+SGL_RS06815,Constitutively essential,Light-independent essential (LIE),LIE,80,HL,"fitness_HC, HL",-2.1220052073104587,4.811829553955181
+SGL_RS14290,Constitutively essential,Light-independent essential (LIE),LIE,81,LL,"fitness_HC, LL",-2.025387704984332,4.887695635577313
+SGL_RS14290,Constitutively essential,Light-independent essential (LIE),LIE,81,IL,"fitness_HC, IL",-2.6638429583825065,4.386367230265315
+SGL_RS14290,Constitutively essential,Light-independent essential (LIE),LIE,81,HL,"fitness_HC, HL",-2.316347381395089,4.659228018138617
+SGL_RS10110,Constitutively essential,Light-independent essential (LIE),LIE,82,LL,"fitness_HC, LL",-1.93890639926206,4.955602563833111
+SGL_RS10110,Constitutively essential,Light-independent essential (LIE),LIE,82,IL,"fitness_HC, IL",-3.0489825765416483,4.0839475547022746
+SGL_RS10110,Constitutively essential,Light-independent essential (LIE),LIE,82,HL,"fitness_HC, HL",-1.886825810232191,4.996497330548689
+SGL_RS16850,Constitutively essential,Light-independent essential (LIE),LIE,83,LL,"fitness_HC, LL",-2.0261979871114475,4.887059385120485
+SGL_RS16850,Constitutively essential,Light-independent essential (LIE),LIE,83,IL,"fitness_HC, IL",-2.3941370004369715,4.598145983874623
+SGL_RS16850,Constitutively essential,Light-independent essential (LIE),LIE,83,HL,"fitness_HC, HL",-2.3690461346753784,4.6178478559372405
+SGL_RS16820,Constitutively essential,Light-independent essential (LIE),LIE,84,LL,"fitness_HC, LL",-2.2004673474424896,4.750219442079062
+SGL_RS16820,Constitutively essential,Light-independent essential (LIE),LIE,84,IL,"fitness_HC, IL",-2.6203963705843503,4.420482398808715
+SGL_RS16820,Constitutively essential,Light-independent essential (LIE),LIE,84,HL,"fitness_HC, HL",-1.8951722298550693,4.989943547464704
+SGL_RS04275,Constitutively essential,Light-independent essential (LIE),LIE,85,LL,"fitness_HC, LL",-2.100392643933544,4.828800190307195
+SGL_RS04275,Constitutively essential,Light-independent essential (LIE),LIE,85,IL,"fitness_HC, IL",-2.2499694575904554,4.711349350858148
+SGL_RS04275,Constitutively essential,Light-independent essential (LIE),LIE,85,HL,"fitness_HC, HL",-2.3456764282538933,4.636198237722863
+SGL_RS17420,Constitutively essential,Light-independent essential (LIE),LIE,86,LL,"fitness_HC, LL",-2.195770491881277,4.753907511205208
+SGL_RS17420,Constitutively essential,Light-independent essential (LIE),LIE,86,IL,"fitness_HC, IL",-2.298399222340733,4.673321287649856
+SGL_RS17420,Constitutively essential,Light-independent essential (LIE),LIE,86,HL,"fitness_HC, HL",-1.8307970560816056,5.040492279012858
+SGL_RS16510,Constitutively essential,Light-independent essential (LIE),LIE,87,LL,"fitness_HC, LL",-1.8801155404593244,5.001766374583552
+SGL_RS16510,Constitutively essential,Light-independent essential (LIE),LIE,87,IL,"fitness_HC, IL",-2.513296238450531,4.504579660387463
+SGL_RS16510,Constitutively essential,Light-independent essential (LIE),LIE,87,HL,"fitness_HC, HL",-1.92938723763552,4.963077208442486
+SGL_RS02435,Constitutively essential,Light-independent essential (LIE),LIE,88,LL,"fitness_HC, LL",-1.9884818447941928,4.916674888136226
+SGL_RS02435,Constitutively essential,Light-independent essential (LIE),LIE,88,IL,"fitness_HC, IL",-2.5729684772637462,4.457723771636604
+SGL_RS02435,Constitutively essential,Light-independent essential (LIE),LIE,88,HL,"fitness_HC, HL",-1.7524216458072492,5.102034288792535
+SGL_RS02220,Constitutively essential,Light-independent essential (LIE),LIE,89,LL,"fitness_HC, LL",-1.6332531759930218,5.195607861282476
+SGL_RS02220,Constitutively essential,Light-independent essential (LIE),LIE,89,IL,"fitness_HC, IL",-2.3355103281199723,4.644180871965833
+SGL_RS02220,Constitutively essential,Light-independent essential (LIE),LIE,89,HL,"fitness_HC, HL",-2.336013456968307,4.643785804681384
+SGL_RS02630,Constitutively essential,Light-independent essential (LIE),LIE,90,LL,"fitness_HC, LL",-1.866102368201299,5.012769810241864
+SGL_RS02630,Constitutively essential,Light-independent essential (LIE),LIE,90,IL,"fitness_HC, IL",-2.3134127485623304,4.661532353157231
+SGL_RS02630,Constitutively essential,Light-independent essential (LIE),LIE,90,HL,"fitness_HC, HL",-2.04103560626628,4.875408576532212
+SGL_RS07160,Constitutively essential,Light-independent essential (LIE),LIE,91,LL,"fitness_HC, LL",-1.903798135067715,4.983170306455859
+SGL_RS07160,Constitutively essential,Light-independent essential (LIE),LIE,91,IL,"fitness_HC, IL",-2.05473147334354,4.864654295531841
+SGL_RS07160,Constitutively essential,Light-independent essential (LIE),LIE,91,HL,"fitness_HC, HL",-2.252194434103112,4.709602252810149
+SGL_RS13790,Constitutively essential,Light-independent essential (LIE),LIE,92,LL,"fitness_HC, LL",-1.7821483786629702,5.078692237022463
+SGL_RS13790,Constitutively essential,Light-independent essential (LIE),LIE,92,IL,"fitness_HC, IL",-3.3427282567688725,3.853292308854119
+SGL_RS13790,Constitutively essential,Light-independent essential (LIE),LIE,92,HL,"fitness_HC, HL",-1.024694591316036,5.673460777632076
+SGL_RS09385,Constitutively essential,Light-independent essential (LIE),LIE,93,LL,"fitness_HC, LL",-1.4935313402786785,5.305320366134014
+SGL_RS09385,Constitutively essential,Light-independent essential (LIE),LIE,93,IL,"fitness_HC, IL",-2.807135006803482,4.273851319797935
+SGL_RS09385,Constitutively essential,Light-independent essential (LIE),LIE,93,HL,"fitness_HC, HL",-1.6942776765689742,5.147690148340385
+SGL_RS18015,Constitutively essential,Light-independent essential (LIE),LIE,94,LL,"fitness_HC, LL",-1.8019686951659728,5.063128910364342
+SGL_RS18015,Constitutively essential,Light-independent essential (LIE),LIE,94,IL,"fitness_HC, IL",-2.4987251415458607,4.516021190136
+SGL_RS18015,Constitutively essential,Light-independent essential (LIE),LIE,94,HL,"fitness_HC, HL",-1.6372247227496752,5.192489319784794
+SGL_RS09825,Constitutively essential,Light-independent essential (LIE),LIE,95,LL,"fitness_HC, LL",-2.160047850876404,4.781957675336815
+SGL_RS09825,Constitutively essential,Light-independent essential (LIE),LIE,95,IL,"fitness_HC, IL",-1.824937755330188,5.04509312439132
+SGL_RS09825,Constitutively essential,Light-independent essential (LIE),LIE,95,HL,"fitness_HC, HL",-1.9281563745511496,4.964043707854874
+SGL_RS02240,Constitutively essential,Light-independent essential (LIE),LIE,96,LL,"fitness_HC, LL",-1.7778514222895254,5.082066296950593
+SGL_RS02240,Constitutively essential,Light-independent essential (LIE),LIE,96,IL,"fitness_HC, IL",-2.18758727511779,4.76033314399392
+SGL_RS02240,Constitutively essential,Light-independent essential (LIE),LIE,96,HL,"fitness_HC, HL",-1.927134760992781,4.964845900167234
+SGL_RS09665,Constitutively essential,Light-independent essential (LIE),LIE,97,LL,"fitness_HC, LL",-1.9088239136263287,4.979223960119401
+SGL_RS09665,Constitutively essential,Light-independent essential (LIE),LIE,97,IL,"fitness_HC, IL",-2.123095904242489,4.810973115934344
+SGL_RS09665,Constitutively essential,Light-independent essential (LIE),LIE,97,HL,"fitness_HC, HL",-1.825842748425968,5.044382504902936
+SGL_RS08920,Constitutively essential,Light-independent essential (LIE),LIE,98,LL,"fitness_HC, LL",-2.120188839029704,4.813255804281736
+SGL_RS08920,Constitutively essential,Light-independent essential (LIE),LIE,98,IL,"fitness_HC, IL",-2.0036830448298786,4.904738588243387
+SGL_RS08920,Constitutively essential,Light-independent essential (LIE),LIE,98,HL,"fitness_HC, HL",-1.5853559363549738,5.2332177746456825
+SGL_RS15440,Constitutively essential,Light-independent essential (LIE),LIE,99,LL,"fitness_HC, LL",-1.6925031769610486,5.149083522510201
+SGL_RS15440,Constitutively essential,Light-independent essential (LIE),LIE,99,IL,"fitness_HC, IL",-2.5606249984599114,4.467416129106908
+SGL_RS15440,Constitutively essential,Light-independent essential (LIE),LIE,99,HL,"fitness_HC, HL",-1.11674116043172,5.601183888275152
+SGL_RS02755,Constitutively essential,Light-independent essential (LIE),LIE,100,LL,"fitness_HC, LL",-1.465671759566012,5.327196291027738
+SGL_RS02755,Constitutively essential,Light-independent essential (LIE),LIE,100,IL,"fitness_HC, IL",-1.5314224660081264,5.275567462486789
+SGL_RS02755,Constitutively essential,Light-independent essential (LIE),LIE,100,HL,"fitness_HC, HL",-1.9014641833106969,4.985002974142739
+SGL_RS03020,Constitutively essential,Light-independent essential (LIE),LIE,101,LL,"fitness_HC, LL",-1.688753709770311,5.152027682492435
+SGL_RS03020,Constitutively essential,Light-independent essential (LIE),LIE,101,IL,"fitness_HC, IL",-1.5736524129393272,5.242407625773493
+SGL_RS03020,Constitutively essential,Light-independent essential (LIE),LIE,101,HL,"fitness_HC, HL",-1.0299095652401948,5.669365871141406
+SGL_RS03470,Constitutively essential,Light-independent essential (LIE),LIE,102,LL,"fitness_HC, LL",-1.55769878851919,5.2549347450147
+SGL_RS03470,Constitutively essential,Light-independent essential (LIE),LIE,102,IL,"fitness_HC, IL",-1.74224264117038,5.110027055920857
+SGL_RS03470,Constitutively essential,Light-independent essential (LIE),LIE,102,HL,"fitness_HC, HL",-0.9379012195725548,5.741612746648258
+SGL_RS17045,Constitutively essential,Light-independent essential (LIE),LIE,103,LL,"fitness_HC, LL",-1.3714463646087676,5.40118403996141
+SGL_RS17045,Constitutively essential,Light-independent essential (LIE),LIE,103,IL,"fitness_HC, IL",-1.946476593396599,4.949658289221583
+SGL_RS17045,Constitutively essential,Light-independent essential (LIE),LIE,103,HL,"fitness_HC, HL",-0.8157215874034836,5.837550746736616
+SGL_RS11490,Constitutively essential,Light-independent essential (LIE),LIE,104,LL,"fitness_HC, LL",-1.2792312052456063,5.473593309903299
+SGL_RS11490,Constitutively essential,Light-independent essential (LIE),LIE,104,IL,"fitness_HC, IL",-1.145896425803597,5.578290564714047
+SGL_RS11490,Constitutively essential,Light-independent essential (LIE),LIE,104,HL,"fitness_HC, HL",-0.5973460543391298,6.009023778194365
+SGL_RS16990,Constitutively essential,Light-independent essential (LIE),LIE,105,LL,"fitness_HC, LL",-1.0827318833349835,5.627888683265831
+SGL_RS16990,Constitutively essential,Light-independent essential (LIE),LIE,105,IL,"fitness_HC, IL",-0.9875834862807,5.7026011927319695
+SGL_RS16990,Constitutively essential,Light-independent essential (LIE),LIE,105,HL,"fitness_HC, HL",-0.5296897749887425,6.0621489023993025
+SGL_RS17000,Constitutively essential,Light-independent essential (LIE),LIE,106,LL,"fitness_HC, LL",-1.1050570102831454,5.6103585271088585
+SGL_RS17000,Constitutively essential,Light-independent essential (LIE),LIE,106,IL,"fitness_HC, IL",-0.9492143291424808,5.732729456629695
+SGL_RS17000,Constitutively essential,Light-independent essential (LIE),LIE,106,HL,"fitness_HC, HL",-0.4361255590742424,6.135617479733461
+SGL_RS02680,High-light essential,High-light essential (HLE),HLE,0,LL,"fitness_HC, LL",-2.544422207962284,4.480138898758416
+SGL_RS02680,High-light essential,High-light essential (HLE),HLE,0,IL,"fitness_HC, IL",-3.36450546138234,3.8361923927630315
+SGL_RS02680,High-light essential,High-light essential (HLE),HLE,0,HL,"fitness_HC, HL",-6.497496500135417,1.7667470131199996
+SGL_RS14835,High-light essential,High-light essential (HLE),HLE,1,LL,"fitness_HC, LL",3.4496037232883032,8.833735065599997
+SGL_RS14835,High-light essential,High-light essential (HLE),HLE,1,IL,"fitness_HC, IL",3.0141152532804525,8.833735065599997
+SGL_RS14835,High-light essential,High-light essential (HLE),HLE,1,HL,"fitness_HC, HL",0.0416939241190522,6.510811321841148
+SGL_RS02705,High-light essential,High-light essential (HLE),HLE,2,LL,"fitness_HC, LL",-1.8873971880315947,4.996048672761818
+SGL_RS02705,High-light essential,High-light essential (HLE),HLE,2,IL,"fitness_HC, IL",-2.632361883893081,4.411086827742649
+SGL_RS02705,High-light essential,High-light essential (HLE),HLE,2,HL,"fitness_HC, HL",-5.0533686852684845,2.51006170104345
+SGL_RS02685,High-light essential,High-light essential (HLE),HLE,3,LL,"fitness_HC, LL",-3.0339831126202346,4.095725447182968
+SGL_RS02685,High-light essential,High-light essential (HLE),HLE,3,IL,"fitness_HC, IL",-2.903477605376493,4.198201098346786
+SGL_RS02685,High-light essential,High-light essential (HLE),HLE,3,HL,"fitness_HC, HL",-6.10591749036522,1.7667470131199996
+SGL_RS04800,High-light essential,High-light essential (HLE),HLE,4,LL,"fitness_HC, LL",-0.66606905971346,5.955061038426487
+SGL_RS04800,High-light essential,High-light essential (HLE),HLE,4,IL,"fitness_HC, IL",-2.1607831387125107,4.781380311964271
+SGL_RS04800,High-light essential,High-light essential (HLE),HLE,4,HL,"fitness_HC, HL",-3.4349698570907137,3.780862276918998
+SGL_RS02690,High-light essential,High-light essential (HLE),HLE,5,LL,"fitness_HC, LL",-2.053293437747129,4.865783471129493
+SGL_RS02690,High-light essential,High-light essential (HLE),HLE,5,IL,"fitness_HC, IL",-1.6283299933367792,5.199473647172681
+SGL_RS02690,High-light essential,High-light essential (HLE),HLE,5,HL,"fitness_HC, HL",-4.703147638400692,2.785062584814753
+SGL_RS09705,High-light essential,High-light essential (HLE),HLE,6,LL,"fitness_HC, LL",-4.709549859337258,2.780035427162747
+SGL_RS09705,High-light essential,High-light essential (HLE),HLE,6,IL,"fitness_HC, IL",-4.745340225422053,2.751932083883288
+SGL_RS09705,High-light essential,High-light essential (HLE),HLE,6,HL,"fitness_HC, HL",-7.261775561493764,1.7667470131199996
+SGL_RS14180,High-light essential,High-light essential (HLE),HLE,7,LL,"fitness_HC, LL",-0.163822416773571,6.349435596765862
+SGL_RS14180,High-light essential,High-light essential (HLE),HLE,7,IL,"fitness_HC, IL",-0.604471469465098,6.003428753353901
+SGL_RS14180,High-light essential,High-light essential (HLE),HLE,7,HL,"fitness_HC, HL",-2.679356376347355,4.374185770330792
+SGL_RS10570,High-light essential,High-light essential (HLE),HLE,8,LL,"fitness_HC, LL",-1.8940179376014088,4.990849921860891
+SGL_RS10570,High-light essential,High-light essential (HLE),HLE,8,IL,"fitness_HC, IL",-2.621626908234527,4.419516154934056
+SGL_RS10570,High-light essential,High-light essential (HLE),HLE,8,HL,"fitness_HC, HL",-4.355561313094765,3.05799463016391
+SGL_RS02695,High-light essential,High-light essential (HLE),HLE,9,LL,"fitness_HC, LL",-2.451816273799271,4.552855013238279
+SGL_RS02695,High-light essential,High-light essential (HLE),HLE,9,IL,"fitness_HC, IL",-2.019317807658159,4.89246184578663
+SGL_RS02695,High-light essential,High-light essential (HLE),HLE,9,HL,"fitness_HC, HL",-4.835461300710303,2.68116713251232
+SGL_RS11955,High-light essential,High-light essential (HLE),HLE,10,LL,"fitness_HC, LL",-1.3475858300789694,5.419919830233396
+SGL_RS11955,High-light essential,High-light essential (HLE),HLE,10,IL,"fitness_HC, IL",-2.049152720208491,4.8690348490599655
+SGL_RS11955,High-light essential,High-light essential (HLE),HLE,10,HL,"fitness_HC, HL",-3.6245463802952265,3.6320028297504434
+SGL_RS14195,High-light essential,High-light essential (HLE),HLE,11,LL,"fitness_HC, LL",-0.0376782991477798,6.4484865936716504
+SGL_RS14195,High-light essential,High-light essential (HLE),HLE,11,IL,"fitness_HC, IL",-0.4463378252744217,6.127598594930637
+SGL_RS14195,High-light essential,High-light essential (HLE),HLE,11,HL,"fitness_HC, HL",-2.2493379326583813,4.711845237430349
+SGL_RS02700,High-light essential,High-light essential (HLE),HLE,12,LL,"fitness_HC, LL",-3.5145250302181754,3.7183938926962483
+SGL_RS02700,High-light essential,High-light essential (HLE),HLE,12,IL,"fitness_HC, IL",-2.4058867920663007,4.588919801978667
+SGL_RS02700,High-light essential,High-light essential (HLE),HLE,12,HL,"fitness_HC, HL",-5.720091583285703,1.986536950532058
+SGL_RS05700,High-light essential,High-light essential (HLE),HLE,13,LL,"fitness_HC, LL",-1.5345067402014128,5.273145625945174
+SGL_RS05700,High-light essential,High-light essential (HLE),HLE,13,IL,"fitness_HC, IL",-2.8061735999202773,4.274606236570955
+SGL_RS05700,High-light essential,High-light essential (HLE),HLE,13,HL,"fitness_HC, HL",-3.689335886518528,3.5811287557053157
+SGL_RS14185,High-light essential,High-light essential (HLE),HLE,14,LL,"fitness_HC, LL",-0.1445961520334453,6.364532461567228
+SGL_RS14185,High-light essential,High-light essential (HLE),HLE,14,IL,"fitness_HC, IL",-0.2925885412581387,6.248325745288462
+SGL_RS14185,High-light essential,High-light essential (HLE),HLE,14,HL,"fitness_HC, HL",-2.1910240143218576,4.757634544561183
+SGL_RS16390,High-light essential,High-light essential (HLE),HLE,15,LL,"fitness_HC, LL",-0.8318902055440205,5.824854809933918
+SGL_RS16390,High-light essential,High-light essential (HLE),HLE,15,IL,"fitness_HC, IL",-1.961099389766817,4.938176163972452
+SGL_RS16390,High-light essential,High-light essential (HLE),HLE,15,HL,"fitness_HC, HL",-2.635808159509232,4.408380740119883
+SGL_RS14190,High-light essential,High-light essential (HLE),HLE,16,LL,"fitness_HC, LL",-1.376487133456412,5.397225922936786
+SGL_RS14190,High-light essential,High-light essential (HLE),HLE,16,IL,"fitness_HC, IL",-2.1368903755311943,4.800141408846837
+SGL_RS14190,High-light essential,High-light essential (HLE),HLE,16,HL,"fitness_HC, HL",-3.1462421855874325,4.0075772774672265
+SGL_RS02675,High-light essential,High-light essential (HLE),HLE,17,LL,"fitness_HC, LL",-3.5363682528594973,3.7012421378702616
+SGL_RS02675,High-light essential,High-light essential (HLE),HLE,17,IL,"fitness_HC, IL",-1.7673831217979237,5.090286225228806
+SGL_RS02675,High-light essential,High-light essential (HLE),HLE,17,HL,"fitness_HC, HL",-5.24514620280668,2.3594739871349275
+SGL_RS13785,High-light essential,High-light essential (HLE),HLE,18,LL,"fitness_HC, LL",-1.0730584933657032,5.635484431192485
+SGL_RS13785,High-light essential,High-light essential (HLE),HLE,18,IL,"fitness_HC, IL",-1.6508885748656232,5.181760177600988
+SGL_RS13785,High-light essential,High-light essential (HLE),HLE,18,HL,"fitness_HC, HL",-2.687242419522657,4.367993484452881
+SGL_RS14200,High-light essential,High-light essential (HLE),HLE,19,LL,"fitness_HC, LL",-0.8627211196213522,5.80064573199708
+SGL_RS14200,High-light essential,High-light essential (HLE),HLE,19,IL,"fitness_HC, IL",-0.4485497255465651,6.125861764619914
+SGL_RS14200,High-light essential,High-light essential (HLE),HLE,19,HL,"fitness_HC, HL",-2.474606729354528,4.534959471336103
+SGL_RS05755,High-light essential,High-light essential (HLE),HLE,20,LL,"fitness_HC, LL",-4.734725881318951,2.7602666886567917
+SGL_RS05755,High-light essential,High-light essential (HLE),HLE,20,IL,"fitness_HC, IL",-5.080231696127128,2.488968303622153
+SGL_RS05755,High-light essential,High-light essential (HLE),HLE,20,HL,"fitness_HC, HL",-6.250469013170892,1.7667470131199996
+SGL_RS15530,High-light essential,High-light essential (HLE),HLE,21,LL,"fitness_HC, LL",-1.5646124468095834,5.249505996066128
+SGL_RS15530,High-light essential,High-light essential (HLE),HLE,21,IL,"fitness_HC, IL",-2.796162436564446,4.282467211218409
+SGL_RS15530,High-light essential,High-light essential (HLE),HLE,21,HL,"fitness_HC, HL",-3.077543893817885,4.061520611596246
+SGL_RS14545,High-light essential,High-light essential (HLE),HLE,22,LL,"fitness_HC, LL",-0.8824186675065541,5.785178805822872
+SGL_RS14545,High-light essential,High-light essential (HLE),HLE,22,IL,"fitness_HC, IL",-0.8903722257501083,5.7789335057026605
+SGL_RS14545,High-light essential,High-light essential (HLE),HLE,22,HL,"fitness_HC, HL",-2.379555711510998,4.609595516611247
+SGL_RS14025,High-light essential,High-light essential (HLE),HLE,23,LL,"fitness_HC, LL",0.4215510066317598,6.809083040037506
+SGL_RS14025,High-light essential,High-light essential (HLE),HLE,23,IL,"fitness_HC, IL",-0.478732512219059,6.102161609863796
+SGL_RS14025,High-light essential,High-light essential (HLE),HLE,23,HL,"fitness_HC, HL",-1.032798118872042,5.66709771847416
+SGL_RS14365,High-light essential,High-light essential (HLE),HLE,24,LL,"fitness_HC, LL",-1.0879898845800895,5.623759990823711
+SGL_RS14365,High-light essential,High-light essential (HLE),HLE,24,IL,"fitness_HC, IL",-1.4152946637818065,5.366753439252807
+SGL_RS14365,High-light essential,High-light essential (HLE),HLE,24,HL,"fitness_HC, HL",-2.521530180261147,4.498114197231858
+SGL_RS15190,High-light essential,High-light essential (HLE),HLE,25,LL,"fitness_HC, LL",-0.1668790827540847,6.347035438769783
+SGL_RS15190,High-light essential,High-light essential (HLE),HLE,25,IL,"fitness_HC, IL",-0.2134007582959561,6.310505647076922
+SGL_RS15190,High-light essential,High-light essential (HLE),HLE,25,HL,"fitness_HC, HL",-1.51336124862055,5.289749507763594
+SGL_RS02780,High-light essential,High-light essential (HLE),HLE,26,LL,"fitness_HC, LL",-2.389206893938332,4.602017206510549
+SGL_RS02780,High-light essential,High-light essential (HLE),HLE,26,IL,"fitness_HC, IL",-3.120266187265436,4.02797417411087
+SGL_RS02780,High-light essential,High-light essential (HLE),HLE,26,HL,"fitness_HC, HL",-3.650156446655007,3.6118932705295785
+SGL_RS13120,High-light essential,High-light essential (HLE),HLE,27,LL,"fitness_HC, LL",-2.54368901826373,4.480714614629514
+SGL_RS13120,High-light essential,High-light essential (HLE),HLE,27,IL,"fitness_HC, IL",-3.2636986377513857,3.9153480170084105
+SGL_RS13120,High-light essential,High-light essential (HLE),HLE,27,HL,"fitness_HC, HL",-3.7269803090966,3.551569568527345
+SGL_RS14135,High-light essential,High-light essential (HLE),HLE,28,LL,"fitness_HC, LL",-2.103971105200313,4.825990307749581
+SGL_RS14135,High-light essential,High-light essential (HLE),HLE,28,IL,"fitness_HC, IL",-2.931470628872714,4.1762203913911655
+SGL_RS14135,High-light essential,High-light essential (HLE),HLE,28,HL,"fitness_HC, HL",-3.1992017539012587,3.9659923178518595
+SGL_RS04790,High-light essential,High-light essential (HLE),HLE,29,LL,"fitness_HC, LL",-0.4928051487907279,6.09111148158392
+SGL_RS04790,High-light essential,High-light essential (HLE),HLE,29,IL,"fitness_HC, IL",-0.6479147733215262,5.969316163430164
+SGL_RS04790,High-light essential,High-light essential (HLE),HLE,29,HL,"fitness_HC, HL",-1.5766663735524555,5.240041000924201
+SGL_RS18090,High-light essential,High-light essential (HLE),HLE,30,LL,"fitness_HC, LL",0.3206537900384908,6.729856437349381
+SGL_RS18090,High-light essential,High-light essential (HLE),HLE,30,IL,"fitness_HC, IL",0.0798904965168246,6.540804068594564
+SGL_RS18090,High-light essential,High-light essential (HLE),HLE,30,HL,"fitness_HC, HL",-0.7507398358034106,5.888575775868498
+SGL_RS17675,High-light essential,High-light essential (HLE),HLE,31,LL,"fitness_HC, LL",-1.4644547931908107,5.328151878453717
+SGL_RS17675,High-light essential,High-light essential (HLE),HLE,31,IL,"fitness_HC, IL",-2.27127556638043,4.694619349051083
+SGL_RS17675,High-light essential,High-light essential (HLE),HLE,31,HL,"fitness_HC, HL",-2.5349440129871086,4.487581375497154
+SGL_RS06985,High-light essential,High-light essential (HLE),HLE,32,LL,"fitness_HC, LL",-1.251936570384978,5.495025627509618
+SGL_RS06985,High-light essential,High-light essential (HLE),HLE,32,IL,"fitness_HC, IL",-1.830936554323848,5.040382742078273
+SGL_RS06985,High-light essential,High-light essential (HLE),HLE,32,HL,"fitness_HC, HL",-2.30838234515963,4.665482331017902
+SGL_RS16625,High-light essential,High-light essential (HLE),HLE,33,LL,"fitness_HC, LL",-1.3816621510005156,5.3931623910306135
+SGL_RS16625,High-light essential,High-light essential (HLE),HLE,33,IL,"fitness_HC, IL",-3.302391801418088,3.8849653364144956
+SGL_RS16625,High-light essential,High-light essential (HLE),HLE,33,HL,"fitness_HC, HL",-2.3977876271249525,4.595279435520398
+SGL_RS17005,High-light essential,High-light essential (HLE),HLE,34,LL,"fitness_HC, LL",-0.583024358221202,6.020269473233992
+SGL_RS17005,High-light essential,High-light essential (HLE),HLE,34,IL,"fitness_HC, IL",-1.3192361255791618,5.442180610565782
+SGL_RS17005,High-light essential,High-light essential (HLE),HLE,34,HL,"fitness_HC, HL",-1.566224855019007,5.248239899449271
+SGL_RS11000,High-light essential,High-light essential (HLE),HLE,35,LL,"fitness_HC, LL",-3.11041813208526,4.035707072810699
+SGL_RS11000,High-light essential,High-light essential (HLE),HLE,35,IL,"fitness_HC, IL",-3.132102881296192,4.018679754633513
+SGL_RS11000,High-light essential,High-light essential (HLE),HLE,35,HL,"fitness_HC, HL",-4.071111413246892,3.281350635025471
+SGL_RS16615,High-light essential,High-light essential (HLE),HLE,36,LL,"fitness_HC, LL",-2.317478179596248,4.658340091763356
+SGL_RS16615,High-light essential,High-light essential (HLE),HLE,36,IL,"fitness_HC, IL",-2.07271772493088,4.850531114967771
+SGL_RS16615,High-light essential,High-light essential (HLE),HLE,36,HL,"fitness_HC, HL",-3.233715433691569,3.938891455326832
+SGL_RS09870,High-light essential,High-light essential (HLE),HLE,37,LL,"fitness_HC, LL",-1.302382322817807,5.455414568649489
+SGL_RS09870,High-light essential,High-light essential (HLE),HLE,37,IL,"fitness_HC, IL",-1.846300671572531,5.028318516185679
+SGL_RS09870,High-light essential,High-light essential (HLE),HLE,37,HL,"fitness_HC, HL",-2.2091358486278763,4.743412753822391
+SGL_RS13980,High-light essential,High-light essential (HLE),HLE,38,LL,"fitness_HC, LL",-1.71154451392656,5.134131866861478
+SGL_RS13980,High-light essential,High-light essential (HLE),HLE,38,IL,"fitness_HC, IL",-2.260737030316688,4.702894427768093
+SGL_RS13980,High-light essential,High-light essential (HLE),HLE,38,HL,"fitness_HC, HL",-2.6079924664803285,4.430222203487295
+SGL_RS02380,High-light essential,High-light essential (HLE),HLE,39,LL,"fitness_HC, LL",1.1063226723472082,7.346780060069494
+SGL_RS02380,High-light essential,High-light essential (HLE),HLE,39,IL,"fitness_HC, IL",0.2638424205104527,6.685246962938306
+SGL_RS02380,High-light essential,High-light essential (HLE),HLE,39,HL,"fitness_HC, HL",0.2254377931574268,6.655090847086775
+SGL_RS01905,High-light essential,High-light essential (HLE),HLE,40,LL,"fitness_HC, LL",-0.3088437705742168,6.2355617995810135
+SGL_RS01905,High-light essential,High-light essential (HLE),HLE,40,IL,"fitness_HC, IL",-0.1897193496153018,6.329100783989374
+SGL_RS01905,High-light essential,High-light essential (HLE),HLE,40,HL,"fitness_HC, HL",-1.1736601016710504,5.55648994630869
+SGL_RS14710,High-light essential,High-light essential (HLE),HLE,41,LL,"fitness_HC, LL",-1.2804496793055116,5.472636538611788
+SGL_RS14710,High-light essential,High-light essential (HLE),HLE,41,IL,"fitness_HC, IL",-2.5536709472489525,4.472876595420706
+SGL_RS14710,High-light essential,High-light essential (HLE),HLE,41,HL,"fitness_HC, HL",-2.1238274313979195,4.810398705526845
+SGL_RS09795,High-light essential,High-light essential (HLE),HLE,42,LL,"fitness_HC, LL",0.3005564706975737,6.714075602275033
+SGL_RS09795,High-light essential,High-light essential (HLE),HLE,42,IL,"fitness_HC, IL",0.370963504728364,6.769360676531271
+SGL_RS09795,High-light essential,High-light essential (HLE),HLE,42,HL,"fitness_HC, HL",-0.5320676848880072,6.060281717860638
+SGL_RS16805,High-light essential,High-light essential (HLE),HLE,43,LL,"fitness_HC, LL",-0.2699428114901308,6.266107645478486
+SGL_RS16805,High-light essential,High-light essential (HLE),HLE,43,IL,"fitness_HC, IL",-1.264176388037525,5.485414666941275
+SGL_RS16805,High-light essential,High-light essential (HLE),HLE,43,HL,"fitness_HC, HL",-1.0964981813040726,5.617079098457562
+SGL_RS09810,High-light essential,High-light essential (HLE),HLE,44,LL,"fitness_HC, LL",-0.2266904377520592,6.300070313083858
+SGL_RS09810,High-light essential,High-light essential (HLE),HLE,44,IL,"fitness_HC, IL",-0.232884028238516,6.295206976420553
+SGL_RS09810,High-light essential,High-light essential (HLE),HLE,44,HL,"fitness_HC, HL",-1.0522458646934272,5.651826942100005
+SGL_RS08580,Low-light essential,Low-light essential (LLE),LLE,0,LL,"fitness_HC, LL",-3.884634924542589,3.4277758703301076
+SGL_RS08580,Low-light essential,Low-light essential (LLE),LLE,0,IL,"fitness_HC, IL",-4.008986040450064,3.33013277583781
+SGL_RS08580,Low-light essential,Low-light essential (LLE),LLE,0,HL,"fitness_HC, HL",1.6889347230653704,7.804259215809064
+SGL_RS12650,Low-light essential,Low-light essential (LLE),LLE,1,LL,"fitness_HC, LL",-4.58757748140863,2.8758106868909907
+SGL_RS12650,Low-light essential,Low-light essential (LLE),LLE,1,IL,"fitness_HC, IL",-4.548924402305417,2.9061618922480985
+SGL_RS12650,Low-light essential,Low-light essential (LLE),LLE,1,HL,"fitness_HC, HL",0.8731792145296878,7.163710945523906
+SGL_RS05250,Low-light essential,Low-light essential (LLE),LLE,2,LL,"fitness_HC, LL",-3.1007794963570463,4.043275530981088
+SGL_RS05250,Low-light essential,Low-light essential (LLE),LLE,2,IL,"fitness_HC, IL",-2.9031271683412205,4.1984762688291655
+SGL_RS05250,Low-light essential,Low-light essential (LLE),LLE,2,HL,"fitness_HC, HL",1.785198914875395,7.879847870631629
+SGL_RS05245,Low-light essential,Low-light essential (LLE),LLE,3,LL,"fitness_HC, LL",-2.771895175156792,4.3015223719333315
+SGL_RS05245,Low-light essential,Low-light essential (LLE),LLE,3,IL,"fitness_HC, IL",-2.0599410162664262,4.8605636535768495
+SGL_RS05245,Low-light essential,Low-light essential (LLE),LLE,3,HL,"fitness_HC, HL",1.6246174074414286,7.753755915688843
+SGL_RS14155,Low-light essential,Low-light essential (LLE),LLE,4,LL,"fitness_HC, LL",-0.868017385234683,5.796486993573506
+SGL_RS14155,Low-light essential,Low-light essential (LLE),LLE,4,IL,"fitness_HC, IL",-1.1481463406920993,5.576523884532254
+SGL_RS14155,Low-light essential,Low-light essential (LLE),LLE,4,HL,"fitness_HC, HL",3.456419506447231,8.833735065599997
+SGL_RS08585,Low-light essential,Low-light essential (LLE),LLE,5,LL,"fitness_HC, LL",-2.4447051142878826,4.558438844272308
+SGL_RS08585,Low-light essential,Low-light essential (LLE),LLE,5,IL,"fitness_HC, IL",-1.8473055508726903,5.027529463962522
+SGL_RS08585,Low-light essential,Low-light essential (LLE),LLE,5,HL,"fitness_HC, HL",1.3683171297340742,7.552503582310489
+SGL_RS04515,Low-light essential,Low-light essential (LLE),LLE,6,LL,"fitness_HC, LL",-4.4148786474111725,3.011417419839575
+SGL_RS04515,Low-light essential,Low-light essential (LLE),LLE,6,IL,"fitness_HC, IL",-4.0412693523832655,3.3047832447570964
+SGL_RS04515,Low-light essential,Low-light essential (LLE),LLE,6,HL,"fitness_HC, HL",-0.6543411896173368,5.964270007076524
+SGL_RS11810,Low-light essential,Low-light essential (LLE),LLE,7,LL,"fitness_HC, LL",-3.128109372355784,4.021815541296773
+SGL_RS11810,Low-light essential,Low-light essential (LLE),LLE,7,IL,"fitness_HC, IL",-1.0363294146341682,5.664324871256303
+SGL_RS11810,Low-light essential,Low-light essential (LLE),LLE,7,HL,"fitness_HC, HL",0.6076714585327592,6.955228707804899
+SGL_RS04190,Low-light essential,Low-light essential (LLE),LLE,8,LL,"fitness_HC, LL",0.6391766201334391,6.979967218985283
+SGL_RS04190,Low-light essential,Low-light essential (LLE),LLE,8,IL,"fitness_HC, IL",0.0594124845792496,6.524724305738855
+SGL_RS04190,Low-light essential,Low-light essential (LLE),LLE,8,HL,"fitness_HC, HL",4.28309525843501,8.833735065599997
+SGL_RS10355,Low-light essential,Low-light essential (LLE),LLE,9,LL,"fitness_HC, LL",-3.660245979260332,3.6039707587099183
+SGL_RS10355,Low-light essential,Low-light essential (LLE),LLE,9,IL,"fitness_HC, IL",-2.9328845808030404,4.175110126791343
+SGL_RS10355,Low-light essential,Low-light essential (LLE),LLE,9,HL,"fitness_HC, HL",-0.200007603293663,6.321022232230945
+SGL_RS09590,Low-light essential,Low-light essential (LLE),LLE,10,LL,"fitness_HC, LL",-5.1501490055926284,2.4340677713272374
+SGL_RS09590,Low-light essential,Low-light essential (LLE),LLE,10,IL,"fitness_HC, IL",-5.156231793546485,2.429291439127718
+SGL_RS09590,Low-light essential,Low-light essential (LLE),LLE,10,HL,"fitness_HC, HL",-1.7075024805265586,5.137305755944315
+SGL_RS06575,Low-light essential,Low-light essential (LLE),LLE,11,LL,"fitness_HC, LL",-3.018615962039418,4.107792054911333
+SGL_RS06575,Low-light essential,Low-light essential (LLE),LLE,11,IL,"fitness_HC, IL",-2.661709121334402,4.3880427637014146
+SGL_RS06575,Low-light essential,Low-light essential (LLE),LLE,11,HL,"fitness_HC, HL",0.3456280949593291,6.749466783404332
+SGL_RS08205,Low-light essential,Low-light essential (LLE),LLE,12,LL,"fitness_HC, LL",-3.7147081527300783,3.5612059221296084
+SGL_RS08205,Low-light essential,Low-light essential (LLE),LLE,12,IL,"fitness_HC, IL",-4.100069850329161,3.258611865150039
+SGL_RS08205,Low-light essential,Low-light essential (LLE),LLE,12,HL,"fitness_HC, HL",-0.4904996627363565,6.092921797406299
+SGL_RS04660,Low-light essential,Low-light essential (LLE),LLE,13,LL,"fitness_HC, LL",-2.6990088269762254,4.358754255464549
+SGL_RS04660,Low-light essential,Low-light essential (LLE),LLE,13,IL,"fitness_HC, IL",-2.056685888143074,4.863119648194296
+SGL_RS04660,Low-light essential,Low-light essential (LLE),LLE,13,HL,"fitness_HC, HL",0.4753442940809465,6.851322653338285
+SGL_RS11625,Low-light essential,Low-light essential (LLE),LLE,14,LL,"fitness_HC, LL",-5.303214221487063,2.3138777655520997
+SGL_RS11625,Low-light essential,Low-light essential (LLE),LLE,14,IL,"fitness_HC, IL",-4.152249798511979,3.2176390795514838
+SGL_RS11625,Low-light essential,Low-light essential (LLE),LLE,14,HL,"fitness_HC, HL",-2.155558880383893,4.785482508763317
+SGL_RS03975,Low-light essential,Low-light essential (LLE),LLE,15,LL,"fitness_HC, LL",-3.311716304636882,3.8776435416542148
+SGL_RS03975,Low-light essential,Low-light essential (LLE),LLE,15,IL,"fitness_HC, IL",-3.7416464419630655,3.5400534145558558
+SGL_RS03975,Low-light essential,Low-light essential (LLE),LLE,15,HL,"fitness_HC, HL",-0.1650086272528934,6.348504159511962
+SGL_RS11735,Low-light essential,Low-light essential (LLE),LLE,16,LL,"fitness_HC, LL",-2.7348744850060536,4.330591791376646
+SGL_RS11735,Low-light essential,Low-light essential (LLE),LLE,16,IL,"fitness_HC, IL",-2.7324856572863303,4.3324675488160596
+SGL_RS11735,Low-light essential,Low-light essential (LLE),LLE,16,HL,"fitness_HC, HL",0.411764368619484,6.801398367381205
+SGL_RS04545,Low-light essential,Low-light essential (LLE),LLE,17,LL,"fitness_HC, LL",-2.560978161426288,4.467138818166468
+SGL_RS04545,Low-light essential,Low-light essential (LLE),LLE,17,IL,"fitness_HC, IL",-3.1453931834128195,4.008243931714396
+SGL_RS04545,Low-light essential,Low-light essential (LLE),LLE,17,HL,"fitness_HC, HL",0.4063336637070249,6.7971340644108835
+SGL_RS14825,Low-light essential,Low-light essential (LLE),LLE,18,LL,"fitness_HC, LL",-2.129285538260384,4.806112885972823
+SGL_RS14825,Low-light essential,Low-light essential (LLE),LLE,18,IL,"fitness_HC, IL",-1.7338064713336263,5.116651312748083
+SGL_RS14825,Low-light essential,Low-light essential (LLE),LLE,18,HL,"fitness_HC, HL",0.7699567337568178,7.082658496816215
+SGL_RS07880,Low-light essential,Low-light essential (LLE),LLE,19,LL,"fitness_HC, LL",-4.202178415791371,3.1784340860192266
+SGL_RS07880,Low-light essential,Low-light essential (LLE),LLE,19,IL,"fitness_HC, IL",-4.416098360770401,3.0104596754243396
+SGL_RS07880,Low-light essential,Low-light essential (LLE),LLE,19,HL,"fitness_HC, HL",-1.37178889109075,5.400915081010763
+SGL_RS03380,Low-light essential,Low-light essential (LLE),LLE,20,LL,"fitness_HC, LL",-4.976928948592089,2.57008377946865
+SGL_RS03380,Low-light essential,Low-light essential (LLE),LLE,20,IL,"fitness_HC, IL",-4.014635633910113,3.3256965970063055
+SGL_RS03380,Low-light essential,Low-light essential (LLE),LLE,20,HL,"fitness_HC, HL",-2.157518773004029,4.783943560126579
+SGL_RS03305,Low-light essential,Low-light essential (LLE),LLE,21,LL,"fitness_HC, LL",-1.7567001026628697,5.098674755072344
+SGL_RS03305,Low-light essential,Low-light essential (LLE),LLE,21,IL,"fitness_HC, IL",-1.3528316922711263,5.415800669629292
+SGL_RS03305,Low-light essential,Low-light essential (LLE),LLE,21,HL,"fitness_HC, HL",1.052094977472004,7.304199340980984
+SGL_RS06590,Low-light essential,Low-light essential (LLE),LLE,22,LL,"fitness_HC, LL",-2.251207863752938,4.710376928463217
+SGL_RS06590,Low-light essential,Low-light essential (LLE),LLE,22,IL,"fitness_HC, IL",-1.8876659223847247,4.99583765693261
+SGL_RS06590,Low-light essential,Low-light essential (LLE),LLE,22,HL,"fitness_HC, HL",0.470288094911972,6.847352420102941
+SGL_RS12060,Low-light essential,Low-light essential (LLE),LLE,23,LL,"fitness_HC, LL",-3.76655326058177,3.5204960601554482
+SGL_RS12060,Low-light essential,Low-light essential (LLE),LLE,23,IL,"fitness_HC, IL",-3.7201809415657263,3.556908573983467
+SGL_RS12060,Low-light essential,Low-light essential (LLE),LLE,23,HL,"fitness_HC, HL",-1.0472027328914026,5.655786914565781
+SGL_RS03555,Low-light essential,Low-light essential (LLE),LLE,24,LL,"fitness_HC, LL",-2.727989739453454,4.335997837439378
+SGL_RS03555,Low-light essential,Low-light essential (LLE),LLE,24,IL,"fitness_HC, IL",-1.5071394351078324,5.29463500573683
+SGL_RS03555,Low-light essential,Low-light essential (LLE),LLE,24,HL,"fitness_HC, HL",-0.1090665422275892,6.392431053568034
+SGL_RS04340,Low-light essential,Low-light essential (LLE),LLE,25,LL,"fitness_HC, LL",-0.9794476206585058,5.708989644415151
+SGL_RS04340,Low-light essential,Low-light essential (LLE),LLE,25,IL,"fitness_HC, IL",-1.312617263446435,5.447377879411671
+SGL_RS04340,Low-light essential,Low-light essential (LLE),LLE,25,HL,"fitness_HC, HL",1.5846977552528323,7.722410170680402
+SGL_RS06595,Low-light essential,Low-light essential (LLE),LLE,26,LL,"fitness_HC, LL",-2.028744135048266,4.885060096559447
+SGL_RS06595,Low-light essential,Low-light essential (LLE),LLE,26,IL,"fitness_HC, IL",-1.6506297718798153,5.18196339511306
+SGL_RS06595,Low-light essential,Low-light essential (LLE),LLE,26,HL,"fitness_HC, HL",0.407733360351087,6.798233135462071
+SGL_RS03060,Low-light essential,Low-light essential (LLE),LLE,27,LL,"fitness_HC, LL",-3.7552624502274106,3.5293618403640123
+SGL_RS03060,Low-light essential,Low-light essential (LLE),LLE,27,IL,"fitness_HC, IL",-2.974646675963898,4.142317657063753
+SGL_RS03060,Low-light essential,Low-light essential (LLE),LLE,27,HL,"fitness_HC, HL",-1.3686903180139227,5.403348145334505
+SGL_RS07710,Low-light essential,Low-light essential (LLE),LLE,28,LL,"fitness_HC, LL",-4.183419805123904,3.193163739071239
+SGL_RS07710,Low-light essential,Low-light essential (LLE),LLE,28,IL,"fitness_HC, IL",-4.558864288294869,2.898356886078046
+SGL_RS07710,Low-light essential,Low-light essential (LLE),LLE,28,HL,"fitness_HC, HL",-1.8164589366088573,5.051750870013852
+SGL_RS04690,Low-light essential,Low-light essential (LLE),LLE,29,LL,"fitness_HC, LL",-4.960587037681669,2.582915789375165
+SGL_RS04690,Low-light essential,Low-light essential (LLE),LLE,29,IL,"fitness_HC, IL",-3.491663058443198,3.7363455906284595
+SGL_RS04690,Low-light essential,Low-light essential (LLE),LLE,29,HL,"fitness_HC, HL",-2.642007878153363,4.403512591499126
+SGL_RS16590,Low-light essential,Low-light essential (LLE),LLE,30,LL,"fitness_HC, LL",-1.211958650230429,5.526417125742418
+SGL_RS16590,Low-light essential,Low-light essential (LLE),LLE,30,IL,"fitness_HC, IL",-0.9043872386161363,5.7679286247604855
+SGL_RS16590,Low-light essential,Low-light essential (LLE),LLE,30,HL,"fitness_HC, HL",1.0799713193063178,7.326088427057643
+SGL_RS14775,Low-light essential,Low-light essential (LLE),LLE,31,LL,"fitness_HC, LL",-2.448707496615281,4.555296090040176
+SGL_RS14775,Low-light essential,Low-light essential (LLE),LLE,31,IL,"fitness_HC, IL",-2.032683243857821,4.881967026015609
+SGL_RS14775,Low-light essential,Low-light essential (LLE),LLE,31,HL,"fitness_HC, HL",-0.1721913575432817,6.342864129606811
+SGL_RS04530,Low-light essential,Low-light essential (LLE),LLE,32,LL,"fitness_HC, LL",-1.932766195888864,4.9604239798195735
+SGL_RS04530,Low-light essential,Low-light essential (LLE),LLE,32,IL,"fitness_HC, IL",-1.764497116753959,5.092552376691595
+SGL_RS04530,Low-light essential,Low-light essential (LLE),LLE,32,HL,"fitness_HC, HL",0.3331929856642592,6.739702475757715
+SGL_RS08200,Low-light essential,Low-light essential (LLE),LLE,33,LL,"fitness_HC, LL",-4.5141486905237285,2.9334685077678406
+SGL_RS08200,Low-light essential,Low-light essential (LLE),LLE,33,IL,"fitness_HC, IL",-4.543113052942084,2.9107250851947057
+SGL_RS08200,Low-light essential,Low-light essential (LLE),LLE,33,HL,"fitness_HC, HL",-2.2508600700399906,4.710650023353675
+SGL_RS04850,Low-light essential,Low-light essential (LLE),LLE,34,LL,"fitness_HC, LL",-3.594505853735797,3.655591278893299
+SGL_RS04850,Low-light essential,Low-light essential (LLE),LLE,34,IL,"fitness_HC, IL",-3.338296861022032,3.8567719333873116
+SGL_RS04850,Low-light essential,Low-light essential (LLE),LLE,34,HL,"fitness_HC, HL",-1.38507892612457,5.390479467810647
+SGL_RS17200,Low-light essential,Low-light essential (LLE),LLE,35,LL,"fitness_HC, LL",-2.488355847483959,4.5241633764969
+SGL_RS17200,Low-light essential,Low-light essential (LLE),LLE,35,IL,"fitness_HC, IL",-2.613395022499763,4.4259800036159405
+SGL_RS17200,Low-light essential,Low-light essential (LLE),LLE,35,HL,"fitness_HC, HL",-0.3394190108226573,6.211553482076854
+SGL_RS14480,Low-light essential,Low-light essential (LLE),LLE,36,LL,"fitness_HC, LL",-1.925204371249316,4.966361682528755
+SGL_RS14480,Low-light essential,Low-light essential (LLE),LLE,36,IL,"fitness_HC, IL",-1.465377107880617,5.327427657687775
+SGL_RS14480,Low-light essential,Low-light essential (LLE),LLE,36,HL,"fitness_HC, HL",0.2184763531357381,6.6496245789244055
+SGL_RS16825,Low-light essential,Low-light essential (LLE),LLE,37,LL,"fitness_HC, LL",-2.381851884674949,4.607792513465017
+SGL_RS16825,Low-light essential,Low-light essential (LLE),LLE,37,IL,"fitness_HC, IL",-2.331584898257101,4.647263201514917
+SGL_RS16825,Low-light essential,Low-light essential (LLE),LLE,37,HL,"fitness_HC, HL",-0.2853208595893955,6.254032480790934
+SGL_RS06365,Low-light essential,Low-light essential (LLE),LLE,38,LL,"fitness_HC, LL",-5.644724867058965,2.045716470879726
+SGL_RS06365,Low-light essential,Low-light essential (LLE),LLE,38,IL,"fitness_HC, IL",-4.226585788644125,3.1592689068700226
+SGL_RS06365,Low-light essential,Low-light essential (LLE),LLE,38,HL,"fitness_HC, HL",-3.63558248841422,3.623337047059021
+SGL_RS16595,Low-light essential,Low-light essential (LLE),LLE,39,LL,"fitness_HC, LL",-0.9793183559771788,5.709091145743879
+SGL_RS16595,Low-light essential,Low-light essential (LLE),LLE,39,IL,"fitness_HC, IL",-0.8378785947916599,5.820152601570955
+SGL_RS16595,Low-light essential,Low-light essential (LLE),LLE,39,HL,"fitness_HC, HL",1.0256737965683025,7.283452877672219
+SGL_RS15555,Low-light essential,Low-light essential (LLE),LLE,40,LL,"fitness_HC, LL",-4.354358918605555,3.0589387754405335
+SGL_RS15555,Low-light essential,Low-light essential (LLE),LLE,40,IL,"fitness_HC, IL",-3.875028575877385,3.4353189760239915
+SGL_RS15555,Low-light essential,Low-light essential (LLE),LLE,40,HL,"fitness_HC, HL",-2.363944799499417,4.621853530908376
+SGL_RS14090,Low-light essential,Low-light essential (LLE),LLE,41,LL,"fitness_HC, LL",-2.9050666664018165,4.196953334426716
+SGL_RS14090,Low-light essential,Low-light essential (LLE),LLE,41,IL,"fitness_HC, IL",-3.0796206113634184,4.059889929587062
+SGL_RS14090,Low-light essential,Low-light essential (LLE),LLE,41,HL,"fitness_HC, HL",-1.0116332036404678,5.68371685214897
+SGL_RS05665,Low-light essential,Low-light essential (LLE),LLE,42,LL,"fitness_HC, LL",-4.940354297251824,2.598802959918125
+SGL_RS05665,Low-light essential,Low-light essential (LLE),LLE,42,IL,"fitness_HC, IL",-4.098273351079911,3.2600225138978987
+SGL_RS05665,Low-light essential,Low-light essential (LLE),LLE,42,HL,"fitness_HC, HL",-3.124571950708704,4.024593198687494
+SGL_RS03265,Low-light essential,Low-light essential (LLE),LLE,43,LL,"fitness_HC, LL",-0.7137036365376243,5.917657373393008
+SGL_RS03265,Low-light essential,Low-light essential (LLE),LLE,43,IL,"fitness_HC, IL",-0.582508309535333,6.020674685444829
+SGL_RS03265,Low-light essential,Low-light essential (LLE),LLE,43,HL,"fitness_HC, HL",1.059156554455554,7.309744238778141
+SGL_RS13385,Low-light essential,Low-light essential (LLE),LLE,44,LL,"fitness_HC, LL",-5.375922495414756,2.256785709645049
+SGL_RS13385,Low-light essential,Low-light essential (LLE),LLE,44,IL,"fitness_HC, IL",-4.763720236894814,2.737499714829683
+SGL_RS13385,Low-light essential,Low-light essential (LLE),LLE,44,HL,"fitness_HC, HL",-3.6141431514000057,3.640171662451526
+SGL_RS07320,Low-light essential,Low-light essential (LLE),LLE,45,LL,"fitness_HC, LL",-4.651444664916253,2.8256608399138883
+SGL_RS07320,Low-light essential,Low-light essential (LLE),LLE,45,IL,"fitness_HC, IL",-4.528975584786268,2.9218261205890905
+SGL_RS07320,Low-light essential,Low-light essential (LLE),LLE,45,HL,"fitness_HC, HL",-2.891445948697547,4.207648606569192
+SGL_RS03055,Low-light essential,Low-light essential (LLE),LLE,46,LL,"fitness_HC, LL",-3.7841480349566754,3.506680275678389
+SGL_RS03055,Low-light essential,Low-light essential (LLE),LLE,46,IL,"fitness_HC, IL",-3.244780877757707,3.9302026374367456
+SGL_RS03055,Low-light essential,Low-light essential (LLE),LLE,46,HL,"fitness_HC, HL",-2.0313892316866755,4.882983111410414
+SGL_RS04535,Low-light essential,Low-light essential (LLE),LLE,47,LL,"fitness_HC, LL",-1.3059749649298067,5.452593550995895
+SGL_RS04535,Low-light essential,Low-light essential (LLE),LLE,47,IL,"fitness_HC, IL",-1.104805473068434,5.610556039385649
+SGL_RS04535,Low-light essential,Low-light essential (LLE),LLE,47,HL,"fitness_HC, HL",0.4351817050842129,6.819786149272
+SGL_RS09600,Low-light essential,Low-light essential (LLE),LLE,48,LL,"fitness_HC, LL",-3.497785829117164,3.731537863161682
+SGL_RS09600,Low-light essential,Low-light essential (LLE),LLE,48,IL,"fitness_HC, IL",-3.900027729544224,3.4156891182144733
+SGL_RS09600,Low-light essential,Low-light essential (LLE),LLE,48,HL,"fitness_HC, HL",-1.795047579821904,5.068563514747272
+SGL_RS08125,Low-light essential,Low-light essential (LLE),LLE,49,LL,"fitness_HC, LL",-2.9905959974892355,4.1297939165454505
+SGL_RS08125,Low-light essential,Low-light essential (LLE),LLE,49,IL,"fitness_HC, IL",-1.0591408513945255,5.646412854473486
+SGL_RS08125,Low-light essential,Low-light essential (LLE),LLE,49,HL,"fitness_HC, HL",-1.2916903287145256,5.463810145825607
+SGL_RS10735,Low-light essential,Low-light essential (LLE),LLE,50,LL,"fitness_HC, LL",-1.702101699041476,5.141546562414218
+SGL_RS10735,Low-light essential,Low-light essential (LLE),LLE,50,IL,"fitness_HC, IL",-1.324009051067498,5.4384328097434
+SGL_RS10735,Low-light essential,Low-light essential (LLE),LLE,50,HL,"fitness_HC, HL",-0.0425523458034582,6.444659390395771
+SGL_RS16675,Low-light essential,Low-light essential (LLE),LLE,51,LL,"fitness_HC, LL",-3.526134037415192,3.7092782576781955
+SGL_RS16675,Low-light essential,Low-light essential (LLE),LLE,51,IL,"fitness_HC, IL",-4.382503105321313,3.036839371966419
+SGL_RS16675,Low-light essential,Low-light essential (LLE),LLE,51,HL,"fitness_HC, HL",-1.9003582645800128,4.9858713646379345
+SGL_RS16700,Low-light essential,Low-light essential (LLE),LLE,52,LL,"fitness_HC, LL",-2.6113904237244734,4.427554056459828
+SGL_RS16700,Low-light essential,Low-light essential (LLE),LLE,52,IL,"fitness_HC, IL",-2.285651956136091,4.683330707424299
+SGL_RS16700,Low-light essential,Low-light essential (LLE),LLE,52,HL,"fitness_HC, HL",-1.005217310940291,5.68875474515543
+SGL_RS11630,Low-light essential,Low-light essential (LLE),LLE,53,LL,"fitness_HC, LL",-2.8722018302836143,4.2227594904482775
+SGL_RS11630,Low-light essential,Low-light essential (LLE),LLE,53,IL,"fitness_HC, IL",-3.378067832595063,3.8255429355048527
+SGL_RS11630,Low-light essential,Low-light essential (LLE),LLE,53,HL,"fitness_HC, HL",-1.2736958654733377,5.47793977435186
+SGL_RS17175,Low-light essential,Low-light essential (LLE),LLE,54,LL,"fitness_HC, LL",-1.7552765956214005,5.099792522545086
+SGL_RS17175,Low-light essential,Low-light essential (LLE),LLE,54,IL,"fitness_HC, IL",-1.6185903785836055,5.207121396183396
+SGL_RS17175,Low-light essential,Low-light essential (LLE),LLE,54,HL,"fitness_HC, HL",-0.1597237443804691,6.352653959969538
+SGL_RS03465,Low-light essential,Low-light essential (LLE),LLE,55,LL,"fitness_HC, LL",-1.3371122673634988,5.428143890519744
+SGL_RS03465,Low-light essential,Low-light essential (LLE),LLE,55,IL,"fitness_HC, IL",-1.970114609265449,4.931097225251639
+SGL_RS03465,Low-light essential,Low-light essential (LLE),LLE,55,HL,"fitness_HC, HL",0.2397334456544562,6.666316092131098
+SGL_RS11935,Low-light essential,Low-light essential (LLE),LLE,56,LL,"fitness_HC, LL",-0.9291952416453564,5.748448862425665
+SGL_RS11935,Low-light essential,Low-light essential (LLE),LLE,56,IL,"fitness_HC, IL",-2.5451077568604905,4.479600591439192
+SGL_RS11935,Low-light essential,Low-light essential (LLE),LLE,56,HL,"fitness_HC, HL",0.6328026024344963,6.974962207104757
+SGL_RS10730,Low-light essential,Low-light essential (LLE),LLE,57,LL,"fitness_HC, LL",-1.927290282881741,4.964723781130435
+SGL_RS10730,Low-light essential,Low-light essential (LLE),LLE,57,IL,"fitness_HC, IL",-1.4865513830341253,5.310801174406689
+SGL_RS10730,Low-light essential,Low-light essential (LLE),LLE,57,HL,"fitness_HC, HL",-0.3781473385849964,6.1811431899003
+SGL_RS10125,Low-light essential,Low-light essential (LLE),LLE,58,LL,"fitness_HC, LL",-3.077671565445881,4.061420361166281
+SGL_RS10125,Low-light essential,Low-light essential (LLE),LLE,58,IL,"fitness_HC, IL",-2.444605061862152,4.5585174075275585
+SGL_RS10125,Low-light essential,Low-light essential (LLE),LLE,58,HL,"fitness_HC, HL",-1.5532111133538704,5.258458561323224
+SGL_RS14915,Low-light essential,Low-light essential (LLE),LLE,59,LL,"fitness_HC, LL",-0.4569866062971289,6.11923694956831
+SGL_RS14915,Low-light essential,Low-light essential (LLE),LLE,59,IL,"fitness_HC, IL",-0.3213980564547059,6.225703911989365
+SGL_RS14915,Low-light essential,Low-light essential (LLE),LLE,59,HL,"fitness_HC, HL",1.0633318832396803,7.313022794181762
+SGL_RS10720,Low-light essential,Low-light essential (LLE),LLE,60,LL,"fitness_HC, LL",-5.937700715070154,1.8156657133730296
+SGL_RS10720,Low-light essential,Low-light essential (LLE),LLE,60,IL,"fitness_HC, IL",-5.761073371469387,1.9543571941472402
+SGL_RS10720,Low-light essential,Low-light essential (LLE),LLE,60,HL,"fitness_HC, HL",-4.417671656133388,3.009224291031756
+SGL_RS08770,Low-light essential,Low-light essential (LLE),LLE,61,LL,"fitness_HC, LL",-2.865003350724929,4.228411887007972
+SGL_RS08770,Low-light essential,Low-light essential (LLE),LLE,61,IL,"fitness_HC, IL",-3.46692968000276,3.7557667561769086
+SGL_RS08770,Low-light essential,Low-light essential (LLE),LLE,61,HL,"fitness_HC, HL",-1.4101636670565514,5.370782405092217
+SGL_RS09950,Low-light essential,Low-light essential (LLE),LLE,62,LL,"fitness_HC, LL",-1.4607600737243345,5.331053049378923
+SGL_RS09950,Low-light essential,Low-light essential (LLE),LLE,62,IL,"fitness_HC, IL",-0.9883292555339852,5.70201559913165
+SGL_RS09950,Low-light essential,Low-light essential (LLE),LLE,62,HL,"fitness_HC, HL",-0.0082105903446722,6.471625254343375
+SGL_RS16565,Low-light essential,Low-light essential (LLE),LLE,63,LL,"fitness_HC, LL",-3.1287801271825626,4.021288850591552
+SGL_RS16565,Low-light essential,Low-light essential (LLE),LLE,63,IL,"fitness_HC, IL",-3.2365402992661068,3.93667331185293
+SGL_RS16565,Low-light essential,Low-light essential (LLE),LLE,63,HL,"fitness_HC, HL",-1.6919725607798253,5.1495001734227746
+SGL_RS10130,Low-light essential,Low-light essential (LLE),LLE,64,LL,"fitness_HC, LL",-1.6715402580450098,5.165544044457397
+SGL_RS10130,Low-light essential,Low-light essential (LLE),LLE,64,IL,"fitness_HC, IL",-0.6296080351726512,5.983690996738828
+SGL_RS10130,Low-light essential,Low-light essential (LLE),LLE,64,HL,"fitness_HC, HL",-0.2652956334894678,6.269756706746089
+SGL_RS12620,Low-light essential,Low-light essential (LLE),LLE,65,LL,"fitness_HC, LL",-3.377673564853207,3.8258525227738716
+SGL_RS12620,Low-light essential,Low-light essential (LLE),LLE,65,IL,"fitness_HC, IL",-2.807957742246011,4.273205290737635
+SGL_RS12620,Low-light essential,Low-light essential (LLE),LLE,65,HL,"fitness_HC, HL",-1.9745904372474936,4.927582711598966
+SGL_RS06310,Low-light essential,Low-light essential (LLE),LLE,66,LL,"fitness_HC, LL",-2.2257256417089764,4.7303861016560305
+SGL_RS06310,Low-light essential,Low-light essential (LLE),LLE,66,IL,"fitness_HC, IL",-1.7920879614238303,5.070887468953838
+SGL_RS06310,Low-light essential,Low-light essential (LLE),LLE,66,HL,"fitness_HC, HL",-0.8288109644661357,5.827272694368153
+SGL_RS09885,Low-light essential,Low-light essential (LLE),LLE,67,LL,"fitness_HC, LL",-1.3637521267127783,5.407225716326288
+SGL_RS09885,Low-light essential,Low-light essential (LLE),LLE,67,IL,"fitness_HC, IL",-0.9940672049408568,5.697510041364529
+SGL_RS09885,Low-light essential,Low-light essential (LLE),LLE,67,HL,"fitness_HC, HL",0.0169090204597627,6.491349697614252
+SGL_RS10995,Low-light essential,Low-light essential (LLE),LLE,68,LL,"fitness_HC, LL",-7.508971933446298,1.7667470131199996
+SGL_RS10995,Low-light essential,Low-light essential (LLE),LLE,68,IL,"fitness_HC, IL",-7.180538081730204,1.7667470131199996
+SGL_RS10995,Low-light essential,Low-light essential (LLE),LLE,68,HL,"fitness_HC, HL",-6.143778762761976,1.7667470131199996
+SGL_RS08655,Low-light essential,Low-light essential (LLE),LLE,69,LL,"fitness_HC, LL",-3.0708478979121074,4.066778447492423
+SGL_RS08655,Low-light essential,Low-light essential (LLE),LLE,69,IL,"fitness_HC, IL",-2.335092274544029,4.644509136368776
+SGL_RS08655,Low-light essential,Low-light essential (LLE),LLE,69,HL,"fitness_HC, HL",-1.709743930292004,5.1355457227540215
+SGL_RS06345,Low-light essential,Low-light essential (LLE),LLE,70,LL,"fitness_HC, LL",-3.83754069226222,3.46475524553745
+SGL_RS06345,Low-light essential,Low-light essential (LLE),LLE,70,IL,"fitness_HC, IL",-3.568770135335872,3.6757995027215498
+SGL_RS06345,Low-light essential,Low-light essential (LLE),LLE,70,HL,"fitness_HC, HL",-2.4785941639712545,4.5318284543587195
+SGL_RS15040,Low-light essential,Low-light essential (LLE),LLE,71,LL,"fitness_HC, LL",-5.930160753669975,1.8215862486098322
+SGL_RS15040,Low-light essential,Low-light essential (LLE),LLE,71,IL,"fitness_HC, IL",-4.432997992260199,2.9971897316654825
+SGL_RS15040,Low-light essential,Low-light essential (LLE),LLE,71,HL,"fitness_HC, HL",-4.595497466785063,2.8695917488875384
+SGL_RS03840,Low-light essential,Low-light essential (LLE),LLE,72,LL,"fitness_HC, LL",-3.177064822666271,3.9833746988025514
+SGL_RS03840,Low-light essential,Low-light essential (LLE),LLE,72,IL,"fitness_HC, IL",-2.472567921945014,4.536560385514363
+SGL_RS03840,Low-light essential,Low-light essential (LLE),LLE,72,HL,"fitness_HC, HL",-1.880491139211277,5.001471446595487
+SGL_RS12345,Low-light essential,Low-light essential (LLE),LLE,73,LL,"fitness_HC, LL",-4.263464812761415,3.1303107265562433
+SGL_RS12345,Low-light essential,Low-light essential (LLE),LLE,73,IL,"fitness_HC, IL",-4.119627827969648,3.243254532448262
+SGL_RS12345,Low-light essential,Low-light essential (LLE),LLE,73,HL,"fitness_HC, HL",-3.043189764774167,4.088496191541281
+SGL_RS13415,Low-light essential,Low-light essential (LLE),LLE,74,LL,"fitness_HC, LL",-3.503285724961314,3.7272192300260722
+SGL_RS13415,Low-light essential,Low-light essential (LLE),LLE,74,IL,"fitness_HC, IL",-4.230667597701058,3.1560637851102613
+SGL_RS13415,Low-light essential,Low-light essential (LLE),LLE,74,HL,"fitness_HC, HL",-2.307472225195606,4.6661969762303555
+SGL_RS11415,Low-light essential,Low-light essential (LLE),LLE,75,LL,"fitness_HC, LL",-3.333901843835486,3.8602229927148404
+SGL_RS11415,Low-light essential,Low-light essential (LLE),LLE,75,IL,"fitness_HC, IL",-3.2405416480768583,3.933531369159665
+SGL_RS11415,Low-light essential,Low-light essential (LLE),LLE,75,HL,"fitness_HC, HL",-2.1728019437146826,4.771942895147
+SGL_RS11980,Low-light essential,Low-light essential (LLE),LLE,76,LL,"fitness_HC, LL",-0.4760343099172024,6.104280294689395
+SGL_RS11980,Low-light essential,Low-light essential (LLE),LLE,76,IL,"fitness_HC, IL",-0.5603035959194066,6.038110290537329
+SGL_RS11980,Low-light essential,Low-light essential (LLE),LLE,76,HL,"fitness_HC, HL",0.6629942471371291,6.998669317371227
+SGL_RS13425,Low-light essential,Low-light essential (LLE),LLE,77,LL,"fitness_HC, LL",-2.4927711357716453,4.520696399877196
+SGL_RS13425,Low-light essential,Low-light essential (LLE),LLE,77,IL,"fitness_HC, IL",-2.4959615259160257,4.518191238873521
+SGL_RS13425,Low-light essential,Low-light essential (LLE),LLE,77,HL,"fitness_HC, HL",-1.3572642028434982,5.412320169711799
+SGL_RS15825,Low-light essential,Low-light essential (LLE),LLE,78,LL,"fitness_HC, LL",-3.033202002204444,4.0963387914025295
+SGL_RS15825,Low-light essential,Low-light essential (LLE),LLE,78,IL,"fitness_HC, IL",-2.6083065918778616,4.42997554566159
+SGL_RS15825,Low-light essential,Low-light essential (LLE),LLE,78,HL,"fitness_HC, HL",-1.9259241507140257,4.965796496653475
+SGL_RS01895,Low-light essential,Low-light essential (LLE),LLE,79,LL,"fitness_HC, LL",-2.9998251603730823,4.122546985008279
+SGL_RS01895,Low-light essential,Low-light essential (LLE),LLE,79,IL,"fitness_HC, IL",-2.6323247533957908,4.411115983384953
+SGL_RS01895,Low-light essential,Low-light essential (LLE),LLE,79,HL,"fitness_HC, HL",-1.8995664057133368,4.986493148765717
+SGL_RS06585,Low-light essential,Low-light essential (LLE),LLE,80,LL,"fitness_HC, LL",-0.2944710712458936,6.246847543407141
+SGL_RS06585,Low-light essential,Low-light essential (LLE),LLE,80,IL,"fitness_HC, IL",-0.7731430990840156,5.870984265430653
+SGL_RS06585,Low-light essential,Low-light essential (LLE),LLE,80,HL,"fitness_HC, HL",0.7815933720905437,7.091795828380157
+SGL_RS05240,Low-light essential,Low-light essential (LLE),LLE,81,LL,"fitness_HC, LL",-2.434186139864164,4.566698562780837
+SGL_RS05240,Low-light essential,Low-light essential (LLE),LLE,81,IL,"fitness_HC, IL",-1.3712592555651064,5.401330961892085
+SGL_RS05240,Low-light essential,Low-light essential (LLE),LLE,81,HL,"fitness_HC, HL",-1.364741892276043,5.406448531725138
+SGL_RS03640,Low-light essential,Low-light essential (LLE),LLE,82,LL,"fitness_HC, LL",-1.0052396609931535,5.688737195426925
+SGL_RS03640,Low-light essential,Low-light essential (LLE),LLE,82,IL,"fitness_HC, IL",-0.6240866578974389,5.988026497542958
+SGL_RS03640,Low-light essential,Low-light essential (LLE),LLE,82,HL,"fitness_HC, HL",0.0249254438992113,6.49764436079983
+SGL_RS15395,Low-light essential,Low-light essential (LLE),LLE,83,LL,"fitness_HC, LL",-6.0068226001370855,1.7667470131199996
+SGL_RS15395,Low-light essential,Low-light essential (LLE),LLE,83,IL,"fitness_HC, IL",-5.15367271899151,2.4313008779394307
+SGL_RS15395,Low-light essential,Low-light essential (LLE),LLE,83,HL,"fitness_HC, HL",-4.986967865003107,2.562201012542371
+SGL_RS12975,Low-light essential,Low-light essential (LLE),LLE,84,LL,"fitness_HC, LL",-2.9817478692104107,4.136741651749147
+SGL_RS12975,Low-light essential,Low-light essential (LLE),LLE,84,IL,"fitness_HC, IL",-2.9473611330907312,4.163742835451542
+SGL_RS12975,Low-light essential,Low-light essential (LLE),LLE,84,HL,"fitness_HC, HL",-1.9656421439948624,4.934609098433014
+SGL_RS05860,Low-light essential,Low-light essential (LLE),LLE,85,LL,"fitness_HC, LL",-1.6374069524077175,5.1923462292496625
+SGL_RS05860,Low-light essential,Low-light essential (LLE),LLE,85,IL,"fitness_HC, IL",-1.8935343239902889,4.9912296653733135
+SGL_RS05860,Low-light essential,Low-light essential (LLE),LLE,85,HL,"fitness_HC, HL",-0.639601165841539,5.975844181733951
+SGL_RS15155,Low-light essential,Low-light essential (LLE),LLE,86,LL,"fitness_HC, LL",-2.769366452248011,4.3035079779982635
+SGL_RS15155,Low-light essential,Low-light essential (LLE),LLE,86,IL,"fitness_HC, IL",-3.232177477819423,3.940099090412798
+SGL_RS15155,Low-light essential,Low-light essential (LLE),LLE,86,HL,"fitness_HC, HL",-1.7751302592299614,5.084203011042903
+SGL_RS05660,Low-light essential,Low-light essential (LLE),LLE,87,LL,"fitness_HC, LL",-4.735099403432054,2.7599733912889435
+SGL_RS05660,Low-light essential,Low-light essential (LLE),LLE,87,IL,"fitness_HC, IL",-4.564063555984358,2.894274312451017
+SGL_RS05660,Low-light essential,Low-light essential (LLE),LLE,87,HL,"fitness_HC, HL",-3.752291349610472,3.531694810648748
+SGL_RS07315,Low-light essential,Low-light essential (LLE),LLE,88,LL,"fitness_HC, LL",-3.339081272239217,3.856155997309525
+SGL_RS07315,Low-light essential,Low-light essential (LLE),LLE,88,IL,"fitness_HC, IL",-4.113928915202289,3.2477294378303787
+SGL_RS07315,Low-light essential,Low-light essential (LLE),LLE,88,HL,"fitness_HC, HL",-2.3573450451209297,4.627035795946384
+SGL_RS17820,Low-light essential,Low-light essential (LLE),LLE,89,LL,"fitness_HC, LL",-1.282477780416624,5.471044031242737
+SGL_RS17820,Low-light essential,Low-light essential (LLE),LLE,89,IL,"fitness_HC, IL",-0.392842586557547,6.169604174139162
+SGL_RS17820,Low-light essential,Low-light essential (LLE),LLE,89,HL,"fitness_HC, HL",-0.3019074533788607,6.241008340775212
+SGL_RS13885,Low-light essential,Low-light essential (LLE),LLE,90,LL,"fitness_HC, LL",-2.99581066299996,4.125699252227454
+SGL_RS13885,Low-light essential,Low-light essential (LLE),LLE,90,IL,"fitness_HC, IL",-2.493187050361667,4.520369815050692
+SGL_RS13885,Low-light essential,Low-light essential (LLE),LLE,90,HL,"fitness_HC, HL",-2.0280548945652908,4.8856013025881655
+SGL_RS02850,Low-light essential,Low-light essential (LLE),LLE,91,LL,"fitness_HC, LL",-0.1952667019574938,6.324744887019911
+SGL_RS02850,Low-light essential,Low-light essential (LLE),LLE,91,IL,"fitness_HC, IL",-0.0700377976820497,6.4230772392798805
+SGL_RS02850,Low-light essential,Low-light essential (LLE),LLE,91,HL,"fitness_HC, HL",0.7671666359553322,7.080467653724177
+SGL_RS02440,Low-light essential,Low-light essential (LLE),LLE,92,LL,"fitness_HC, LL",-1.816600067584972,5.051640051022515
+SGL_RS02440,Low-light essential,Low-light essential (LLE),LLE,92,IL,"fitness_HC, IL",-2.098424501393924,4.830345616953092
+SGL_RS02440,Low-light essential,Low-light essential (LLE),LLE,92,HL,"fitness_HC, HL",-0.8627431212421316,5.800628455864726
+SGL_RS10115,Low-light essential,Low-light essential (LLE),LLE,93,LL,"fitness_HC, LL",-2.265343848194512,4.699277058112256
+SGL_RS10115,Low-light essential,Low-light essential (LLE),LLE,93,IL,"fitness_HC, IL",-1.427138142860162,5.357453692014302
+SGL_RS10115,Low-light essential,Low-light essential (LLE),LLE,93,HL,"fitness_HC, HL",-1.3198024261907086,5.4417359394929035
+SGL_RS16890,Low-light essential,Low-light essential (LLE),LLE,94,LL,"fitness_HC, LL",-2.8343023402306646,4.252518961937087
+SGL_RS16890,Low-light essential,Low-light essential (LLE),LLE,94,IL,"fitness_HC, IL",-2.8213681213097286,4.262675180890688
+SGL_RS16890,Low-light essential,Low-light essential (LLE),LLE,94,HL,"fitness_HC, HL",-1.9065473801993864,4.981011541733764
+SGL_RS12910,Low-light essential,Low-light essential (LLE),LLE,95,LL,"fitness_HC, LL",-4.319204383678877,3.086542850809125
+SGL_RS12910,Low-light essential,Low-light essential (LLE),LLE,95,IL,"fitness_HC, IL",-5.086942023623002,2.4836992142619785
+SGL_RS12910,Low-light essential,Low-light essential (LLE),LLE,95,HL,"fitness_HC, HL",-3.4406108022739628,3.7764328888951404
+SGL_RS08590,Low-light essential,Low-light essential (LLE),LLE,96,LL,"fitness_HC, LL",-0.3569280921325708,6.197804985584959
+SGL_RS08590,Low-light essential,Low-light essential (LLE),LLE,96,IL,"fitness_HC, IL",-0.0722668930296007,6.4213269070366605
+SGL_RS08590,Low-light essential,Low-light essential (LLE),LLE,96,HL,"fitness_HC, HL",0.5135655483853807,6.881334780840534
+SGL_RS07775,Low-light essential,Low-light essential (LLE),LLE,97,LL,"fitness_HC, LL",-3.687849473205053,3.5822959184972465
+SGL_RS07775,Low-light essential,Low-light essential (LLE),LLE,97,IL,"fitness_HC, IL",-3.7847163220417457,3.506234044784992
+SGL_RS07775,Low-light essential,Low-light essential (LLE),LLE,97,HL,"fitness_HC, HL",-2.8246931289338786,4.260064315429102
+SGL_RS09990,Low-light essential,Low-light essential (LLE),LLE,98,LL,"fitness_HC, LL",-0.4640603695627704,6.113682482847826
+SGL_RS09990,Low-light essential,Low-light essential (LLE),LLE,98,IL,"fitness_HC, IL",-0.4837790511016183,6.098198962087193
+SGL_RS09990,Low-light essential,Low-light essential (LLE),LLE,98,HL,"fitness_HC, HL",0.3981067983760544,6.7906741578549585
+SGL_RS06305,Low-light essential,Low-light essential (LLE),LLE,99,LL,"fitness_HC, LL",-3.809783442855272,3.4865508177517404
+SGL_RS06305,Low-light essential,Low-light essential (LLE),LLE,99,IL,"fitness_HC, IL",-3.801733970543779,3.4928714316021945
+SGL_RS06305,Low-light essential,Low-light essential (LLE),LLE,99,HL,"fitness_HC, HL",-2.961810952899504,4.1523965350127545
+SGL_RS09105,Low-light essential,Low-light essential (LLE),LLE,100,LL,"fitness_HC, LL",-3.3659740760165904,3.835039205865926
+SGL_RS09105,Low-light essential,Low-light essential (LLE),LLE,100,IL,"fitness_HC, IL",-2.9845333235179714,4.134554454825562
+SGL_RS09105,Low-light essential,Low-light essential (LLE),LLE,100,HL,"fitness_HC, HL",-2.52785387002142,4.493148703900364
+SGL_RS04435,Low-light essential,Low-light essential (LLE),LLE,101,LL,"fitness_HC, LL",-2.412384821816186,4.583817413244545
+SGL_RS04435,Low-light essential,Low-light essential (LLE),LLE,101,IL,"fitness_HC, IL",-3.220194198855657,3.949508611442406
+SGL_RS04435,Low-light essential,Low-light essential (LLE),LLE,101,HL,"fitness_HC, HL",-1.581819483904198,5.2359946710032155
+SGL_RS16995,Low-light essential,Low-light essential (LLE),LLE,102,LL,"fitness_HC, LL",-0.8746341471892299,5.791291373831407
+SGL_RS16995,Low-light essential,Low-light essential (LLE),LLE,102,IL,"fitness_HC, IL",-0.7837417948953379,5.862661948022822
+SGL_RS16995,Low-light essential,Low-light essential (LLE),LLE,102,HL,"fitness_HC, HL",-0.0538244994166205,6.435808259850224
+SGL_RS08775,Low-light essential,Low-light essential (LLE),LLE,103,LL,"fitness_HC, LL",-3.370867955333707,3.8311964295698884
+SGL_RS08775,Low-light essential,Low-light essential (LLE),LLE,103,IL,"fitness_HC, IL",-4.004348968712466,3.333773901456487
+SGL_RS08775,Low-light essential,Low-light essential (LLE),LLE,103,HL,"fitness_HC, HL",-2.5552075432260737,4.471670028152728
+SGL_RS09170,Low-light essential,Low-light essential (LLE),LLE,104,LL,"fitness_HC, LL",-1.932348029620042,4.96075233271132
+SGL_RS09170,Low-light essential,Low-light essential (LLE),LLE,104,IL,"fitness_HC, IL",-2.168798492230758,4.775086488903176
+SGL_RS09170,Low-light essential,Low-light essential (LLE),LLE,104,HL,"fitness_HC, HL",-1.1201776167545756,5.598485510966653
+SGL_RS17415,Low-light essential,Low-light essential (LLE),LLE,105,LL,"fitness_HC, LL",-1.9796686198491344,4.923595216512954
+SGL_RS17415,Low-light essential,Low-light essential (LLE),LLE,105,IL,"fitness_HC, IL",-2.009693280821564,4.900019225360517
+SGL_RS17415,Low-light essential,Low-light essential (LLE),LLE,105,HL,"fitness_HC, HL",-1.1709532840175318,5.558615396088429
+SGL_RS17740,Condition-neutral,Light-independent non-essential (LINE),LINE,0,LL,"fitness_HC, LL",0.0146495321048643,6.489575500146609
+SGL_RS17740,Condition-neutral,Light-independent non-essential (LINE),LINE,0,IL,"fitness_HC, IL",0.058592507323343,6.524080442464323
+SGL_RS17740,Condition-neutral,Light-independent non-essential (LINE),LINE,0,HL,"fitness_HC, HL",0.0598685850746084,6.525082445377903
+SGL_RS06280,Condition-neutral,Light-independent non-essential (LINE),LINE,1,LL,"fitness_HC, LL",0.0469453385098708,6.514934842147652
+SGL_RS06280,Condition-neutral,Light-independent non-essential (LINE),LINE,1,IL,"fitness_HC, IL",0.1221198689202573,6.573963454176652
+SGL_RS06280,Condition-neutral,Light-independent non-essential (LINE),LINE,1,HL,"fitness_HC, HL",0.0630206752056417,6.52755753241083
+SGL_RS02645,Condition-neutral,Light-independent non-essential (LINE),LINE,2,LL,"fitness_HC, LL",0.0666512466906971,6.530408333000671
+SGL_RS02645,Condition-neutral,Light-independent non-essential (LINE),LINE,2,IL,"fitness_HC, IL",-0.0342455194126623,6.451182084046636
+SGL_RS02645,Condition-neutral,Light-independent non-essential (LINE),LINE,2,HL,"fitness_HC, HL",0.1391296797600227,6.587319913063271
+SGL_RS02635,Condition-neutral,Light-independent non-essential (LINE),LINE,3,LL,"fitness_HC, LL",0.091614293483026,6.550009838937881
+SGL_RS02635,Condition-neutral,Light-independent non-essential (LINE),LINE,3,IL,"fitness_HC, IL",0.16685375924315,6.609089439560299
+SGL_RS02635,Condition-neutral,Light-independent non-essential (LINE),LINE,3,HL,"fitness_HC, HL",0.0748892106601031,6.536876954439399
+SGL_RS06460,Condition-neutral,Light-independent non-essential (LINE),LINE,4,LL,"fitness_HC, LL",0.1012724881171427,6.557593655169861
+SGL_RS06460,Condition-neutral,Light-independent non-essential (LINE),LINE,4,IL,"fitness_HC, IL",0.1718198366735576,6.6129889073234525
+SGL_RS06460,Condition-neutral,Light-independent non-essential (LINE),LINE,4,HL,"fitness_HC, HL",0.1592602860099823,6.603126885714119
+SGL_RS11170,Condition-neutral,Light-independent non-essential (LINE),LINE,5,LL,"fitness_HC, LL",0.0783009250896741,6.539555903896315
+SGL_RS11170,Condition-neutral,Light-independent non-essential (LINE),LINE,5,IL,"fitness_HC, IL",0.1759553138010301,6.616236170373581
+SGL_RS11170,Condition-neutral,Light-independent non-essential (LINE),LINE,5,HL,"fitness_HC, HL",0.0387002116288292,6.508460596241041
+SGL_RS06370,Condition-neutral,Light-independent non-essential (LINE),LINE,6,LL,"fitness_HC, LL",0.0130719927013211,6.488336783244703
+SGL_RS06370,Condition-neutral,Light-independent non-essential (LINE),LINE,6,IL,"fitness_HC, IL",-0.0781502399063011,6.41670718013819
+SGL_RS06370,Condition-neutral,Light-independent non-essential (LINE),LINE,6,HL,"fitness_HC, HL",0.1828637740463111,6.621660837708518
+SGL_RS06285,Condition-neutral,Light-independent non-essential (LINE),LINE,7,LL,"fitness_HC, LL",0.2416911036015544,6.667853286055875
+SGL_RS06285,Condition-neutral,Light-independent non-essential (LINE),LINE,7,IL,"fitness_HC, IL",0.2288979580125848,6.657807840830221
+SGL_RS06285,Condition-neutral,Light-independent non-essential (LINE),LINE,7,HL,"fitness_HC, HL",0.2168990789273501,6.648386070259275
+SGL_RS16570,Condition-neutral,Light-independent non-essential (LINE),LINE,8,LL,"fitness_HC, LL",0.2643931923306542,6.685679440479752
+SGL_RS16570,Condition-neutral,Light-independent non-essential (LINE),LINE,8,IL,"fitness_HC, IL",0.0500074551228457,6.517339280094229
+SGL_RS16570,Condition-neutral,Light-independent non-essential (LINE),LINE,8,HL,"fitness_HC, HL",-0.1665038174971952,6.347330104890555
+SGL_RS10620,Condition-neutral,Light-independent non-essential (LINE),LINE,9,LL,"fitness_HC, LL",0.2548183490988149,6.678161073510442
+SGL_RS10620,Condition-neutral,Light-independent non-essential (LINE),LINE,9,IL,"fitness_HC, IL",0.1089179999857823,6.563597070839947
+SGL_RS10620,Condition-neutral,Light-independent non-essential (LINE),LINE,9,HL,"fitness_HC, HL",-0.2648736007894153,6.270088095640425
+SGL_RS06295,Condition-neutral,Light-independent non-essential (LINE),LINE,10,LL,"fitness_HC, LL",-0.0209871396809721,6.4615928408420915
+SGL_RS06295,Condition-neutral,Light-independent non-essential (LINE),LINE,10,IL,"fitness_HC, IL",-0.0731076675653965,6.420666713303405
+SGL_RS06295,Condition-neutral,Light-independent non-essential (LINE),LINE,10,HL,"fitness_HC, HL",0.2741553174756668,6.693344865120487
+SGL_RS06290,Condition-neutral,Light-independent non-essential (LINE),LINE,11,LL,"fitness_HC, LL",0.1247398823197469,6.576020743442378
+SGL_RS06290,Condition-neutral,Light-independent non-essential (LINE),LINE,11,IL,"fitness_HC, IL",0.2763075525743293,6.695034845090306
+SGL_RS06290,Condition-neutral,Light-independent non-essential (LINE),LINE,11,HL,"fitness_HC, HL",0.1251979764583492,6.576380448531757
+SGL_RS16580,Condition-neutral,Light-independent non-essential (LINE),LINE,12,LL,"fitness_HC, LL",-0.0004841860086046,6.477692188469111
+SGL_RS16580,Condition-neutral,Light-independent non-essential (LINE),LINE,12,IL,"fitness_HC, IL",0.007295156106643,6.483800690445179
+SGL_RS16580,Condition-neutral,Light-independent non-essential (LINE),LINE,12,HL,"fitness_HC, HL",0.3339915784848427,6.7403295475268115
+SGL_RS06375,Condition-neutral,Light-independent non-essential (LINE),LINE,13,LL,"fitness_HC, LL",-0.0081894705148371,6.471641838075055
+SGL_RS06375,Condition-neutral,Light-independent non-essential (LINE),LINE,13,IL,"fitness_HC, IL",0.0870737985097057,6.546444547412458
+SGL_RS06375,Condition-neutral,Light-independent non-essential (LINE),LINE,13,HL,"fitness_HC, HL",0.3443131354392214,6.748434249713432
+SGL_RS06605,Condition-neutral,Light-independent non-essential (LINE),LINE,14,LL,"fitness_HC, LL",-0.3706625851609651,6.187020374680677
+SGL_RS06605,Condition-neutral,Light-independent non-essential (LINE),LINE,14,IL,"fitness_HC, IL",-0.2233373864480709,6.302703199028818
+SGL_RS06605,Condition-neutral,Light-independent non-essential (LINE),LINE,14,HL,"fitness_HC, HL",-0.1974907004689507,6.322998556918889
+SGL_RS02610,Condition-neutral,Light-independent non-essential (LINE),LINE,15,LL,"fitness_HC, LL",-0.1886511801033261,6.329939533009281
+SGL_RS02610,Condition-neutral,Light-independent non-essential (LINE),LINE,15,IL,"fitness_HC, IL",-0.3720257518664152,6.185949987700571
+SGL_RS02610,Condition-neutral,Light-independent non-essential (LINE),LINE,15,HL,"fitness_HC, HL",-0.155898293787586,6.355657783706788
+SGL_RS03080,Condition-neutral,Light-independent non-essential (LINE),LINE,16,LL,"fitness_HC, LL",0.2305706666763256,6.659121286623769
+SGL_RS03080,Condition-neutral,Light-independent non-essential (LINE),LINE,16,IL,"fitness_HC, IL",0.3743119102259116,6.77198991449194
+SGL_RS03080,Condition-neutral,Light-independent non-essential (LINE),LINE,16,HL,"fitness_HC, HL",0.2385745856936189,6.665406131075795
+SGL_RS15590,Condition-neutral,Light-independent non-essential (LINE),LINE,17,LL,"fitness_HC, LL",-0.0612417335657207,6.429984092615319
+SGL_RS15590,Condition-neutral,Light-independent non-essential (LINE),LINE,17,IL,"fitness_HC, IL",-0.2595389662469595,6.274276962148857
+SGL_RS15590,Condition-neutral,Light-independent non-essential (LINE),LINE,17,HL,"fitness_HC, HL",-0.4495376376200375,6.125086035417677
+SGL_RS17380,Condition-neutral,Light-independent non-essential (LINE),LINE,18,LL,"fitness_HC, LL",-0.0463160201518962,6.441704074656457
+SGL_RS17380,Condition-neutral,Light-independent non-essential (LINE),LINE,18,IL,"fitness_HC, IL",-0.3769968446145836,6.182046581805118
+SGL_RS17380,Condition-neutral,Light-independent non-essential (LINE),LINE,18,HL,"fitness_HC, HL",0.4686898325650535,6.846097431112897
+SGL_RS11255,Condition-neutral,Light-independent non-essential (LINE),LINE,19,LL,"fitness_HC, LL",0.4794562243198368,6.854551426879493
+SGL_RS11255,Condition-neutral,Light-independent non-essential (LINE),LINE,19,IL,"fitness_HC, IL",-0.2678842188711722,6.267724095416608
+SGL_RS11255,Condition-neutral,Light-independent non-essential (LINE),LINE,19,HL,"fitness_HC, HL",-0.0416170408301628,6.445393811403739
+SGL_RS14955,Condition-neutral,Light-independent non-essential (LINE),LINE,20,LL,"fitness_HC, LL",-0.385207872535052,6.175599111114837
+SGL_RS14955,Condition-neutral,Light-independent non-essential (LINE),LINE,20,IL,"fitness_HC, IL",-0.1245957172050028,6.380237220898005
+SGL_RS14955,Condition-neutral,Light-independent non-essential (LINE),LINE,20,HL,"fitness_HC, HL",-0.5027041930662878,6.083338545180992
+SGL_RS10725,Condition-neutral,Light-independent non-essential (LINE),LINE,21,LL,"fitness_HC, LL",-0.5090611310792859,6.078346944626746
+SGL_RS10725,Condition-neutral,Light-independent non-essential (LINE),LINE,21,IL,"fitness_HC, IL",-0.2778602426041017,6.259890713135289
+SGL_RS10725,Condition-neutral,Light-independent non-essential (LINE),LINE,21,HL,"fitness_HC, HL",-0.3607027061639959,6.194841079777981
+SGL_RS15560,Condition-neutral,Light-independent non-essential (LINE),LINE,22,LL,"fitness_HC, LL",0.2553735236832814,6.678597008194383
+SGL_RS15560,Condition-neutral,Light-independent non-essential (LINE),LINE,22,IL,"fitness_HC, IL",-0.5301391363652935,6.0617960544571545
+SGL_RS15560,Condition-neutral,Light-independent non-essential (LINE),LINE,22,HL,"fitness_HC, HL",0.1573349564409866,6.601615076707322
+SGL_RS09110,Condition-neutral,Light-independent non-essential (LINE),LINE,23,LL,"fitness_HC, LL",-0.3993376704167965,6.16450409857992
+SGL_RS09110,Condition-neutral,Light-independent non-essential (LINE),LINE,23,IL,"fitness_HC, IL",-0.3002596395508738,6.242302238623556
+SGL_RS09110,Condition-neutral,Light-independent non-essential (LINE),LINE,23,HL,"fitness_HC, HL",-0.5501501182592947,6.046083013350121
+SGL_RS11685,Condition-neutral,Light-independent non-essential (LINE),LINE,24,LL,"fitness_HC, LL",-0.3697529699721609,6.18773462353308
+SGL_RS11685,Condition-neutral,Light-independent non-essential (LINE),LINE,24,IL,"fitness_HC, IL",-0.23777835933018,6.2913638453817
+SGL_RS11685,Condition-neutral,Light-independent non-essential (LINE),LINE,24,HL,"fitness_HC, HL",-0.574966995381708,6.026596282891903
+SGL_RS12025,Condition-neutral,Light-independent non-essential (LINE),LINE,25,LL,"fitness_HC, LL",0.1777447469018965,6.617641270634086
+SGL_RS12025,Condition-neutral,Light-independent non-essential (LINE),LINE,25,IL,"fitness_HC, IL",0.5902742670792943,6.941568069566194
+SGL_RS12025,Condition-neutral,Light-independent non-essential (LINE),LINE,25,HL,"fitness_HC, HL",0.4058974687469309,6.796791555014046
+SGL_RS16985,Condition-neutral,Light-independent non-essential (LINE),LINE,26,LL,"fitness_HC, LL",-0.602758643594238,6.004773700016718
+SGL_RS16985,Condition-neutral,Light-independent non-essential (LINE),LINE,26,IL,"fitness_HC, IL",-0.3309365723757591,6.218214069983535
+SGL_RS16985,Condition-neutral,Light-independent non-essential (LINE),LINE,26,HL,"fitness_HC, HL",-0.107264978813239,6.393845678804144
+SGL_RS14400,Condition-neutral,Light-independent non-essential (LINE),LINE,27,LL,"fitness_HC, LL",-0.6133552991009207,5.9964529846987205
+SGL_RS14400,Condition-neutral,Light-independent non-essential (LINE),LINE,27,IL,"fitness_HC, IL",-0.2590415257177214,6.274667562846295
+SGL_RS14400,Condition-neutral,Light-independent non-essential (LINE),LINE,27,HL,"fitness_HC, HL",0.1219672841979355,6.573843641464469
+SGL_RS12820,Condition-neutral,Light-independent non-essential (LINE),LINE,28,LL,"fitness_HC, LL",-0.0443417465711633,6.443254315523942
+SGL_RS12820,Condition-neutral,Light-independent non-essential (LINE),LINE,28,IL,"fitness_HC, IL",0.7655087310639478,7.079165832162003
+SGL_RS12820,Condition-neutral,Light-independent non-essential (LINE),LINE,28,HL,"fitness_HC, HL",-0.3878647380004906,6.1735128848369145
+SGL_RS09335,Condition-neutral,Light-independent non-essential (LINE),LINE,29,LL,"fitness_HC, LL",-0.8076378609727147,5.843898257637256
+SGL_RS09335,Condition-neutral,Light-independent non-essential (LINE),LINE,29,IL,"fitness_HC, IL",-0.431078125662262,6.139580829913256
+SGL_RS09335,Condition-neutral,Light-independent non-essential (LINE),LINE,29,HL,"fitness_HC, HL",-0.3298790255128791,6.219044477877413
+SGL_RS06140,Condition-neutral,Light-independent non-essential (LINE),LINE,30,LL,"fitness_HC, LL",-0.4666425219119028,6.1116549228699375
+SGL_RS06140,Condition-neutral,Light-independent non-essential (LINE),LINE,30,IL,"fitness_HC, IL",-0.8402976719823064,5.818253091614918
+SGL_RS06140,Condition-neutral,Light-independent non-essential (LINE),LINE,30,HL,"fitness_HC, HL",-0.6073699072803094,6.00115283941935
+SGL_RS12625,Condition-neutral,Light-independent non-essential (LINE),LINE,31,LL,"fitness_HC, LL",-0.2080299477355421,6.31472291975054
+SGL_RS12625,Condition-neutral,Light-independent non-essential (LINE),LINE,31,IL,"fitness_HC, IL",0.0527859712331798,6.51952102900038
+SGL_RS12625,Condition-neutral,Light-independent non-essential (LINE),LINE,31,HL,"fitness_HC, HL",-0.8911309370484651,5.778337749738131
+SGL_RS06150,Condition-neutral,Light-independent non-essential (LINE),LINE,32,LL,"fitness_HC, LL",-0.8730018657689829,5.792573075308648
+SGL_RS06150,Condition-neutral,Light-independent non-essential (LINE),LINE,32,IL,"fitness_HC, IL",-0.8741965551434833,5.79163498024909
+SGL_RS06150,Condition-neutral,Light-independent non-essential (LINE),LINE,32,HL,"fitness_HC, HL",-0.9001602988242339,5.77124770620581
+SGL_RS15695,Condition-neutral,Light-independent non-essential (LINE),LINE,33,LL,"fitness_HC, LL",-0.2700435249626313,6.266028563155499
+SGL_RS15695,Condition-neutral,Light-independent non-essential (LINE),LINE,33,IL,"fitness_HC, IL",-0.444513639117628,6.129030984016811
+SGL_RS15695,Condition-neutral,Light-independent non-essential (LINE),LINE,33,HL,"fitness_HC, HL",-0.9289359096764088,5.748652495306351
+SGL_RS02795,Condition-neutral,Light-independent non-essential (LINE),LINE,34,LL,"fitness_HC, LL",-0.9746272289558792,5.712774716700788
+SGL_RS02795,Condition-neutral,Light-independent non-essential (LINE),LINE,34,IL,"fitness_HC, IL",-1.0109444342216765,5.684257688288249
+SGL_RS02795,Condition-neutral,Light-independent non-essential (LINE),LINE,34,HL,"fitness_HC, HL",-0.6713041438478107,5.950950340978576
+SGL_RS12080,Condition-neutral,Light-independent non-essential (LINE),LINE,35,LL,"fitness_HC, LL",-0.6100330899802716,5.999061652716883
+SGL_RS12080,Condition-neutral,Light-independent non-essential (LINE),LINE,35,IL,"fitness_HC, IL",-1.021944400754297,5.675620284725615
+SGL_RS12080,Condition-neutral,Light-independent non-essential (LINE),LINE,35,HL,"fitness_HC, HL",-0.4879926425605395,6.094890362031834
+SGL_RS11885,Condition-neutral,Light-independent non-essential (LINE),LINE,36,LL,"fitness_HC, LL",-1.0252973350714976,5.672987490641125
+SGL_RS11885,Condition-neutral,Light-independent non-essential (LINE),LINE,36,IL,"fitness_HC, IL",-1.0649621966609573,5.6418418125349055
+SGL_RS11885,Condition-neutral,Light-independent non-essential (LINE),LINE,36,HL,"fitness_HC, HL",-0.8691268226477192,5.795615840135405
+SGL_RS13490,Condition-neutral,Light-independent non-essential (LINE),LINE,37,LL,"fitness_HC, LL",-0.929351022650864,5.74832653992514
+SGL_RS13490,Condition-neutral,Light-independent non-essential (LINE),LINE,37,IL,"fitness_HC, IL",-1.083103323492837,5.627597020692747
+SGL_RS13490,Condition-neutral,Light-independent non-essential (LINE),LINE,37,HL,"fitness_HC, HL",-0.7135470787290404,5.917780305855539
+SGL_RS18325,Condition-neutral,Light-independent non-essential (LINE),LINE,38,LL,"fitness_HC, LL",0.7688154576476498,7.081762342968651
+SGL_RS18325,Condition-neutral,Light-independent non-essential (LINE),LINE,38,IL,"fitness_HC, IL",0.6994796793957903,7.02731844113362
+SGL_RS18325,Condition-neutral,Light-independent non-essential (LINE),LINE,38,HL,"fitness_HC, HL",1.1063771243796638,7.346822816943138
+SGL_RS07840,Condition-neutral,Light-independent non-essential (LINE),LINE,39,LL,"fitness_HC, LL",-1.0159586098963416,5.680320452778705
+SGL_RS07840,Condition-neutral,Light-independent non-essential (LINE),LINE,39,IL,"fitness_HC, IL",-1.145182458558485,5.578851186713055
+SGL_RS07840,Condition-neutral,Light-independent non-essential (LINE),LINE,39,HL,"fitness_HC, HL",-0.9985839266635,5.693963417092274
+SGL_RS14680,Condition-neutral,Light-independent non-essential (LINE),LINE,40,LL,"fitness_HC, LL",-0.6798578250237562,5.944233811792452
+SGL_RS14680,Condition-neutral,Light-independent non-essential (LINE),LINE,40,IL,"fitness_HC, IL",-1.1691846759311515,5.560004144112426
+SGL_RS14680,Condition-neutral,Light-independent non-essential (LINE),LINE,40,HL,"fitness_HC, HL",-0.8368504319437206,5.820959936522331
+SGL_RS17400,Condition-neutral,Light-independent non-essential (LINE),LINE,41,LL,"fitness_HC, LL",0.6874771237515584,7.017893783651729
+SGL_RS17400,Condition-neutral,Light-independent non-essential (LINE),LINE,41,IL,"fitness_HC, IL",1.2301695508119297,7.444027216785842
+SGL_RS17400,Condition-neutral,Light-independent non-essential (LINE),LINE,41,HL,"fitness_HC, HL",0.2801628887824067,6.698062135637059
+SGL_RS15325,Condition-neutral,Light-independent non-essential (LINE),LINE,42,LL,"fitness_HC, LL",-0.6634760873068611,5.95709709453958
+SGL_RS15325,Condition-neutral,Light-independent non-essential (LINE),LINE,42,IL,"fitness_HC, IL",-0.3654131642459435,6.191142329668332
+SGL_RS15325,Condition-neutral,Light-independent non-essential (LINE),LINE,42,HL,"fitness_HC, HL",-1.254983489345121,5.492633123077595
+SGL_RS13450,Condition-neutral,Light-independent non-essential (LINE),LINE,43,LL,"fitness_HC, LL",-0.7726902193436782,5.871339876065562
+SGL_RS13450,Condition-neutral,Light-independent non-essential (LINE),LINE,43,IL,"fitness_HC, IL",-0.889217390195572,5.779840306710048
+SGL_RS13450,Condition-neutral,Light-independent non-essential (LINE),LINE,43,HL,"fitness_HC, HL",-1.2655684892847148,5.484321559954416
+SGL_RS16950,Condition-neutral,Light-independent non-essential (LINE),LINE,44,LL,"fitness_HC, LL",-1.1132616872327434,5.603916043333607
+SGL_RS16950,Condition-neutral,Light-independent non-essential (LINE),LINE,44,IL,"fitness_HC, IL",-1.2963018484231628,5.460189084193972
+SGL_RS16950,Condition-neutral,Light-independent non-essential (LINE),LINE,44,HL,"fitness_HC, HL",-0.9091885525568024,5.764158532732164
+SGL_RS14335,Condition-neutral,Light-independent non-essential (LINE),LINE,45,LL,"fitness_HC, LL",-0.8097765749433707,5.842218894739668
+SGL_RS14335,Condition-neutral,Light-independent non-essential (LINE),LINE,45,IL,"fitness_HC, IL",-1.316984847619005,5.44394836105992
+SGL_RS14335,Condition-neutral,Light-independent non-essential (LINE),LINE,45,HL,"fitness_HC, HL",-0.635832422240426,5.978803477956386
+SGL_RS17225,Condition-neutral,Light-independent non-essential (LINE),LINE,46,LL,"fitness_HC, LL",-1.3279837448037974,5.435311797171544
+SGL_RS17225,Condition-neutral,Light-independent non-essential (LINE),LINE,46,IL,"fitness_HC, IL",-1.2647997426066848,5.484925195908752
+SGL_RS17225,Condition-neutral,Light-independent non-essential (LINE),LINE,46,HL,"fitness_HC, HL",-0.5496656464168551,6.046463430763708
+SGL_RS16655,Condition-neutral,Light-independent non-essential (LINE),LINE,47,LL,"fitness_HC, LL",-0.7248676283573966,5.908891173747639
+SGL_RS16655,Condition-neutral,Light-independent non-essential (LINE),LINE,47,IL,"fitness_HC, IL",-0.8666171712658602,5.797586470838904
+SGL_RS16655,Condition-neutral,Light-independent non-essential (LINE),LINE,47,HL,"fitness_HC, HL",-1.380154266650946,5.394346413328718
+SGL_RS07100,Condition-neutral,Light-independent non-essential (LINE),LINE,48,LL,"fitness_HC, LL",-1.198383589913354,5.53707654675047
+SGL_RS07100,Condition-neutral,Light-independent non-essential (LINE),LINE,48,IL,"fitness_HC, IL",-1.4012079416548489,5.377814627805008
+SGL_RS07100,Condition-neutral,Light-independent non-essential (LINE),LINE,48,HL,"fitness_HC, HL",-0.6618448386152875,5.958377985096688
+SGL_RS09775,Condition-neutral,Light-independent non-essential (LINE),LINE,49,LL,"fitness_HC, LL",-0.8550134608955479,5.806697946677952
+SGL_RS09775,Condition-neutral,Light-independent non-essential (LINE),LINE,49,IL,"fitness_HC, IL",-1.503715775465851,5.2973233348241235
+SGL_RS09775,Condition-neutral,Light-independent non-essential (LINE),LINE,49,HL,"fitness_HC, HL",-1.3263447377817368,5.43659877973186
+SGL_RS11330,Condition-neutral,Light-independent non-essential (LINE),LINE,50,LL,"fitness_HC, LL",-0.7416256225711341,5.895732446537415
+SGL_RS11330,Condition-neutral,Light-independent non-essential (LINE),LINE,50,IL,"fitness_HC, IL",-1.002894140272652,5.690578947305662
+SGL_RS11330,Condition-neutral,Light-independent non-essential (LINE),LINE,50,HL,"fitness_HC, HL",-1.5238365758535,5.281524061941252
+SGL_RS09370,Condition-neutral,Light-independent non-essential (LINE),LINE,51,LL,"fitness_HC, LL",-0.9061918061783252,5.766511640604721
+SGL_RS09370,Condition-neutral,Light-independent non-essential (LINE),LINE,51,IL,"fitness_HC, IL",-1.0214571419121234,5.6760028905496265
+SGL_RS09370,Condition-neutral,Light-independent non-essential (LINE),LINE,51,HL,"fitness_HC, HL",-1.5338190663124245,5.273685601851561
+SGL_RS13900,Condition-neutral,Light-independent non-essential (LINE),LINE,52,LL,"fitness_HC, LL",-1.5560768931578983,5.256208291141435
+SGL_RS13900,Condition-neutral,Light-independent non-essential (LINE),LINE,52,IL,"fitness_HC, IL",-0.7568252318142965,5.883797395768105
+SGL_RS13900,Condition-neutral,Light-independent non-essential (LINE),LINE,52,HL,"fitness_HC, HL",-0.9133789854235568,5.760868117287267
+SGL_RS06580,Condition-neutral,Light-independent non-essential (LINE),LINE,53,LL,"fitness_HC, LL",-1.2180714626897136,5.5216172176738825
+SGL_RS06580,Condition-neutral,Light-independent non-essential (LINE),LINE,53,IL,"fitness_HC, IL",-1.610612633034325,5.21338568868145
+SGL_RS06580,Condition-neutral,Light-independent non-essential (LINE),LINE,53,HL,"fitness_HC, HL",-0.4658201097899331,6.112300698052178
+SGL_RS04250,Condition-neutral,Light-independent non-essential (LINE),LINE,54,LL,"fitness_HC, LL",-1.3197343702606876,5.4417893784311655
+SGL_RS04250,Condition-neutral,Light-independent non-essential (LINE),LINE,54,IL,"fitness_HC, IL",-1.691282665022813,5.1500418939863595
+SGL_RS04250,Condition-neutral,Light-independent non-essential (LINE),LINE,54,HL,"fitness_HC, HL",-1.621720660716513,5.204663433246268
+SGL_RS12840,Condition-neutral,Light-independent non-essential (LINE),LINE,55,LL,"fitness_HC, LL",-0.8448806504129833,5.8146544411911
+SGL_RS12840,Condition-neutral,Light-independent non-essential (LINE),LINE,55,IL,"fitness_HC, IL",-1.766919518081657,5.090650256553689
+SGL_RS12840,Condition-neutral,Light-independent non-essential (LINE),LINE,55,HL,"fitness_HC, HL",-0.9176050107181202,5.757549753924361
+SGL_RS12985,Condition-neutral,Light-independent non-essential (LINE),LINE,56,LL,"fitness_HC, LL",-1.2665350366018466,5.483562606805269
+SGL_RS12985,Condition-neutral,Light-independent non-essential (LINE),LINE,56,IL,"fitness_HC, IL",-1.1418177264715803,5.581493244652828
+SGL_RS12985,Condition-neutral,Light-independent non-essential (LINE),LINE,56,HL,"fitness_HC, HL",-1.8172933981533683,5.0510956333732615
+SGL_RS11230,Condition-neutral,Light-independent non-essential (LINE),LINE,57,LL,"fitness_HC, LL",-1.8945208530483,4.990455022143714
+SGL_RS11230,Condition-neutral,Light-independent non-essential (LINE),LINE,57,IL,"fitness_HC, IL",-1.2711919880054574,5.479905871257458
+SGL_RS11230,Condition-neutral,Light-independent non-essential (LINE),LINE,57,HL,"fitness_HC, HL",-1.182664894303067,5.54941919498141
+SGL_RS13390,Condition-neutral,Light-independent non-essential (LINE),LINE,58,LL,"fitness_HC, LL",-1.309559986233649,5.449778517360102
+SGL_RS13390,Condition-neutral,Light-independent non-essential (LINE),LINE,58,IL,"fitness_HC, IL",-1.95321362287691,4.9443682329052985
+SGL_RS13390,Condition-neutral,Light-independent non-essential (LINE),LINE,58,HL,"fitness_HC, HL",-1.3758538460041994,5.397723193476628
+SGL_RS12575,Condition-neutral,Light-independent non-essential (LINE),LINE,59,LL,"fitness_HC, LL",-1.2396269442925838,5.504691403123556
+SGL_RS12575,Condition-neutral,Light-independent non-essential (LINE),LINE,59,IL,"fitness_HC, IL",-1.6811338256602462,5.1580109747110034
+SGL_RS12575,Condition-neutral,Light-independent non-essential (LINE),LINE,59,HL,"fitness_HC, HL",-1.961545852532581,4.937825592080061
+SGL_RS04465,Condition-neutral,Light-independent non-essential (LINE),LINE,60,LL,"fitness_HC, LL",-0.5649151690895281,6.034489186926619
+SGL_RS04465,Condition-neutral,Light-independent non-essential (LINE),LINE,60,IL,"fitness_HC, IL",-1.994868610572455,4.911659866197452
+SGL_RS04465,Condition-neutral,Light-independent non-essential (LINE),LINE,60,HL,"fitness_HC, HL",-0.905401605245016,5.767132122888582
+SGL_RS05235,Condition-neutral,Light-independent non-essential (LINE),LINE,61,LL,"fitness_HC, LL",-2.0284883210367246,4.885260967066471
+SGL_RS05235,Condition-neutral,Light-independent non-essential (LINE),LINE,61,IL,"fitness_HC, IL",-1.4438488825433176,5.344332070048862
+SGL_RS05235,Condition-neutral,Light-independent non-essential (LINE),LINE,61,HL,"fitness_HC, HL",-1.3782146990535464,5.395869402332917
+SGL_RS14505,Condition-neutral,Light-independent non-essential (LINE),LINE,62,LL,"fitness_HC, LL",-1.231197276120274,5.51131055470801
+SGL_RS14505,Condition-neutral,Light-independent non-essential (LINE),LINE,62,IL,"fitness_HC, IL",-2.1694390142540416,4.774583537626965
+SGL_RS14505,Condition-neutral,Light-independent non-essential (LINE),LINE,62,HL,"fitness_HC, HL",-1.2067702356718957,5.530491177264247
+SGL_RS04775,Condition-neutral,Light-independent non-essential (LINE),LINE,63,LL,"fitness_HC, LL",1.7765993684473635,7.873095327091224
+SGL_RS04775,Condition-neutral,Light-independent non-essential (LINE),LINE,63,IL,"fitness_HC, IL",2.451192993973408,8.40280033729919
+SGL_RS04775,Condition-neutral,Light-independent non-essential (LINE),LINE,63,HL,"fitness_HC, HL",2.550712591497416,8.480945204709167
+SGL_RS02560,Condition-neutral,Light-independent non-essential (LINE),LINE,64,LL,"fitness_HC, LL",-1.4855796322083277,5.311564213459566
+SGL_RS02560,Condition-neutral,Light-independent non-essential (LINE),LINE,64,IL,"fitness_HC, IL",-2.640745307778187,4.404503988138769
+SGL_RS02560,Condition-neutral,Light-independent non-essential (LINE),LINE,64,HL,"fitness_HC, HL",-1.4182235873810198,5.364453587243665

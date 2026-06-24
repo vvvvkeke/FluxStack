@@ -1,0 +1,16 @@
+{
+  "gene_count": 57,
+  "x_nonconstant_fraction_mean": 0.15259875880176632,
+  "x_nonconstant_fraction_min": 0.13520408163265307,
+  "x_nonconstant_fraction_max": 0.1606611394557823,
+  "x_mean_sample_l2_from_gene_mean_mean": 1818048.7816611843,
+  "mfg_unique_topology_count_mean": 100.0,
+  "mfg_unique_topology_count_min": 100,
+  "mfg_unique_topology_count_max": 100,
+  "mfg_mean_pairwise_jaccard_mean": 0.8368155191259902,
+  "mfg_mean_pairwise_weight_l2_mean": 2373287.7446173164,
+  "fcorr_all_single_sample_edge_count_unique": [
+    0
+  ],
+  "fcorr_all_single_sample_edges_zero": true
+}

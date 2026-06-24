@@ -1,0 +1,15 @@
+source,target,count
+Const-Ess,Const-Ess,27
+Const-Ess,HL-Ess,4
+Const-Ess,LL-Ess,11
+HL-Ess,Const-Ess,3
+HL-Ess,HL-Ess,10
+HL-Ess,LL-Ess,4
+HL-Ess,Neutral,12
+LL-Ess,Const-Ess,7
+LL-Ess,HL-Ess,2
+LL-Ess,LL-Ess,23
+LL-Ess,Neutral,9
+Neutral,HL-Ess,12
+Neutral,LL-Ess,13
+Neutral,Neutral,28

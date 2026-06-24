@@ -1,0 +1,101 @@
+reaction_id,reaction_name,method,subsystem
+EX_h2o_e_reverse,EX_h2o_e_reverse,GNN,Unassigned
+FNOR_num2,Ferredoxin---NADP+ reductase,GNN,Unassigned
+EX_mobd_e_reverse,EX_mobd_e_reverse,GNN,Unassigned
+EX_k_e_reverse,EX_k_e_reverse,GNN,Unassigned
+EX_mg2_e_reverse,EX_mg2_e_reverse,GNN,Unassigned
+EX_mn2_e_reverse,EX_mn2_e_reverse,GNN,Unassigned
+EX_glc__D_e,D-Glucose exchange,GNN,Unassigned
+EX_co2_e_reverse,EX_co2_e_reverse,GNN,Unassigned
+EX_no3_e_reverse,EX_no3_e_reverse,GNN,Unassigned
+EX_so4_e_reverse,EX_so4_e_reverse,GNN,Unassigned
+EX_zn2_e_reverse,EX_zn2_e_reverse,GNN,Unassigned
+EX_cu2_e_reverse,EX_cu2_e_reverse,GNN,Unassigned
+EX_photon_e_reverse,EX_photon_e_reverse,GNN,Unassigned
+EX_fe2_e_reverse,EX_fe2_e_reverse,GNN,Unassigned
+EX_pi_e_reverse,EX_pi_e_reverse,GNN,Unassigned
+EX_fe3_e_reverse,EX_fe3_e_reverse,GNN,Unassigned
+EX_ni2_e_reverse,EX_ni2_e_reverse,GNN,Unassigned
+EX_na1_e_reverse,EX_na1_e_reverse,GNN,Unassigned
+EX_ca2_e_reverse,EX_ca2_e_reverse,GNN,Unassigned
+ATPSu_1,ATP synthetase (thylakoid),GNN,Unassigned
+EX_cobalt2_e_reverse,EX_cobalt2_e_reverse,GNN,Unassigned
+DNADRAIN,Dna sink transport reaction,GNN,Unassigned
+GLYCLc_reverse,GLYCLc_reverse,GNN,Unassigned
+EX_photon_e,Photon exchange,GNN,Unassigned
+CAT,Catalase,GNN,Unassigned
+G3PD1ir,Glycerol 3 phosphate dehydrogenase  NAD,GNN,Unassigned
+HCO3E1_reverse_num2,HCO3E1_reverse_num2,GNN,Unassigned
+O2tl,Oxygen transport via diffusion (thylakoid),GNN,Unassigned
+EX_o2_e_reverse,EX_o2_e_reverse,GNN,Unassigned
+EX_h_e_reverse,EX_h_e_reverse,GNN,Unassigned
+PHTHAT_reverse,PHTHAT_reverse,GNN,Unassigned
+TPI_reverse,TPI_reverse,GNN,Unassigned
+NDPK1,Nucleoside-diphosphate kinase (ATP:GDP),GNN,Unassigned
+NDPK3,Nucleoside-diphosphate kinase (ATP:CDP),GNN,Unassigned
+ACOATA_reverse,ACOATA_reverse,GNN,Unassigned
+PHTHAT,O-Phospho-4-hydroxy-L-threonine aminotransferase,GNN,Unassigned
+O2tpp,O2 transport via diffusion (periplasm),GNN,Unassigned
+GLYCLc,Glycine Cleavage System,GNN,Unassigned
+MCOATA,Malonyl-CoA-ACP transacylase,GNN,Unassigned
+PUNP1_reverse,PUNP1_reverse,GNN,Unassigned
+GLUR,Glutamate racemase,GNN,Unassigned
+GLYCLb,Glycine Cleavage System,GNN,Unassigned
+UGLT,UDPglucose--hexose-1-phosphate uridylyltransferase,GNN,Unassigned
+SOR,Superoxide oxidoreductase,GNN,Unassigned
+PGM_reverse_num2,PGM_reverse_num2,GNN,Unassigned
+ICHORS_reverse_num1,ICHORS_reverse_num1,GNN,Unassigned
+PGM_reverse_num1,PGM_reverse_num1,GNN,Unassigned
+FNOR_reverse_num2,FNOR_reverse_num2,GNN,Unassigned
+ADK1_reverse_num1,ADK1_reverse_num1,GNN,Unassigned
+ATPS4rpp_1,ATP synthase (four protons for one ATP) (periplasm),GNN,Unassigned
+MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",XGBoost,Unassigned
+CUabcpp_num1,Copper transport via ABC system (periplasm),XGBoost,Unassigned
+DAPE,Diaminopimelate epimerase,XGBoost,Unassigned
+MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",XGBoost,Unassigned
+NAKt2pp,Potassium/sodium symport system (periplasm),XGBoost,Unassigned
+NH3c,Ammomnium proton dissociation,XGBoost,Unassigned
+PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",XGBoost,Unassigned
+ACOATA,Acetyl-CoA ACP transacylase,XGBoost,Unassigned
+HSERTA,Homoserine O trans acetylase,XGBoost,Unassigned
+SUCOAS,Succinyl-CoA synthetase (ADP-forming),XGBoost,Unassigned
+DHORTS_reverse_num2,DHORTS_reverse_num2,XGBoost,Unassigned
+ATPM,ATP maintenance requirement,XGBoost,Unassigned
+TALA_reverse,TALA_reverse,XGBoost,Unassigned
+PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),XGBoost,Unassigned
+GMPS,GMP synthase,XGBoost,Unassigned
+GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),XGBoost,Unassigned
+ASNS1,Asparagine synthase (glutamine-hydrolysing),XGBoost,Unassigned
+SDPTA_reverse_num2,SDPTA_reverse_num2,XGBoost,Unassigned
+UREA_1,Urease,XGBoost,Unassigned
+GLYCLa,Glycine Cleavage System,XGBoost,Unassigned
+TKT1_reverse,TKT1_reverse,XGBoost,Unassigned
+GLYCLc,Glycine Cleavage System,XGBoost,Unassigned
+PRUK,Phosphoribulokinase,XGBoost,Unassigned
+ENO,Enolase,XGBoost,Unassigned
+FUM,Fumarase,XGBoost,Unassigned
+GLGC,Glucose-1-phosphate adenylyltransferase,XGBoost,Unassigned
+FBP_num1,Fructose-bisphosphatase,XGBoost,Unassigned
+O2tex,Oxygen transport via diffusion (extracellular to periplasm),XGBoost,Unassigned
+Htex,Proton transport via diffusion (extracellular to periplasm),XGBoost,Unassigned
+MTHFC,Methenyltetrahydrofolate cyclohydrolase,XGBoost,Unassigned
+NAR_syn,Ferredoxin-nitrate reductase,XGBoost,Unassigned
+PSTA,Phosphoserine aminotransferase,XGBoost,Unassigned
+PRASCSi,Phosphoribosylaminoimidazolesuccinocarboxamide synthase,XGBoost,Unassigned
+PMDPHT,Pyrimidine phosphatase,XGBoost,Unassigned
+NDPK5_reverse,NDPK5_reverse,XGBoost,Unassigned
+NDPK5,Nucleoside-diphosphate kinase (ATP:dGDP),XGBoost,Unassigned
+NDPK4_reverse,NDPK4_reverse,XGBoost,Unassigned
+NDPK4,Nucleoside-diphosphate kinase (ATP:dTDP),XGBoost,Unassigned
+MTHFC_reverse,MTHFC_reverse,XGBoost,Unassigned
+MTHFD,Methylenetetrahydrofolate dehydrogenase (NADP),XGBoost,Unassigned
+NDPK3_reverse,NDPK3_reverse,XGBoost,Unassigned
+NDPK3,Nucleoside-diphosphate kinase (ATP:CDP),XGBoost,Unassigned
+NDH2_syn_num3,NADH dehydrogenase 2 (plastoquinone-8) (tilacoide),XGBoost,Unassigned
+NDPK1,Nucleoside-diphosphate kinase (ATP:GDP),XGBoost,Unassigned
+NDPK10,Nucleoside-diphosphate kinase (ATP dIDP),XGBoost,Unassigned
+NDPK2_reverse,NDPK2_reverse,XGBoost,Unassigned
+NDPK10_reverse,NDPK10_reverse,XGBoost,Unassigned
+NDPK2,Nucleoside-diphosphate kinase (ATP:UDP),XGBoost,Unassigned
+NDPK1_reverse,NDPK1_reverse,XGBoost,Unassigned
+NDPK6,Nucleoside-diphosphate kinase (ATP:dUDP),XGBoost,Unassigned

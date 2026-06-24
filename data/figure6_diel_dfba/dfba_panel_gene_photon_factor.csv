@@ -1,0 +1,2 @@
+gene_id,gene_label,overlay_category,truth_category,paper_high_light_umol_photons_m2_s,paper_low_light_umol_photons_m2_s,model_high_light_flux_mmol_gDW_h,model_low_light_flux_mmol_gDW_h,ko_wt_ratio_at_high_light,ko_wt_ratio_at_low_light,dfba_day_photon_factor
+SGL_RS02680,SGL_RS02680,High-light essential,High-light essential,1000.0,60.0,300.0,20.0,0.0,0.3022939182788537,0.0

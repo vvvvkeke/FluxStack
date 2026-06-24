@@ -1,0 +1,91 @@
+fold,gene_id,true_label,reaction_id,reaction_name,score,method,pathway,rank_within_gene_method
+3,SGL_RS03195,1,BTS4_reverse,BTS4_reverse,0.0007629192550666,GNN importance,Other,1
+3,SGL_RS03195,1,BTS4,Biotin synthase,0.0005859548109583,GNN importance,Other,2
+3,SGL_RS03195,1,CYPHYC,Cyanophycinase,0.0005680829053744,GNN importance,Other,3
+3,SGL_RS03195,1,DDPGA,2-dehydro-3-deoxy-phosphogluconate aldolase,0.0005573403323069,GNN importance,Other,4
+3,SGL_RS03195,1,PC8XM_num2,Precorrin-8X methylmutase,0.0005372991436161,GNN importance,Other,5
+3,SGL_RS03195,1,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.818775177001953,XGBoost SHAP,Lipid,1
+3,SGL_RS03195,1,HSERTA,Homoserine O trans acetylase,1.307363510131836,XGBoost SHAP,Amino acid,2
+3,SGL_RS03195,1,ACOATA,Acetyl-CoA ACP transacylase,0.6932401061058044,XGBoost SHAP,Lipid,3
+3,SGL_RS03195,1,NH3c,Ammomnium proton dissociation,0.6124013662338257,XGBoost SHAP,Energy,4
+3,SGL_RS03195,1,GLYCLc,Glycine Cleavage System,0.051513485610485,XGBoost SHAP,Amino acid,5
+3,SGL_RS03975,0,FNOR_num2,Ferredoxin---NADP+ reductase,0.0054926467128098,GNN importance,Photosynthesis,1
+3,SGL_RS03975,0,ATPSu_1,ATP synthetase (thylakoid),0.0049427086487412,GNN importance,Photosynthesis,2
+3,SGL_RS03975,0,G3PD1ir,Glycerol 3 phosphate dehydrogenase  NAD,0.0021540806628763,GNN importance,Lipid,3
+3,SGL_RS03975,0,GLUDy_1_reverse,GLUDy_1_reverse,0.0021107888314872,GNN importance,Other,4
+3,SGL_RS03975,0,GALUi,UTP-glucose-1-phosphate uridylyltransferase (irreversible),0.0020623377058655,GNN importance,Other,5
+3,SGL_RS03975,0,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.405816912651062,XGBoost SHAP,Lipid,1
+3,SGL_RS03975,0,HSERTA,Homoserine O trans acetylase,0.7860220670700073,XGBoost SHAP,Amino acid,2
+3,SGL_RS03975,0,NAKt2pp,Potassium/sodium symport system (periplasm),0.1056032925844192,XGBoost SHAP,Transport,3
+3,SGL_RS03975,0,NH3c,Ammomnium proton dissociation,0.1045303791761398,XGBoost SHAP,Energy,4
+3,SGL_RS03975,0,ACOATA,Acetyl-CoA ACP transacylase,0.0653415918350219,XGBoost SHAP,Lipid,5
+3,SGL_RS05240,0,BTS4,Biotin synthase,0.0002820296795107,GNN importance,Other,1
+3,SGL_RS05240,0,BTS4_reverse,BTS4_reverse,0.0002819684450514,GNN importance,Other,2
+3,SGL_RS05240,0,EX_glc__D_e,D-Glucose exchange,0.0001444754598196,GNN importance,Transport,3
+3,SGL_RS05240,0,EX_co2_e_reverse,EX_co2_e_reverse,0.0001444716472178,GNN importance,Transport,4
+3,SGL_RS05240,0,EX_photon_e,Photon exchange,0.0001440814521629,GNN importance,Photosynthesis,5
+3,SGL_RS05240,0,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",4.345212459564209,XGBoost SHAP,Lipid,1
+3,SGL_RS05240,0,HSERTA,Homoserine O trans acetylase,0.5362298488616943,XGBoost SHAP,Amino acid,2
+3,SGL_RS05240,0,NAKt2pp,Potassium/sodium symport system (periplasm),0.3798608481884002,XGBoost SHAP,Transport,3
+3,SGL_RS05240,0,NH3c,Ammomnium proton dissociation,0.1634770184755325,XGBoost SHAP,Energy,4
+3,SGL_RS05240,0,ACOATA,Acetyl-CoA ACP transacylase,0.0932264402508735,XGBoost SHAP,Lipid,5
+3,SGL_RS05250,0,BTS4,Biotin synthase,0.0002820296795107,GNN importance,Other,1
+3,SGL_RS05250,0,BTS4_reverse,BTS4_reverse,0.0002819684450514,GNN importance,Other,2
+3,SGL_RS05250,0,EX_glc__D_e,D-Glucose exchange,0.0001444754598196,GNN importance,Transport,3
+3,SGL_RS05250,0,EX_co2_e_reverse,EX_co2_e_reverse,0.0001444716472178,GNN importance,Transport,4
+3,SGL_RS05250,0,EX_photon_e,Photon exchange,0.0001440814521629,GNN importance,Photosynthesis,5
+3,SGL_RS05250,0,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",4.345212459564209,XGBoost SHAP,Lipid,1
+3,SGL_RS05250,0,HSERTA,Homoserine O trans acetylase,0.5362298488616943,XGBoost SHAP,Amino acid,2
+3,SGL_RS05250,0,NAKt2pp,Potassium/sodium symport system (periplasm),0.3798608481884002,XGBoost SHAP,Transport,3
+3,SGL_RS05250,0,NH3c,Ammomnium proton dissociation,0.1634770184755325,XGBoost SHAP,Energy,4
+3,SGL_RS05250,0,ACOATA,Acetyl-CoA ACP transacylase,0.0932264402508735,XGBoost SHAP,Lipid,5
+3,SGL_RS09760,1,PHTHAT,O-Phospho-4-hydroxy-L-threonine aminotransferase,0.0018268629210069,GNN importance,Amino acid,1
+3,SGL_RS09760,1,GLUR,Glutamate racemase,0.0018104176269844,GNN importance,Amino acid,2
+3,SGL_RS09760,1,PHTHAT_reverse,PHTHAT_reverse,0.0017690696986392,GNN importance,Other,3
+3,SGL_RS09760,1,PPK2_reverse,PPK2_reverse,0.001606409670785,GNN importance,Other,4
+3,SGL_RS09760,1,HEMEAS_reverse,HEMEAS_reverse,0.0011286357184872,GNN importance,Other,5
+3,SGL_RS09760,1,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.818775177001953,XGBoost SHAP,Lipid,1
+3,SGL_RS09760,1,HSERTA,Homoserine O trans acetylase,1.307363510131836,XGBoost SHAP,Amino acid,2
+3,SGL_RS09760,1,ACOATA,Acetyl-CoA ACP transacylase,0.6932401061058044,XGBoost SHAP,Lipid,3
+3,SGL_RS09760,1,NH3c,Ammomnium proton dissociation,0.6124013662338257,XGBoost SHAP,Energy,4
+3,SGL_RS09760,1,GLYCLc,Glycine Cleavage System,0.051513485610485,XGBoost SHAP,Amino acid,5
+3,SGL_RS14050,1,GLYCLc_reverse,GLYCLc_reverse,0.0010403973283246,GNN importance,Other,1
+3,SGL_RS14050,1,ASP1DC_num1,Aspartate 1-decarboxylase,0.0007840884500183,GNN importance,Carbon fixation,2
+3,SGL_RS14050,1,GLYCLb,Glycine Cleavage System,0.000762679381296,GNN importance,Amino acid,3
+3,SGL_RS14050,1,ADPT_reverse,ADPT_reverse,0.0007112758466973,GNN importance,Other,4
+3,SGL_RS14050,1,PTPATi_reverse,PTPATi_reverse,0.0006434733513742,GNN importance,Other,5
+3,SGL_RS14050,1,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.818775177001953,XGBoost SHAP,Lipid,1
+3,SGL_RS14050,1,HSERTA,Homoserine O trans acetylase,1.307363510131836,XGBoost SHAP,Amino acid,2
+3,SGL_RS14050,1,ACOATA,Acetyl-CoA ACP transacylase,0.6932401061058044,XGBoost SHAP,Lipid,3
+3,SGL_RS14050,1,NH3c,Ammomnium proton dissociation,0.6124013662338257,XGBoost SHAP,Energy,4
+3,SGL_RS14050,1,GLYCLc,Glycine Cleavage System,0.051513485610485,XGBoost SHAP,Amino acid,5
+3,SGL_RS15355,0,FNOR_num2,Ferredoxin---NADP+ reductase,0.0054924618452787,GNN importance,Photosynthesis,1
+3,SGL_RS15355,0,ATPSu_1,ATP synthetase (thylakoid),0.0049427417106926,GNN importance,Photosynthesis,2
+3,SGL_RS15355,0,G3PD1ir,Glycerol 3 phosphate dehydrogenase  NAD,0.0021541286259889,GNN importance,Lipid,3
+3,SGL_RS15355,0,GLUDy_1_reverse,GLUDy_1_reverse,0.0021457504481077,GNN importance,Other,4
+3,SGL_RS15355,0,GALUi,UTP-glucose-1-phosphate uridylyltransferase (irreversible),0.0020623377058655,GNN importance,Other,5
+3,SGL_RS15355,0,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.818775177001953,XGBoost SHAP,Lipid,1
+3,SGL_RS15355,0,HSERTA,Homoserine O trans acetylase,1.307363510131836,XGBoost SHAP,Amino acid,2
+3,SGL_RS15355,0,NAKt2pp,Potassium/sodium symport system (periplasm),0.3893468677997589,XGBoost SHAP,Transport,3
+3,SGL_RS15355,0,NH3c,Ammomnium proton dissociation,0.1045303791761398,XGBoost SHAP,Energy,4
+3,SGL_RS15355,0,ACOATA,Acetyl-CoA ACP transacylase,0.0653415918350219,XGBoost SHAP,Lipid,5
+3,SGL_RS16540,1,G3PD1ir,Glycerol 3 phosphate dehydrogenase  NAD,0.0007590495515614,GNN importance,Lipid,1
+3,SGL_RS16540,1,MCOATA,Malonyl-CoA-ACP transacylase,0.0005826314445585,GNN importance,Lipid,2
+3,SGL_RS16540,1,ACOATA_reverse,ACOATA_reverse,0.0005678129382431,GNN importance,Lipid,3
+3,SGL_RS16540,1,SPT_syn,Serine-glyoxilate aminotransferase,0.0005425833514891,GNN importance,Amino acid,4
+3,SGL_RS16540,1,DDPGA,2-dehydro-3-deoxy-phosphogluconate aldolase,0.0005169560317881,GNN importance,Other,5
+3,SGL_RS16540,1,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.818775177001953,XGBoost SHAP,Lipid,1
+3,SGL_RS16540,1,HSERTA,Homoserine O trans acetylase,1.307363510131836,XGBoost SHAP,Amino acid,2
+3,SGL_RS16540,1,ACOATA,Acetyl-CoA ACP transacylase,0.6932401061058044,XGBoost SHAP,Lipid,3
+3,SGL_RS16540,1,NH3c,Ammomnium proton dissociation,0.6124013662338257,XGBoost SHAP,Energy,4
+3,SGL_RS16540,1,GLYCLc,Glycine Cleavage System,0.051513485610485,XGBoost SHAP,Amino acid,5
+3,SGL_RS18130,1,GLYCLc_reverse,GLYCLc_reverse,0.0010844015050679,GNN importance,Other,1
+3,SGL_RS18130,1,NDPK3,Nucleoside-diphosphate kinase (ATP:CDP),0.0008666214998811,GNN importance,Energy,2
+3,SGL_RS18130,1,PHTHAT_reverse,PHTHAT_reverse,0.0007827613735571,GNN importance,Other,3
+3,SGL_RS18130,1,UDPG4E,UDPglucose 4-epimerase,0.0006989208050072,GNN importance,Other,4
+3,SGL_RS18130,1,3OAS141_num2,3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:1),0.0006440539727918,GNN importance,Lipid,5
+3,SGL_RS18130,1,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.818775177001953,XGBoost SHAP,Lipid,1
+3,SGL_RS18130,1,HSERTA,Homoserine O trans acetylase,1.307363510131836,XGBoost SHAP,Amino acid,2
+3,SGL_RS18130,1,ACOATA,Acetyl-CoA ACP transacylase,0.6932401061058044,XGBoost SHAP,Lipid,3
+3,SGL_RS18130,1,NH3c,Ammomnium proton dissociation,0.6124013662338257,XGBoost SHAP,Energy,4
+3,SGL_RS18130,1,GLYCLc,Glycine Cleavage System,0.051513485610485,XGBoost SHAP,Amino acid,5

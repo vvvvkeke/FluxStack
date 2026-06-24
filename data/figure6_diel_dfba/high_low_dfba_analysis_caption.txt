@@ -1,0 +1,20 @@
+High- and low-light diel dFBA separates representative essentiality classes.
+
+For each class, one representative gene was selected from the four-class data
+set and its KO day photon factor was estimated from the overlap-diel ecFBA
+heatmap at the corresponding photon uptake column. High-light diel uses the
+300 mmol/gDW/h model photon column, corresponding to the 1000 umol photons
+m-2 s-1 high-light condition in Miao et al. (2023). Low-light diel uses the
+20 mmol/gDW/h model photon column, corresponding to the 60 umol photons
+m-2 s-1 low-light condition.
+
+Panel A shows endpoint biomass ratios after 72 h. The high-light essential
+representative SGL_RS02680 is strongly impaired in high-light diel but much
+less impaired in low-light diel, whereas the low-light essential representative
+psbU/SGL_RS03265 is most impaired in low-light diel. The shared essential
+representative SGL_RS14465 is impaired in both settings, and the non-essential
+representative SGL_RS06375 remains close to WT. Panel B decomposes the 72 h
+biomass gain into day and night contributions, showing that most class-specific
+effects arise from the light-driven day phase. Low-light endpoint ratios have a
+compressed dynamic range because the WT low-light diel simulation itself grows
+slowly.

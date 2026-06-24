@@ -1,0 +1,2 @@
+n_predictions,accuracy,mean_confidence,median_confidence,mean_margin,mean_entropy,most_uncertain_top10pct_n,most_uncertain_top10pct_accuracy,most_uncertain_top10pct_mean_confidence,most_uncertain_top10pct_mean_entropy
+165,0.8484848484848485,0.9220440406436947,0.9819702561944723,0.4220440406436947,0.2727821537873913,17,0.5882352941176471,0.5892383421168608,0.9670542917096077

@@ -1,0 +1,16 @@
+{
+  "mfg": [
+    "SGL_RS03225",
+    "SGL_RS12695",
+    "SGL_RS02600",
+    "SGL_RS03195",
+    "SGL_RS16540"
+  ],
+  "flux_corr": [
+    "SGL_RS11510",
+    "SGL_RS09075",
+    "SGL_RS16625",
+    "SGL_RS03900",
+    "SGL_RS02600"
+  ]
+}

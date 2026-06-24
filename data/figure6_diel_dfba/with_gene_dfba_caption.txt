@@ -1,0 +1,12 @@
+Light-dependent essentiality links CRISPRi classes to diel growth.
+
+Panel A shows all 323 CRISPRi genes in high-light versus low-light fitness
+defect space. Panel B summarizes functional annotation features enriched in
+each class. Panel C shows representative real genes from the four-class data
+set. Panel D keeps the WT-versus-KO diel dFBA trajectory, but the KO is now a
+real representative high-light essential gene, SGL_RS02680. Its day-phase
+photon factor was estimated from the overlap-diel ecFBA heatmap by mapping the
+high-light condition in Miao et al. (2023), 1000 umol photons m-2 s-1, to the
+nearest model photon uptake column, 300 mmol/gDW/h. The overlap-FBA KO/WT
+ratio for SGL_RS02680 at this high-light point is 0.0, so the dFBA simulation
+uses a day photon factor of 0.0 for the knockout.

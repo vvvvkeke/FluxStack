@@ -1,0 +1,5 @@
+likely_module,gene_count,genes
+photosystem / light stress,4.0,"SGL_RS18130, SGL_RS16540, SGL_RS03975, SGL_RS15355"
+phycobilisome / light harvesting,2.0,"SGL_RS05240, SGL_RS05250"
+weak / unresolved,2.0,"SGL_RS14050, SGL_RS03195"
+redox / hydrogenase,1.0,SGL_RS09760

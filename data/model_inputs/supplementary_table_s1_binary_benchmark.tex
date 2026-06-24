@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Supplementary Table S1. Class distribution of the retained genes used for the primary binary knockout-essentiality benchmark.}
+\label{tab:supp_binary_benchmark_distribution}
+\begin{tabular}{lrrrr}
+\hline
+Class & Genes & Retained (\%) & Model-mapped genes & Explicit reaction GPR \\
+\hline
+Essential & 71 & 43.0 & 71/71 & 63/71 \\
+Non-essential & 94 & 57.0 & 94/94 & 88/94 \\
+\hline
+Total retained & 165 & 100.0 & 165/165 & 151/165 \\
+\hline
+\end{tabular}
+\begin{flushleft}
+\footnotesize Notes: The retained set corresponds to the experimental binary labels used in the benchmark. All retained genes map to the ecGEM gene list. Fourteen retained model genes do not have an explicit reaction association in the model \texttt{gene\_reaction\_rule} fields; these genes are listed in \texttt{supplementary\_table\_s1\_binary\_benchmark\_no\_explicit\_gpr\_genes.csv}. Therefore, if the manuscript uses the 165-gene benchmark, the Methods should state that unmapped genes and ambiguous labels were excluded, rather than claiming that all genes without explicit GPR associations were excluded.
+\end{flushleft}
+\end{table}

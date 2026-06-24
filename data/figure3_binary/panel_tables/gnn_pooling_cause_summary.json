@@ -1,0 +1,38 @@
+{
+  "mfg": {
+    "gene_count": 57,
+    "node_count_mean": 3136.0,
+    "within_graph_node_dispersion_ratio_mean": 0.7264853597942151,
+    "within_graph_node_mean_pairwise_cosine_mean": 0.5205250267815171,
+    "between_sample_nodeflat_mean_l2_mean": 43.10476844692773,
+    "between_sample_pooled_mean_l2_mean": 0.04453505241848908,
+    "observed_pool_l2_ratio_mean": 0.0010339175473644694,
+    "observed_pool_l2_fold_mean": 1184.9817394043284,
+    "mean_only_expected_ratio_mean": 0.017857142857142853,
+    "mean_only_expected_fold_mean": 56.0,
+    "observed_over_mean_only_ratio_mean": 0.057899382652410306,
+    "observed_over_mean_only_ratio_median": 0.048540488489380834,
+    "mean_only_explained_fraction_mean": 0.057899382652410306,
+    "nodeflat_mean_pairwise_cosine_mean": 0.9738242332515624,
+    "pooled_mean_pairwise_cosine_mean": 0.9995676044957722,
+    "prob_std_mean": 0.006981993992978389
+  },
+  "flux_corr": {
+    "gene_count": 57,
+    "node_count_mean": 3136.0,
+    "within_graph_node_dispersion_ratio_mean": 0.31964712909961995,
+    "within_graph_node_mean_pairwise_cosine_mean": 0.8960848032487067,
+    "between_sample_nodeflat_mean_l2_mean": 4.869360707610653,
+    "between_sample_pooled_mean_l2_mean": 0.014675332036139263,
+    "observed_pool_l2_ratio_mean": 0.0029194016201489403,
+    "observed_pool_l2_fold_mean": 401.8237340663021,
+    "mean_only_expected_ratio_mean": 0.017857142857142853,
+    "mean_only_expected_fold_mean": 56.0,
+    "observed_over_mean_only_ratio_mean": 0.16348649072834068,
+    "observed_over_mean_only_ratio_median": 0.1664822978448096,
+    "mean_only_explained_fraction_mean": 0.16348649072834068,
+    "nodeflat_mean_pairwise_cosine_mean": 0.9985548917775844,
+    "pooled_mean_pairwise_cosine_mean": 0.9999542067491053,
+    "prob_std_mean": 0.0012314732872386882
+  }
+}

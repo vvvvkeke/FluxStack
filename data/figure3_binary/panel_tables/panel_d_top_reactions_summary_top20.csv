@@ -1,0 +1,21 @@
+rank,gnn_reaction_id,gnn_reaction_name,gnn_mean_importance,xgb_reaction_id,xgb_reaction_name,xgb_mean_abs_shap
+1,EX_h2o_e_reverse,EX_h2o_e_reverse,0.0015177423133564,MGDGE182_9_12,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C18 2)",1.3609486471522938
+2,FNOR_num2,Ferredoxin---NADP+ reductase,0.0014841523903834,CUabcpp_num1,Copper transport via ABC system (periplasm),0.63360643621647
+3,EX_mobd_e_reverse,EX_mobd_e_reverse,0.0014345371808193,DAPE,Diaminopimelate epimerase,0.4170969818577622
+4,EX_k_e_reverse,EX_k_e_reverse,0.0013950660905031,MGDGE160,"1,2-diacylglycerol 3-beta-D-glucose epimerase(n-C16 0)",0.384681664091168
+5,EX_mg2_e_reverse,EX_mg2_e_reverse,0.0013939976623849,NAKt2pp,Potassium/sodium symport system (periplasm),0.3194246915140838
+6,EX_mn2_e_reverse,EX_mn2_e_reverse,0.0013897627161702,NH3c,Ammomnium proton dissociation,0.3143224036603262
+7,EX_glc__D_e,D-Glucose exchange,0.0013820515060973,PPOR,"Phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)",0.2575534246184609
+8,EX_co2_e_reverse,EX_co2_e_reverse,0.001379762150199,ACOATA,Acetyl-CoA ACP transacylase,0.2319826596501198
+9,EX_no3_e_reverse,EX_no3_e_reverse,0.0013721730412781,HSERTA,Homoserine O trans acetylase,0.1801130930582682
+10,EX_so4_e_reverse,EX_so4_e_reverse,0.0013694500335435,SUCOAS,Succinyl-CoA synthetase (ADP-forming),0.1214293592637687
+11,EX_zn2_e_reverse,EX_zn2_e_reverse,0.0013563129293757,DHORTS_reverse_num2,DHORTS_reverse_num2,0.1174381111607407
+12,EX_cu2_e_reverse,EX_cu2_e_reverse,0.0013478845973925,ATPM,ATP maintenance requirement,0.0875300606543367
+13,EX_photon_e_reverse,EX_photon_e_reverse,0.0013308203413158,TALA_reverse,TALA_reverse,0.0823458933751239
+14,EX_fe2_e_reverse,EX_fe2_e_reverse,0.0013292772906204,PKETF_num1,Phosphoketolase (fructose-6-phosphate utilizing),0.0331844607227002
+15,EX_pi_e_reverse,EX_pi_e_reverse,0.0013251028809022,GMPS,GMP synthase,0.0303121738361589
+16,EX_fe3_e_reverse,EX_fe3_e_reverse,0.0013250615354715,GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),0.0250053254308912
+17,EX_ni2_e_reverse,EX_ni2_e_reverse,0.0013246842598274,ASNS1,Asparagine synthase (glutamine-hydrolysing),0.0238427042326127
+18,EX_na1_e_reverse,EX_na1_e_reverse,0.0013199294972847,SDPTA_reverse_num2,SDPTA_reverse_num2,0.0196526172260443
+19,EX_ca2_e_reverse,EX_ca2_e_reverse,0.0013094911959452,UREA_1,Urease,0.0099720251944028
+20,ATPSu_1,ATP synthetase (thylakoid),0.0013070661795526,GLYCLa,Glycine Cleavage System,0.0099254330704835

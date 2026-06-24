@@ -1,0 +1,19 @@
+gene_id,old_locus_tag,gene_name,likely_module,reviewer_note,condition,fitness,condition_label
+SGL_RS05240,sll1579,cpcC2 sll1579,phycobilisome / light harvesting,"SGL_RS05240 maps to sll1579 and travels with SGL_RS05250 as a paired misclassification with shared slow-growth notes, supporting a cautious light-harvesting neighborhood interpretation without forcing a gene symbol.","fitness_HC, HL",-1.364741892276043,"HC/HL
+(~300 μmol/m²/s)"
+SGL_RS05250,sll1577,cpcB sll1577,phycobilisome / light harvesting,"SGL_RS05250 maps to sll1577 and mirrors SGL_RS05240 in score and deletion-note structure, supporting a paired light-harvesting module rather than an isolated call.","fitness_HC, HL",1.785198914875395,"HC/HL
+(~300 μmol/m²/s)"
+SGL_RS03975,sll0634,btpA sll0634,photosystem / light stress,"SGL_RS03975 maps to sll0634 and the workbook notes slower growth at lower temperature, which is consistent with a light-stress-adjacent interpretation but still short of a hard named annotation in local resources.","fitness_HC, HL",-0.1650086272528934,"HC/HL
+(~300 μmol/m²/s)"
+SGL_RS05240,sll1579,cpcC2 sll1579,phycobilisome / light harvesting,"SGL_RS05240 maps to sll1579 and travels with SGL_RS05250 as a paired misclassification with shared slow-growth notes, supporting a cautious light-harvesting neighborhood interpretation without forcing a gene symbol.","fitness_HC, IL",-1.3712592555651064,"HC/IL
+(~100 μmol/m²/s)"
+SGL_RS05250,sll1577,cpcB sll1577,phycobilisome / light harvesting,"SGL_RS05250 maps to sll1577 and mirrors SGL_RS05240 in score and deletion-note structure, supporting a paired light-harvesting module rather than an isolated call.","fitness_HC, IL",-2.9031271683412205,"HC/IL
+(~100 μmol/m²/s)"
+SGL_RS03975,sll0634,btpA sll0634,photosystem / light stress,"SGL_RS03975 maps to sll0634 and the workbook notes slower growth at lower temperature, which is consistent with a light-stress-adjacent interpretation but still short of a hard named annotation in local resources.","fitness_HC, IL",-3.7416464419630655,"HC/IL
+(~100 μmol/m²/s)"
+SGL_RS05240,sll1579,cpcC2 sll1579,phycobilisome / light harvesting,"SGL_RS05240 maps to sll1579 and travels with SGL_RS05250 as a paired misclassification with shared slow-growth notes, supporting a cautious light-harvesting neighborhood interpretation without forcing a gene symbol.","fitness_HC, LL",-2.434186139864164,"HC/LL
+(~30 μmol/m²/s)"
+SGL_RS05250,sll1577,cpcB sll1577,phycobilisome / light harvesting,"SGL_RS05250 maps to sll1577 and mirrors SGL_RS05240 in score and deletion-note structure, supporting a paired light-harvesting module rather than an isolated call.","fitness_HC, LL",-3.1007794963570463,"HC/LL
+(~30 μmol/m²/s)"
+SGL_RS03975,sll0634,btpA sll0634,photosystem / light stress,"SGL_RS03975 maps to sll0634 and the workbook notes slower growth at lower temperature, which is consistent with a light-stress-adjacent interpretation but still short of a hard named annotation in local resources.","fitness_HC, LL",-3.311716304636882,"HC/LL
+(~30 μmol/m²/s)"

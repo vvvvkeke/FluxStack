@@ -1,0 +1,9 @@
+class,class_name,gene_id,gene_label,overlay_category,truth_category,condition,condition_short,paper_light,model_flux_mmol_gDW_h,wt_day_factor,ko_wt_ratio_from_overlap_fba,ko_day_factor
+LIE,Shared essential,SGL_RS14465,SGL_RS14465,Constitutively essential,Constitutively essential,High-light diel,High light,1000 umol photons m-2 s-1,300.0,1.0,1.000000000009367e-06,1.000000000009367e-06
+LIE,Shared essential,SGL_RS14465,SGL_RS14465,Constitutively essential,Constitutively essential,Low-light diel,Low light,60 umol photons m-2 s-1,20.0,0.06666666666666667,9.999999991383286e-07,6.66666666092219e-08
+HLE,High-light essential,SGL_RS02680,SGL_RS02680,High-light essential,High-light essential,High-light diel,High light,1000 umol photons m-2 s-1,300.0,1.0,0.0,0.0
+HLE,High-light essential,SGL_RS02680,SGL_RS02680,High-light essential,High-light essential,Low-light diel,Low light,60 umol photons m-2 s-1,20.0,0.06666666666666667,0.3022939182788537,0.020152927885256914
+LLE,Low-light essential,SGL_RS03265,psbU,Low-light essential,Low-light essential,High-light diel,High light,1000 umol photons m-2 s-1,300.0,1.0,0.3000015545219523,0.3000015545219523
+LLE,Low-light essential,SGL_RS03265,psbU,Low-light essential,Low-light essential,Low-light diel,Low light,60 umol photons m-2 s-1,20.0,0.06666666666666667,0.0,0.0
+LINE,Non-essential,SGL_RS06375,SGL_RS06375,Condition-neutral,Condition-neutral,High-light diel,High light,1000 umol photons m-2 s-1,300.0,1.0,0.997513367499278,0.997513367499278
+LINE,Non-essential,SGL_RS06375,SGL_RS06375,Condition-neutral,Condition-neutral,Low-light diel,Low light,60 umol photons m-2 s-1,20.0,0.06666666666666667,0.9974937222613068,0.06649958148408712

@@ -1,0 +1,32 @@
+{
+  "mfg": {
+    "gene_count": 57,
+    "node_nonconstant_fraction_mean": 0.401487291051289,
+    "node_nonconstant_fraction_min": 0.32296316964285715,
+    "node_nonconstant_fraction_max": 0.43263711734693877,
+    "node_mean_sample_l2_from_gene_mean_mean": 55.0371920218395,
+    "pooled_nonconstant_fraction_mean": 1.0,
+    "pooled_nonconstant_fraction_min": 1.0,
+    "pooled_nonconstant_fraction_max": 1.0,
+    "pooled_mean_sample_l2_from_gene_mean_mean": 0.05104851229302883,
+    "pooled_mean_pairwise_cosine_mean": 0.9993877426181249,
+    "prob_std_mean": 0.0074846653060198064,
+    "prob_std_min": 8.900545822541479e-05,
+    "prob_std_max": 0.05037306953709459
+  },
+  "flux_corr": {
+    "gene_count": 57,
+    "node_nonconstant_fraction_mean": 0.2571539409349266,
+    "node_nonconstant_fraction_min": 0.20103236607142858,
+    "node_nonconstant_fraction_max": 0.3142040019132653,
+    "node_mean_sample_l2_from_gene_mean_mean": 3.8789275756491683,
+    "pooled_nonconstant_fraction_mean": 1.0,
+    "pooled_nonconstant_fraction_min": 1.0,
+    "pooled_nonconstant_fraction_max": 1.0,
+    "pooled_mean_sample_l2_from_gene_mean_mean": 0.012426382503392409,
+    "pooled_mean_pairwise_cosine_mean": 0.9999544455601669,
+    "prob_std_mean": 0.0005195876568918211,
+    "prob_std_min": 1.0007426012959426e-06,
+    "prob_std_max": 0.0043825312278176565
+  }
+}

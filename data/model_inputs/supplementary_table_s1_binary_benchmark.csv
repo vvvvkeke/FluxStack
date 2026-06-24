@@ -1,0 +1,4 @@
+supplementary_table,benchmark,label_class,n_genes,fraction_of_retained,percent_of_retained,mapped_to_model_gene_list,with_explicit_reaction_gpr,without_explicit_reaction_gpr,source_file,note
+S1,Primary binary knockout essentiality,Essential,71,0.4303,43.0,71/71,63/71,8,/home/huangjiesheng/flux_sampling/final/FluxStack/data/model_inputs/essential_genes.txt,Final retained gene set used for the binary benchmark.
+S1,Primary binary knockout essentiality,Non-essential,94,0.5697,57.0,94/94,88/94,6,/home/huangjiesheng/flux_sampling/final/FluxStack/data/model_inputs/non_essential_genes.txt,Final retained gene set used for the binary benchmark.
+S1,Primary binary knockout essentiality,Total retained,165,1.0000,100.0,165/165,151/165,14,/home/huangjiesheng/flux_sampling/final/FluxStack/data/model_inputs/all_labeled_genes.txt,Final retained gene set used for the binary benchmark.

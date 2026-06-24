@@ -1,0 +1,21 @@
+correctness,probability_bin,n
+correct,"(-0.001, 0.1]",200
+correct,"(0.1, 0.2]",100
+correct,"(0.2, 0.3]",400
+correct,"(0.3, 0.4]",1500
+correct,"(0.4, 0.5]",2100
+correct,"(0.5, 0.6]",900
+correct,"(0.6, 0.7]",1000
+correct,"(0.7, 0.8]",1300
+correct,"(0.8, 0.9]",4200
+correct,"(0.9, 1.0]",0
+incorrect,"(-0.001, 0.1]",200
+incorrect,"(0.1, 0.2]",0
+incorrect,"(0.2, 0.3]",0
+incorrect,"(0.3, 0.4]",900
+incorrect,"(0.4, 0.5]",900
+incorrect,"(0.5, 0.6]",1200
+incorrect,"(0.6, 0.7]",200
+incorrect,"(0.7, 0.8]",800
+incorrect,"(0.8, 0.9]",600
+incorrect,"(0.9, 1.0]",0

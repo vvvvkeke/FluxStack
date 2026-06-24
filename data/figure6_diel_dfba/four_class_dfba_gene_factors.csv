@@ -1,0 +1,5 @@
+class,class_name,gene_id,gene_label,overlay_category,truth_category,day_photon_factor,min_ko_wt_ratio,mean_ko_wt_ratio,max_ko_wt_ratio,ratio_20_mmol_gDW_h,ratio_300_mmol_gDW_h
+LIE,Shared essential,SGL_RS14465,SGL_RS14465,Constitutively essential,Constitutively essential,9.999999998762349e-07,9.99999998084196e-07,9.999999998762349e-07,1.0000000007015137e-06,9.999999991383286e-07,1.000000000009367e-06
+HLE,High-light essential,SGL_RS02680,SGL_RS02680,High-light essential,High-light essential,0.17897460484977312,0.0,0.17897460484977312,0.3041392190345814,0.3022939182788537,0.0
+LLE,Low-light essential,SGL_RS03265,psbU,Low-light essential,Low-light essential,0.1250006477174885,0.0,0.1250006477174885,0.3000015545219959,0.0,0.3000015545219523
+LINE,Non-essential,SGL_RS06375,SGL_RS06375,Condition-neutral,Condition-neutral,0.9975062418642565,0.9974869201084442,0.9975062418642565,0.9975133674993006,0.9974937222613068,0.997513367499278

@@ -1,0 +1,48 @@
+For the secondary light-dependent task, we used CRISPRi-derived fitness profiles under different light conditions to define CRISPRi-derived fitness-defect classes. The four primary classes were denoted as light-independent essential-like (LIE), high-light essential-like (HLE), low-light essential-like (LLE), and light-independent non-defective or non-essential-like (LINE). We additionally retained a borderline/ambiguous category (AMB). Because CRISPRi measures gene repression rather than complete deletion, this task was treated as a condition-dependent perturbation-fitness extension rather than a strict knockout benchmark. AMB genes were retained in the CRISPRi heatmap but excluded from the four-class prediction and flow-plot evaluation.
+
+Let $F_g^{\mathrm{HL}}$ and $F_g^{\mathrm{LL}}$ denote the CRISPRi fitness scores of gene $g$ under high-light and low-light conditions, respectively. In these profiles, lower fitness scores indicate stronger growth defects after gene repression, whereas scores close to zero indicate weak or negligible fitness effects. We therefore converted the fitness scores into non-negative defect scores,
+
+\begin{equation}
+D_g^{c}
+=
+\max
+\left(
+-F_g^{c}, 0
+\right),
+\quad c \in \{\mathrm{HL}, \mathrm{LL}\},
+\label{eq:defect_score}
+\end{equation}
+
+where larger $D_g^{c}$ indicates a stronger fitness defect under condition $c$. To preserve borderline cases, the continuous defect scores were converted into three condition-specific states rather than a binary defect indicator,
+
+\begin{equation}
+s_g^{c}
+=
+\begin{cases}
+\mathrm{D}, & D_g^{c} > \delta_D,\\
+\mathrm{B}, & \delta_S < D_g^{c} \leq \delta_D,\\
+\mathrm{S}, & D_g^{c} \leq \delta_S,
+\end{cases}
+\quad c \in \{\mathrm{HL}, \mathrm{LL}\},
+\label{eq:condition_specific_state}
+\end{equation}
+
+where $\mathrm{D}$ denotes a severe defect, $\mathrm{B}$ denotes a borderline/moderate defect, and $\mathrm{S}$ denotes an above-defect-range state. The thresholds were defined a priori on the CRISPRi fitness scale to separate severe defects from borderline defects and above-defect-range phenotypes, and were not optimized against model prediction performance. The same thresholds were applied to high-light and low-light conditions. Specifically, we used $\delta_D = 2.5$ and $\delta_S = 1.5$ in defect-score units for both conditions, equivalent to CRISPRi fitness cutoffs of $F_g^c < -2.5$ for severe defects, $-2.5 \leq F_g^c < -1.5$ for borderline/moderate defects, and $F_g^c \geq -1.5$ for above-defect-range fitness. Thus, there were no separate condition-specific thresholds $\delta_{\mathrm{HL}}$ and $\delta_{\mathrm{LL}}$; the condition dependence arises from the observed LL and HL fitness states, not from changing the threshold between conditions.
+
+The class label was then assigned from the ordered pair of low-light and high-light states,
+
+\begin{equation}
+y_g =
+\begin{cases}
+\mathrm{LIE},  & (s_g^{\mathrm{LL}}, s_g^{\mathrm{HL}})=(\mathrm{D},\mathrm{D}),\\
+\mathrm{HLE},  & (s_g^{\mathrm{LL}}, s_g^{\mathrm{HL}})\in\{(\mathrm{B},\mathrm{D}), (\mathrm{S},\mathrm{D}), (\mathrm{S},\mathrm{B})\},\\
+\mathrm{LLE},  & (s_g^{\mathrm{LL}}, s_g^{\mathrm{HL}})\in\{(\mathrm{D},\mathrm{B}), (\mathrm{D},\mathrm{S}), (\mathrm{B},\mathrm{S})\},\\
+\mathrm{LINE}, & (s_g^{\mathrm{LL}}, s_g^{\mathrm{HL}})=(\mathrm{S},\mathrm{S}),\\
+\mathrm{AMB},  & (s_g^{\mathrm{LL}}, s_g^{\mathrm{HL}})=(\mathrm{B},\mathrm{B}).
+\end{cases}
+\label{eq:four_class_definition_with_amb}
+\end{equation}
+
+Here, LIE, HLE, LLE, LINE, and AMB denote light-independent essential-like, high-light essential-like, low-light essential-like, light-independent non-defective/non-essential-like, and borderline/ambiguous genes, respectively. The AMB label captures genes with borderline CRISPRi defects under both low-light and high-light conditions; these genes were not forced into any of the four primary classes.
+
+We assessed threshold sensitivity by shifting the severe-defect and above-defect-range cutoffs by 0.5 CRISPRi fitness-score units and recomputing the class counts (Supplementary Table~Sx; source table: \texttt{fig4\_crispri\_threshold\_sensitivity.csv}). The nominal thresholds yielded LIE=87, LLE=81, HLE=42, LINE=89, and AMB=24 genes. Alternative thresholds preserved the major class structure while primarily moving genes near the D/B and B/S boundaries into or out of AMB. For example, changing only the severe-defect cutoff to $F_g^c < -3.0$ yielded LIE=54, LLE=85, HLE=41, LINE=89, and AMB=54, whereas changing it to $F_g^c < -2.0$ yielded LIE=119, LLE=74, HLE=35, LINE=89, and AMB=6. Changing only the above-defect-range cutoff to $F_g^c \geq -1.0$ yielded LIE=87, LLE=87, HLE=41, LINE=61, and AMB=47, whereas changing it to $F_g^c \geq -2.0$ yielded LIE=87, LLE=70, HLE=36, LINE=122, and AMB=8.

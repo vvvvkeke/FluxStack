@@ -1,0 +1,5 @@
+dynamic_category,n_genes,label
+core_essential,50,Core essential
+core_nonessential,47,Core non-essential
+high_light_sensitive,34,High-light sensitive
+low_light_sensitive,34,Low-light sensitive

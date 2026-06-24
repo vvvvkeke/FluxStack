@@ -1,0 +1,10 @@
+gene_id,predicted_side,dominant_pathway,top_xgb_pathway,top_gnn_pathway
+SGL_RS18130,essential→nonessential,Lipid,Lipid,Other
+SGL_RS14050,essential→nonessential,Lipid,Lipid,Other
+SGL_RS09760,essential→nonessential,Lipid,Lipid,Amino acid
+SGL_RS03195,essential→nonessential,Lipid,Lipid,Other
+SGL_RS16540,essential→nonessential,Lipid,Lipid,Lipid
+SGL_RS05240,nonessential→essential,Lipid,Lipid,Other
+SGL_RS05250,nonessential→essential,Lipid,Lipid,Other
+SGL_RS03975,nonessential→essential,Lipid,Lipid,Photosynthesis
+SGL_RS15355,nonessential→essential,Lipid,Lipid,Photosynthesis

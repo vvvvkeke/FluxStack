@@ -1,0 +1,5 @@
+Method,Data / feature,Hybrid genes,Accuracy,Balanced accuracy,Macro F1,Interpretation
+FBA,plain single-condition KO biomass; binary essential/nonessential mapped to LIE/LINE,764,0.463,0.332,0.250,traditional mechanistic baseline; cannot explicitly predict LLE/HLE
+light-aware kdFBA,multi-light CRISPRi/KO biomass-ratio curve with proteome allocation and photodamage constraints,764,0.503 +/- 0.034,0.431 +/- 0.045,0.418 +/- 0.040,mechanistic light-aware baseline; improves over FBA and captures condition-dependent signal
+FCL,NoEC flux sampling mean(abs flux)+std features,764,0.447 +/- 0.022,0.298 +/- 0.021,0.259 +/- 0.025,generic flux-sampling baseline; weaker than light-aware kdFBA
+FluxStack,GNN_mfg + GNN_fcorr + XGB_flux stacked by logistic regression,764,0.943 +/- 0.007,0.902 +/- 0.011,0.926 +/- 0.010,intended FluxStack architecture; performance is carried mainly by light-aware XGB_flux
